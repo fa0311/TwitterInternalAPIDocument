@@ -61,8 +61,8 @@ def marge_exports(parsed_list: list, graphql_output: list) -> list:
         var=r"\(?([a-z,]*?)\)?",
     )
     for export in exports:
-        n = re.findall(reg_exports, export.parent.before)[0][0]
         try:
+            n = re.findall(reg_exports, export.parent.before)[0][0]
             data = json.loads(json_parser(export.parent.children[1]))
             if data["metadata"] is not None:
                 exports_output.append({"n": n, "exports": data})
