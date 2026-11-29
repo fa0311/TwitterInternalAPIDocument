@@ -87,11 +87,13 @@ if READ_SCRIPT_JSON:
     output_dir = OUTPUT_DIR if OUTPUT_DIR[-1] == "/" else f"{OUTPUT_DIR}/"
     script_load_url = json.loads(read(f"{output_dir}{FileConf.SCRIPT_LOAD_JSON}"))
 else:
+    # the client's runtime serves a chunk without a name under its id, which the page may write as 8e4
+    script_name = {
+        k: script_load_json.get(k, str(int(float(k)))) for k in script_key_json
+    }
     script_load_url = {
-        script_load_json[k]: "{0}{1}.{2}a.js".format(
-            base_url, script_load_json[k], script_key_json[k]
-        )
-        for k in script_load_json
+        name: "{0}{1}.{2}a.js".format(base_url, name, script_key_json[k])
+        for k, name in script_name.items()
     }
 
     script_load_url.update(twitter.get_script_res_url())
