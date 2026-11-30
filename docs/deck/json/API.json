@@ -7770,21 +7770,15 @@
       "method": "GET",
       "features": {}
     },
-    "sendLiveChatMutation": {
-      "url": "https://x.com/i/api/graphql/igfzSylm2VIW-ooc4Eh7nA/sendLiveChatMutation",
-      "queryId": "igfzSylm2VIW-ooc4Eh7nA",
+    "broadcastViewerSessionMutation": {
+      "url": "https://x.com/i/api/graphql/wFTcxlvdzE_sGOARhfP_rg/broadcastViewerSessionMutation",
+      "queryId": "wFTcxlvdzE_sGOARhfP_rg",
       "method": "POST",
       "features": {}
     },
-    "smartTagAttachmentCardQuery": {
-      "url": "https://x.com/i/api/graphql/udftOPQXpWlyKimahFfGGA/smartTagAttachmentCardQuery",
-      "queryId": "udftOPQXpWlyKimahFfGGA",
-      "method": "GET",
-      "features": {}
-    },
-    "replyDownvoteTraySpamReportMutation": {
-      "url": "https://x.com/i/api/graphql/g_ojjFZ1fZRKgz9KCVtpQA/replyDownvoteTraySpamReportMutation",
-      "queryId": "g_ojjFZ1fZRKgz9KCVtpQA",
+    "sendLiveChatMutation": {
+      "url": "https://x.com/i/api/graphql/igfzSylm2VIW-ooc4Eh7nA/sendLiveChatMutation",
+      "queryId": "igfzSylm2VIW-ooc4Eh7nA",
       "method": "POST",
       "features": {}
     },
@@ -7798,12 +7792,6 @@
       "url": "https://x.com/i/api/graphql/GJ-aDJmAPMnisHg-52fI3g/UnpinTweetFromCommunityMutation",
       "queryId": "GJ-aDJmAPMnisHg-52fI3g",
       "method": "POST",
-      "features": {}
-    },
-    "smartTagHoverCardQuery": {
-      "url": "https://x.com/i/api/graphql/foX3C6-uluC-QSwC7WsYBQ/smartTagHoverCardQuery",
-      "queryId": "foX3C6-uluC-QSwC7WsYBQ",
-      "method": "GET",
       "features": {}
     },
     "SubscriptionSuccessScreenQuery": {
@@ -7890,6 +7878,12 @@
       "method": "GET",
       "features": {}
     },
+    "ArticleByTweetId": {
+      "url": "https://x.com/i/api/graphql/bmC5VmRgzWUQZWgha8AHyw/ArticleByTweetId",
+      "queryId": "bmC5VmRgzWUQZWgha8AHyw",
+      "method": "GET",
+      "features": {}
+    },
     "DMReportMessageListQuery": {
       "url": "https://x.com/i/api/graphql/uXZUITOkOzsUQ1sN5eMWYQ/DMReportMessageListQuery",
       "queryId": "uXZUITOkOzsUQ1sN5eMWYQ",
@@ -7900,6 +7894,30 @@
       "url": "https://x.com/i/api/graphql/N5zJnXkL9Rl3A1tFDwgmcQ/DelegateSwitcherQuery",
       "queryId": "N5zJnXkL9Rl3A1tFDwgmcQ",
       "method": "GET",
+      "features": {}
+    },
+    "smartTagMediumAttachmentQuery": {
+      "url": "https://x.com/i/api/graphql/37L23gQGLEVrvAP5Y8PHYw/smartTagMediumAttachmentQuery",
+      "queryId": "37L23gQGLEVrvAP5Y8PHYw",
+      "method": "GET",
+      "features": {}
+    },
+    "smartTagAttachmentFooterRefetchQuery": {
+      "url": "https://x.com/i/api/graphql/82TffQyvFASQ4TYTEcnTMQ/smartTagAttachmentFooterRefetchQuery",
+      "queryId": "82TffQyvFASQ4TYTEcnTMQ",
+      "method": "GET",
+      "features": {}
+    },
+    "mentionTypeaheadQuery": {
+      "url": "https://x.com/i/api/graphql/YH1-Q_Jrwxxw7fLChyvo8A/mentionTypeaheadQuery",
+      "queryId": "YH1-Q_Jrwxxw7fLChyvo8A",
+      "method": "GET",
+      "features": {}
+    },
+    "cancelFollowRequestMutation": {
+      "url": "https://x.com/i/api/graphql/46LY_rIBJx7QNZ6ziF9ROg/cancelFollowRequestMutation",
+      "queryId": "46LY_rIBJx7QNZ6ziF9ROg",
+      "method": "POST",
       "features": {}
     },
     "useEditSensitiveMediaSettingsMutation": {
@@ -7968,6 +7986,12 @@
       "method": "GET",
       "features": {}
     },
+    "postTranslationFeedbackMutation": {
+      "url": "https://x.com/i/api/graphql/sf1qaIEUoCnCpqHSJg-61Q/postTranslationFeedbackMutation",
+      "queryId": "sf1qaIEUoCnCpqHSJg-61Q",
+      "method": "POST",
+      "features": {}
+    },
     "muteUserLiveChatMutation": {
       "url": "https://x.com/i/api/graphql/xgDX_8t3-6J88JaUI7lUCg/muteUserLiveChatMutation",
       "queryId": "xgDX_8t3-6J88JaUI7lUCg",
@@ -7998,18 +8022,6 @@
       "method": "GET",
       "features": {}
     },
-    "useClientEducationFlagMutation": {
-      "url": "https://x.com/i/api/graphql/d4xIcusscQ1tzVMQ3BPQ-Q/useClientEducationFlagMutation",
-      "queryId": "d4xIcusscQ1tzVMQ3BPQ-Q",
-      "method": "POST",
-      "features": {}
-    },
-    "clientEducationIfNeededQuery": {
-      "url": "https://x.com/i/api/graphql/A9urnYx0nLnsT1sl22EvgA/clientEducationIfNeededQuery",
-      "queryId": "A9urnYx0nLnsT1sl22EvgA",
-      "method": "GET",
-      "features": {}
-    },
     "useVerifiedProgramsEligibilityQuery": {
       "url": "https://x.com/i/api/graphql/SQkrzbueypUf6oyEdj_Zzg/useVerifiedProgramsEligibilityQuery",
       "queryId": "SQkrzbueypUf6oyEdj_Zzg",
@@ -8019,18 +8031,6 @@
     "useMonetizationCreatorSettingsQuery": {
       "url": "https://x.com/i/api/graphql/5UotOgLcDoewXEKftGMiuQ/useMonetizationCreatorSettingsQuery",
       "queryId": "5UotOgLcDoewXEKftGMiuQ",
-      "method": "GET",
-      "features": {}
-    },
-    "smartTagMediumAttachmentQuery": {
-      "url": "https://x.com/i/api/graphql/IE5QxH0-Vw4lzsgTK7F53Q/smartTagMediumAttachmentQuery",
-      "queryId": "IE5QxH0-Vw4lzsgTK7F53Q",
-      "method": "GET",
-      "features": {}
-    },
-    "smartTagAttachmentFooterRefetchQuery": {
-      "url": "https://x.com/i/api/graphql/82TffQyvFASQ4TYTEcnTMQ/smartTagAttachmentFooterRefetchQuery",
-      "queryId": "82TffQyvFASQ4TYTEcnTMQ",
       "method": "GET",
       "features": {}
     },
@@ -8100,78 +8100,6 @@
       "method": "GET",
       "features": {}
     },
-    "composerCardPreviewQuery": {
-      "url": "https://x.com/i/api/graphql/C1r84YfBL_DG4qOwIaQfjA/composerCardPreviewQuery",
-      "queryId": "C1r84YfBL_DG4qOwIaQfjA",
-      "method": "GET",
-      "features": {}
-    },
-    "videoEditModalVideoDownloadsQuery": {
-      "url": "https://x.com/i/api/graphql/wNaBkzVfM21koxRr3iCuAQ/videoEditModalVideoDownloadsQuery",
-      "queryId": "wNaBkzVfM21koxRr3iCuAQ",
-      "method": "GET",
-      "features": {}
-    },
-    "tweetMediaQuery": {
-      "url": "https://x.com/i/api/graphql/R8SKxb6FxVZhqVE92i0L-g/tweetMediaQuery",
-      "queryId": "R8SKxb6FxVZhqVE92i0L-g",
-      "method": "GET",
-      "features": {}
-    },
-    "altTextReminderPreferenceQuery": {
-      "url": "https://x.com/i/api/graphql/sFKwzoLBwtm9vXzpVNF5lA/altTextReminderPreferenceQuery",
-      "queryId": "sFKwzoLBwtm9vXzpVNF5lA",
-      "method": "GET",
-      "features": {}
-    },
-    "cashtagAttachmentsExactMatchQuery": {
-      "url": "https://x.com/i/api/graphql/VrEkUh11rXqw9Lm9YNlnHw/cashtagAttachmentsExactMatchQuery",
-      "queryId": "VrEkUh11rXqw9Lm9YNlnHw",
-      "method": "GET",
-      "features": {}
-    },
-    "composerQuotedTweetQuery": {
-      "url": "https://x.com/i/api/graphql/zqsVpKZtXyd2sEbSOXTH7w/composerQuotedTweetQuery",
-      "queryId": "zqsVpKZtXyd2sEbSOXTH7w",
-      "method": "GET",
-      "features": {}
-    },
-    "composerReplyRecipientsPickerQuery": {
-      "url": "https://x.com/i/api/graphql/v7EToGfbcSXZmBNBJp6xeg/composerReplyRecipientsPickerQuery",
-      "queryId": "v7EToGfbcSXZmBNBJp6xeg",
-      "method": "GET",
-      "features": {}
-    },
-    "mediaUploadFromMediaIdQuery": {
-      "url": "https://x.com/i/api/graphql/LOCSEHeZPL-CxOOw3kUgxw/mediaUploadFromMediaIdQuery",
-      "queryId": "LOCSEHeZPL-CxOOw3kUgxw",
-      "method": "GET",
-      "features": {}
-    },
-    "createTweetNoteTweetMutation": {
-      "url": "https://x.com/i/api/graphql/nCu2gk5GWnXByPvycQPDIw/createTweetNoteTweetMutation",
-      "queryId": "nCu2gk5GWnXByPvycQPDIw",
-      "method": "POST",
-      "features": {}
-    },
-    "repostQuotedPostMutation": {
-      "url": "https://x.com/i/api/graphql/U24oXI7C52VA2tfibxpb3A/repostQuotedPostMutation",
-      "queryId": "U24oXI7C52VA2tfibxpb3A",
-      "method": "POST",
-      "features": {}
-    },
-    "repostQuotedPostScribeItemQuery": {
-      "url": "https://x.com/i/api/graphql/LJb63uSCWrNIG7b357YZBA/repostQuotedPostScribeItemQuery",
-      "queryId": "LJb63uSCWrNIG7b357YZBA",
-      "method": "GET",
-      "features": {}
-    },
-    "replyBoostUpsellQuery": {
-      "url": "https://x.com/i/api/graphql/WrkCfv6IoNxxEBkVghIhYA/replyBoostUpsellQuery",
-      "queryId": "WrkCfv6IoNxxEBkVghIhYA",
-      "method": "GET",
-      "features": {}
-    },
     "TweetActivityPromotedQuery": {
       "url": "https://x.com/i/api/graphql/HI4hgZV_J-p_RicjYufG_A/TweetActivityPromotedQuery",
       "queryId": "HI4hgZV_J-p_RicjYufG_A",
@@ -8190,16 +8118,16 @@
       "method": "GET",
       "features": {}
     },
-    "cashtagTypeaheadQuery": {
-      "url": "https://x.com/i/api/graphql/8BHPNHSEsQZwhozWKu35zQ/cashtagTypeaheadQuery",
-      "queryId": "8BHPNHSEsQZwhozWKu35zQ",
-      "method": "GET",
-      "features": {}
-    },
     "withAllowVideoDownloadDefaultQuery": {
       "url": "https://x.com/i/api/graphql/JDeOuPXWR_b1gp1KozHQ0g/withAllowVideoDownloadDefaultQuery",
       "queryId": "JDeOuPXWR_b1gp1KozHQ0g",
       "method": "GET",
+      "features": {}
+    },
+    "replyDownvoteTraySpamReportMutation": {
+      "url": "https://x.com/i/api/graphql/g_ojjFZ1fZRKgz9KCVtpQA/replyDownvoteTraySpamReportMutation",
+      "queryId": "g_ojjFZ1fZRKgz9KCVtpQA",
+      "method": "POST",
       "features": {}
     },
     "AboutAccountQuery": {
@@ -8209,8 +8137,8 @@
       "features": {}
     },
     "useRedirectToGraduatedAccessQuery": {
-      "url": "https://x.com/i/api/graphql/H_dPrTniIScfQwM4auNBvA/useRedirectToGraduatedAccessQuery",
-      "queryId": "H_dPrTniIScfQwM4auNBvA",
+      "url": "https://x.com/i/api/graphql/1mXMV6Qgswyapym-Gfl_0A/useRedirectToGraduatedAccessQuery",
+      "queryId": "1mXMV6Qgswyapym-Gfl_0A",
       "method": "GET",
       "features": {}
     },
@@ -8293,8 +8221,8 @@
       "features": {}
     },
     "businessInsightsGroupsTabSelectedClusterQuery": {
-      "url": "https://x.com/i/api/graphql/ED7gx_95mk8FhWNLSmChpQ/businessInsightsGroupsTabSelectedClusterQuery",
-      "queryId": "ED7gx_95mk8FhWNLSmChpQ",
+      "url": "https://x.com/i/api/graphql/--rWT1N5T9LZb0sxq3Hyfw/businessInsightsGroupsTabSelectedClusterQuery",
+      "queryId": "--rWT1N5T9LZb0sxq3Hyfw",
       "method": "GET",
       "features": {}
     },
@@ -8305,15 +8233,27 @@
       "features": {}
     },
     "businessInsightsMonitorTabPostsQuery": {
-      "url": "https://x.com/i/api/graphql/fWlYipNYcArKALyHR7oMbg/businessInsightsMonitorTabPostsQuery",
-      "queryId": "fWlYipNYcArKALyHR7oMbg",
+      "url": "https://x.com/i/api/graphql/9pJc2-WYpCQfq9-6kWrRxg/businessInsightsMonitorTabPostsQuery",
+      "queryId": "9pJc2-WYpCQfq9-6kWrRxg",
       "method": "GET",
       "features": {}
     },
     "businessInsightsOverviewTabQuery": {
-      "url": "https://x.com/i/api/graphql/eHpuzwFJtvYx6egl3ykeGQ/businessInsightsOverviewTabQuery",
-      "queryId": "eHpuzwFJtvYx6egl3ykeGQ",
+      "url": "https://x.com/i/api/graphql/g28M7yzeKmoN2unHoOg46A/businessInsightsOverviewTabQuery",
+      "queryId": "g28M7yzeKmoN2unHoOg46A",
       "method": "GET",
+      "features": {}
+    },
+    "contentDisclosureModalUpdateMutation": {
+      "url": "https://x.com/i/api/graphql/1krd8b9SDstju5nwug0ZpA/contentDisclosureModalUpdateMutation",
+      "queryId": "1krd8b9SDstju5nwug0ZpA",
+      "method": "POST",
+      "features": {}
+    },
+    "contentDisclosureModalRemoveMutation": {
+      "url": "https://x.com/i/api/graphql/I9onr3Eop_ZumF0fOWc8EQ/contentDisclosureModalRemoveMutation",
+      "queryId": "I9onr3Eop_ZumF0fOWc8EQ",
+      "method": "POST",
       "features": {}
     },
     "AccountParodyScreenImplV2ParodyLabelMutation": {
@@ -8347,8 +8287,8 @@
       "features": {}
     },
     "viewerQuery": {
-      "url": "https://x.com/i/api/graphql/VNDJhBbDKWIzHmR7xvScxA/viewerQuery",
-      "queryId": "VNDJhBbDKWIzHmR7xvScxA",
+      "url": "https://x.com/i/api/graphql/c7yTlPd4LJJnkC8UqGJUQw/viewerQuery",
+      "queryId": "c7yTlPd4LJJnkC8UqGJUQw",
       "method": "GET",
       "features": {}
     },
@@ -8356,6 +8296,12 @@
       "url": "https://x.com/i/api/graphql/bcGPFidA5Dph3K8N3kbBfA/useSaveWatchInfo_SaveWatchInfoMutation",
       "queryId": "bcGPFidA5Dph3K8N3kbBfA",
       "method": "POST",
+      "features": {}
+    },
+    "useLoadXMoneyApiLinkPreviewTransferLinkDetailsQuery": {
+      "url": "https://x.com/i/api/graphql/rhPJGX_j4vrC0IHZfdLXUw/useLoadXMoneyApiLinkPreviewTransferLinkDetailsQuery",
+      "queryId": "rhPJGX_j4vrC0IHZfdLXUw",
+      "method": "GET",
       "features": {}
     },
     "useLoadXMoneyApiLinkPreviewCheckoutSessionQuery": {
@@ -8574,24 +8520,6 @@
       "method": "GET",
       "features": {}
     },
-    "userHoverCardBodyQuery": {
-      "url": "https://x.com/i/api/graphql/B94jOdRuLcpfKcL3tcl1-g/userHoverCardBodyQuery",
-      "queryId": "B94jOdRuLcpfKcL3tcl1-g",
-      "method": "GET",
-      "features": {}
-    },
-    "userHoverCardCachedQuery": {
-      "url": "https://x.com/i/api/graphql/dBa1-Hp6EEJN6rlYpZBTfA/userHoverCardCachedQuery",
-      "queryId": "dBa1-Hp6EEJN6rlYpZBTfA",
-      "method": "GET",
-      "features": {}
-    },
-    "ArticleByTweetId": {
-      "url": "https://x.com/i/api/graphql/bmC5VmRgzWUQZWgha8AHyw/ArticleByTweetId",
-      "queryId": "bmC5VmRgzWUQZWgha8AHyw",
-      "method": "GET",
-      "features": {}
-    },
     "LoggedOutSubscriptionPaywallDataQuery": {
       "url": "https://x.com/i/api/graphql/tN6Y5-4V43X9NVX8m9jAwA/LoggedOutSubscriptionPaywallDataQuery",
       "queryId": "tN6Y5-4V43X9NVX8m9jAwA",
@@ -8634,10 +8562,22 @@
       "method": "GET",
       "features": {}
     },
-    "liveEventCardVideoQuery": {
-      "url": "https://x.com/i/api/graphql/wNLDyjB5SSDFoXy7nlXg2Q/liveEventCardVideoQuery",
-      "queryId": "wNLDyjB5SSDFoXy7nlXg2Q",
-      "method": "GET",
+    "usePaymentsSessionRefreshAuthTokenMutation": {
+      "url": "https://x.com/i/api/graphql/M67Z2AnC9wWtbigxEs6zjA/usePaymentsSessionRefreshAuthTokenMutation",
+      "queryId": "M67Z2AnC9wWtbigxEs6zjA",
+      "method": "POST",
+      "features": {}
+    },
+    "usePaymentsSessionCreateAuthTokenMutation": {
+      "url": "https://x.com/i/api/graphql/yieDVG3GAbxkcuiWeIXt5Q/usePaymentsSessionCreateAuthTokenMutation",
+      "queryId": "yieDVG3GAbxkcuiWeIXt5Q",
+      "method": "POST",
+      "features": {}
+    },
+    "usePaymentsSessionMutation": {
+      "url": "https://x.com/i/api/graphql/jrS6luzi2VuDNWvsG4ZSZA/usePaymentsSessionMutation",
+      "queryId": "jrS6luzi2VuDNWvsG4ZSZA",
+      "method": "POST",
       "features": {}
     },
     "PinnedTimelinesManagementSheetQuery": {
@@ -8746,12 +8686,6 @@
       "url": "https://x.com/i/api/graphql/-X2W306DsYIr_NlO6v3GZw/useUserInitialCommunitiesSpotlightQuery",
       "queryId": "-X2W306DsYIr_NlO6v3GZw",
       "method": "GET",
-      "features": {}
-    },
-    "postTranslationFeedbackMutation": {
-      "url": "https://x.com/i/api/graphql/sf1qaIEUoCnCpqHSJg-61Q/postTranslationFeedbackMutation",
-      "queryId": "sf1qaIEUoCnCpqHSJg-61Q",
-      "method": "POST",
       "features": {}
     },
     "InviteSpeakersQuery": {
@@ -8874,6 +8808,18 @@
       "method": "GET",
       "features": {}
     },
+    "userHoverCardBodyQuery": {
+      "url": "https://x.com/i/api/graphql/Z29SvwA4r8Afc_wHMrwZfQ/userHoverCardBodyQuery",
+      "queryId": "Z29SvwA4r8Afc_wHMrwZfQ",
+      "method": "GET",
+      "features": {}
+    },
+    "userHoverCardCachedQuery": {
+      "url": "https://x.com/i/api/graphql/nTdL9vr0pBDAPhatGB3f2w/userHoverCardCachedQuery",
+      "queryId": "nTdL9vr0pBDAPhatGB3f2w",
+      "method": "GET",
+      "features": {}
+    },
     "CommunitySelectQuery": {
       "url": "https://x.com/i/api/graphql/Lue1DfmoW2cc0225t_8z1w/CommunitySelectQuery",
       "queryId": "Lue1DfmoW2cc0225t_8z1w",
@@ -8976,6 +8922,12 @@
       "method": "GET",
       "features": {}
     },
+    "smartTagHoverCardQuery": {
+      "url": "https://x.com/i/api/graphql/foX3C6-uluC-QSwC7WsYBQ/smartTagHoverCardQuery",
+      "queryId": "foX3C6-uluC-QSwC7WsYBQ",
+      "method": "GET",
+      "features": {}
+    },
     "JobScreenQuery": {
       "url": "https://x.com/i/api/graphql/FcTvA4eO2nyBa638dOnNlQ/JobScreenQuery",
       "queryId": "FcTvA4eO2nyBa638dOnNlQ",
@@ -9072,9 +9024,15 @@
       "method": "POST",
       "features": {}
     },
-    "hashtagTypeaheadQuery": {
-      "url": "https://x.com/i/api/graphql/Yue6fuEIBEf-nAmyoIrPow/hashtagTypeaheadQuery",
-      "queryId": "Yue6fuEIBEf-nAmyoIrPow",
+    "gifPickerButtonQuery": {
+      "url": "https://x.com/i/api/graphql/dlKfvS2_6obFDC4KNs6pqg/gifPickerButtonQuery",
+      "queryId": "dlKfvS2_6obFDC4KNs6pqg",
+      "method": "GET",
+      "features": {}
+    },
+    "smartTagAttachmentCardQuery": {
+      "url": "https://x.com/i/api/graphql/udftOPQXpWlyKimahFfGGA/smartTagAttachmentCardQuery",
+      "queryId": "udftOPQXpWlyKimahFfGGA",
       "method": "GET",
       "features": {}
     },
@@ -9108,12 +9066,6 @@
       "method": "GET",
       "features": {}
     },
-    "composerTweetMediaQuery": {
-      "url": "https://x.com/i/api/graphql/o-ZthHAkDdABdR80AMx79A/composerTweetMediaQuery",
-      "queryId": "o-ZthHAkDdABdR80AMx79A",
-      "method": "GET",
-      "features": {}
-    },
     "SuperFollowsManageQuery": {
       "url": "https://x.com/i/api/graphql/9wSLGuGXeq_zKNUZYEAF6Q/SuperFollowsManageQuery",
       "queryId": "9wSLGuGXeq_zKNUZYEAF6Q",
@@ -9132,96 +9084,6 @@
       "method": "POST",
       "features": {}
     },
-    "communityPinItemPinMutation": {
-      "url": "https://x.com/i/api/graphql/TRJ-_ORQgQb2DFA9Z5YeSg/communityPinItemPinMutation",
-      "queryId": "TRJ-_ORQgQb2DFA9Z5YeSg",
-      "method": "POST",
-      "features": {}
-    },
-    "communityPinItemUnpinMutation": {
-      "url": "https://x.com/i/api/graphql/942OES60PKhALUGBhdi51Q/communityPinItemUnpinMutation",
-      "queryId": "942OES60PKhALUGBhdi51Q",
-      "method": "POST",
-      "features": {}
-    },
-    "conversationControlSubmenuQuery": {
-      "url": "https://x.com/i/api/graphql/lPuCb2Symyb3VyIwgRTyAw/conversationControlSubmenuQuery",
-      "queryId": "lPuCb2Symyb3VyIwgRTyAw",
-      "method": "GET",
-      "features": {}
-    },
-    "changeConversationControlPutMutation": {
-      "url": "https://x.com/i/api/graphql/JcC1R6di386zo9N1hzwT2g/changeConversationControlPutMutation",
-      "queryId": "JcC1R6di386zo9N1hzwT2g",
-      "method": "POST",
-      "features": {}
-    },
-    "changeConversationControlRegionsMutation": {
-      "url": "https://x.com/i/api/graphql/OCA4hZKzGqnR03K3pbwiwA/changeConversationControlRegionsMutation",
-      "queryId": "OCA4hZKzGqnR03K3pbwiwA",
-      "method": "POST",
-      "features": {}
-    },
-    "changeConversationControlDeleteMutation": {
-      "url": "https://x.com/i/api/graphql/TNey-5ne2xyvtZZzuFp1_Q/changeConversationControlDeleteMutation",
-      "queryId": "TNey-5ne2xyvtZZzuFp1_Q",
-      "method": "POST",
-      "features": {}
-    },
-    "deleteTweetMutation": {
-      "url": "https://x.com/i/api/graphql/6DqoQrCrai4VWFRVzm9pDg/deleteTweetMutation",
-      "queryId": "6DqoQrCrai4VWFRVzm9pDg",
-      "method": "POST",
-      "features": {}
-    },
-    "hideReplyItemMutation": {
-      "url": "https://x.com/i/api/graphql/1f7RxTcjV-lv-Ukb99gNtw/hideReplyItemMutation",
-      "queryId": "1f7RxTcjV-lv-Ukb99gNtw",
-      "method": "POST",
-      "features": {}
-    },
-    "hideReplyItemViewerQuery": {
-      "url": "https://x.com/i/api/graphql/4ZAxWN4wwwwtGMUUpWcXBA/hideReplyItemViewerQuery",
-      "queryId": "4ZAxWN4wwwwtGMUUpWcXBA",
-      "method": "GET",
-      "features": {}
-    },
-    "highlightItemQuery": {
-      "url": "https://x.com/i/api/graphql/EA8JGE6546iRHAicb2Skeg/highlightItemQuery",
-      "queryId": "EA8JGE6546iRHAicb2Skeg",
-      "method": "GET",
-      "features": {}
-    },
-    "highlightItemHighlightMutation": {
-      "url": "https://x.com/i/api/graphql/q4z-89ITdS2Yh084Id5KPg/highlightItemHighlightMutation",
-      "queryId": "q4z-89ITdS2Yh084Id5KPg",
-      "method": "POST",
-      "features": {}
-    },
-    "highlightItemUndoMutation": {
-      "url": "https://x.com/i/api/graphql/lx9JyiJERMsCyROrznuavg/highlightItemUndoMutation",
-      "queryId": "lx9JyiJERMsCyROrznuavg",
-      "method": "POST",
-      "features": {}
-    },
-    "pinTweetMutation": {
-      "url": "https://x.com/i/api/graphql/ReAecBenw5QY3kp2p59bPQ/pinTweetMutation",
-      "queryId": "ReAecBenw5QY3kp2p59bPQ",
-      "method": "POST",
-      "features": {}
-    },
-    "unpinTweetMutation": {
-      "url": "https://x.com/i/api/graphql/L5kEIFZ9TlPrs0S17s5vXA/unpinTweetMutation",
-      "queryId": "L5kEIFZ9TlPrs0S17s5vXA",
-      "method": "POST",
-      "features": {}
-    },
-    "unhideReplyMutation": {
-      "url": "https://x.com/i/api/graphql/_Jv2LKeUpKTfOn4JN8qIAQ/unhideReplyMutation",
-      "queryId": "_Jv2LKeUpKTfOn4JN8qIAQ",
-      "method": "POST",
-      "features": {}
-    },
     "usePaymentsAccountStatusQuery": {
       "url": "https://x.com/i/api/graphql/QJcsjMx0SFGQLmcamETmyQ/usePaymentsAccountStatusQuery",
       "queryId": "QJcsjMx0SFGQLmcamETmyQ",
@@ -9231,6 +9093,18 @@
     "usePaymentsIssueReportMutation": {
       "url": "https://x.com/i/api/graphql/Lko9MTXX3xrZ8DDkumk1Ww/usePaymentsIssueReportMutation",
       "queryId": "Lko9MTXX3xrZ8DDkumk1Ww",
+      "method": "POST",
+      "features": {}
+    },
+    "cashtagTypeaheadQuery": {
+      "url": "https://x.com/i/api/graphql/8BHPNHSEsQZwhozWKu35zQ/cashtagTypeaheadQuery",
+      "queryId": "8BHPNHSEsQZwhozWKu35zQ",
+      "method": "GET",
+      "features": {}
+    },
+    "leaveConversationMutation": {
+      "url": "https://x.com/i/api/graphql/mOFFV0205ENeaj1IqZNWKQ/leaveConversationMutation",
+      "queryId": "mOFFV0205ENeaj1IqZNWKQ",
       "method": "POST",
       "features": {}
     },
@@ -9259,20 +9133,20 @@
       "features": {}
     },
     "contentPageQuery": {
-      "url": "https://x.com/i/api/graphql/UuayDDyCJIGhIOKzpsmOdA/contentPageQuery",
-      "queryId": "UuayDDyCJIGhIOKzpsmOdA",
+      "url": "https://x.com/i/api/graphql/qGimXp98ZDdc7PxyfiiSaQ/contentPageQuery",
+      "queryId": "qGimXp98ZDdc7PxyfiiSaQ",
       "method": "GET",
       "features": {}
     },
     "liveDetailsQuery": {
-      "url": "https://x.com/i/api/graphql/cz2Y44XHSg1-IolqWHpNtw/liveDetailsQuery",
-      "queryId": "cz2Y44XHSg1-IolqWHpNtw",
+      "url": "https://x.com/i/api/graphql/QPhFdVpf01xjbJ6bSRxanQ/liveDetailsQuery",
+      "queryId": "QPhFdVpf01xjbJ6bSRxanQ",
       "method": "GET",
       "features": {}
     },
     "liveDetailsTimeSeriesQuery": {
-      "url": "https://x.com/i/api/graphql/WWnhraJ5KYZ20khZEDILug/liveDetailsTimeSeriesQuery",
-      "queryId": "WWnhraJ5KYZ20khZEDILug",
+      "url": "https://x.com/i/api/graphql/PuOwNyLxK6O1Rk4U-_yEmQ/liveDetailsTimeSeriesQuery",
+      "queryId": "PuOwNyLxK6O1Rk4U-_yEmQ",
       "method": "GET",
       "features": {}
     },
@@ -9283,8 +9157,8 @@
       "features": {}
     },
     "postDetailsProviderQuery": {
-      "url": "https://x.com/i/api/graphql/WjPUbbgQ8sPCaZxSwnrv1A/postDetailsProviderQuery",
-      "queryId": "WjPUbbgQ8sPCaZxSwnrv1A",
+      "url": "https://x.com/i/api/graphql/8a0N0Wjg02W6882evNnyzg/postDetailsProviderQuery",
+      "queryId": "8a0N0Wjg02W6882evNnyzg",
       "method": "GET",
       "features": {}
     },
@@ -9337,8 +9211,8 @@
       "features": {}
     },
     "videoDetailsProviderMediaPostsQuery": {
-      "url": "https://x.com/i/api/graphql/fzslMPeXmJaP7w071MMjRA/videoDetailsProviderMediaPostsQuery",
-      "queryId": "fzslMPeXmJaP7w071MMjRA",
+      "url": "https://x.com/i/api/graphql/7UnwD2ASd0glnAV9XMiPhw/videoDetailsProviderMediaPostsQuery",
+      "queryId": "7UnwD2ASd0glnAV9XMiPhw",
       "method": "GET",
       "features": {}
     },
@@ -9349,8 +9223,8 @@
       "features": {}
     },
     "videoListProviderQuery": {
-      "url": "https://x.com/i/api/graphql/lsr6F4Fr6P1ozI-uvgW2ZA/videoListProviderQuery",
-      "queryId": "lsr6F4Fr6P1ozI-uvgW2ZA",
+      "url": "https://x.com/i/api/graphql/2ZraxMUgBk_w11tJB7bGxw/videoListProviderQuery",
+      "queryId": "2ZraxMUgBk_w11tJB7bGxw",
       "method": "GET",
       "features": {}
     },
@@ -9438,15 +9312,9 @@
       "method": "POST",
       "features": {}
     },
-    "gifPickerButtonQuery": {
-      "url": "https://x.com/i/api/graphql/dlKfvS2_6obFDC4KNs6pqg/gifPickerButtonQuery",
-      "queryId": "dlKfvS2_6obFDC4KNs6pqg",
-      "method": "GET",
-      "features": {}
-    },
-    "mentionTypeaheadQuery": {
-      "url": "https://x.com/i/api/graphql/YH1-Q_Jrwxxw7fLChyvo8A/mentionTypeaheadQuery",
-      "queryId": "YH1-Q_Jrwxxw7fLChyvo8A",
+    "hashtagTypeaheadQuery": {
+      "url": "https://x.com/i/api/graphql/Yue6fuEIBEf-nAmyoIrPow/hashtagTypeaheadQuery",
+      "queryId": "Yue6fuEIBEf-nAmyoIrPow",
       "method": "GET",
       "features": {}
     },
@@ -9804,6 +9672,18 @@
       "method": "POST",
       "features": {}
     },
+    "autoTranslateSettingsButtonQuery": {
+      "url": "https://x.com/i/api/graphql/HRUnGa5D7lhiBWCK6f0ekQ/autoTranslateSettingsButtonQuery",
+      "queryId": "HRUnGa5D7lhiBWCK6f0ekQ",
+      "method": "GET",
+      "features": {}
+    },
+    "autoTranslateSettingsButtonSaveMutation": {
+      "url": "https://x.com/i/api/graphql/hffWjLb0BWezxaM2VqdQJg/autoTranslateSettingsButtonSaveMutation",
+      "queryId": "hffWjLb0BWezxaM2VqdQJg",
+      "method": "POST",
+      "features": {}
+    },
     "ProfileSpotlightsQuery": {
       "url": "https://x.com/i/api/graphql/mzoqrVGwk-YTSGME1dRfXQ/ProfileSpotlightsQuery",
       "queryId": "mzoqrVGwk-YTSGME1dRfXQ",
@@ -9972,16 +9852,16 @@
       "method": "GET",
       "features": {}
     },
-    "autoTranslateSettingsButtonQuery": {
-      "url": "https://x.com/i/api/graphql/HRUnGa5D7lhiBWCK6f0ekQ/autoTranslateSettingsButtonQuery",
-      "queryId": "HRUnGa5D7lhiBWCK6f0ekQ",
-      "method": "GET",
+    "useClientEducationFlagMutation": {
+      "url": "https://x.com/i/api/graphql/d4xIcusscQ1tzVMQ3BPQ-Q/useClientEducationFlagMutation",
+      "queryId": "d4xIcusscQ1tzVMQ3BPQ-Q",
+      "method": "POST",
       "features": {}
     },
-    "autoTranslateSettingsButtonSaveMutation": {
-      "url": "https://x.com/i/api/graphql/hffWjLb0BWezxaM2VqdQJg/autoTranslateSettingsButtonSaveMutation",
-      "queryId": "hffWjLb0BWezxaM2VqdQJg",
-      "method": "POST",
+    "clientEducationIfNeededQuery": {
+      "url": "https://x.com/i/api/graphql/Dc5XWdBH4h3osUw-YLckyA/clientEducationIfNeededQuery",
+      "queryId": "Dc5XWdBH4h3osUw-YLckyA",
+      "method": "GET",
       "features": {}
     },
     "useIDVerificationProcessVendorQuery": {
@@ -10044,27 +9924,9 @@
       "method": "GET",
       "features": {}
     },
-    "usePaymentsSessionRefreshAuthTokenMutation": {
-      "url": "https://x.com/i/api/graphql/M67Z2AnC9wWtbigxEs6zjA/usePaymentsSessionRefreshAuthTokenMutation",
-      "queryId": "M67Z2AnC9wWtbigxEs6zjA",
-      "method": "POST",
-      "features": {}
-    },
-    "usePaymentsSessionCreateAuthTokenMutation": {
-      "url": "https://x.com/i/api/graphql/yieDVG3GAbxkcuiWeIXt5Q/usePaymentsSessionCreateAuthTokenMutation",
-      "queryId": "yieDVG3GAbxkcuiWeIXt5Q",
-      "method": "POST",
-      "features": {}
-    },
-    "usePaymentsSessionMutation": {
-      "url": "https://x.com/i/api/graphql/jrS6luzi2VuDNWvsG4ZSZA/usePaymentsSessionMutation",
-      "queryId": "jrS6luzi2VuDNWvsG4ZSZA",
-      "method": "POST",
-      "features": {}
-    },
-    "tagPeopleTypeaheadQuery": {
-      "url": "https://x.com/i/api/graphql/H15XdtmQmtf7NKr1aT8-HQ/tagPeopleTypeaheadQuery",
-      "queryId": "H15XdtmQmtf7NKr1aT8-HQ",
+    "liveEventCardVideoQuery": {
+      "url": "https://x.com/i/api/graphql/nV-_RPfp4XancbArHwbT5Q/liveEventCardVideoQuery",
+      "queryId": "nV-_RPfp4XancbArHwbT5Q",
       "method": "GET",
       "features": {}
     },
@@ -10072,12 +9934,6 @@
       "url": "https://x.com/i/api/graphql/KVlJUSCh1B-KfOe1HxZ9kA/useNewsArticleQuery",
       "queryId": "KVlJUSCh1B-KfOe1HxZ9kA",
       "method": "GET",
-      "features": {}
-    },
-    "leaveConversationMutation": {
-      "url": "https://x.com/i/api/graphql/mOFFV0205ENeaj1IqZNWKQ/leaveConversationMutation",
-      "queryId": "mOFFV0205ENeaj1IqZNWKQ",
-      "method": "POST",
       "features": {}
     },
     "useGrokAttachmentPublishMutation": {
@@ -10141,8 +9997,8 @@
       "features": {}
     },
     "postListQuery": {
-      "url": "https://x.com/i/api/graphql/K9vEYxnG-hefvyy6-zwzaA/postListQuery",
-      "queryId": "K9vEYxnG-hefvyy6-zwzaA",
+      "url": "https://x.com/i/api/graphql/Za9-aiSxqqLDXUNFg6XuGA/postListQuery",
+      "queryId": "Za9-aiSxqqLDXUNFg6XuGA",
       "method": "GET",
       "features": {}
     },
@@ -10182,6 +10038,12 @@
       "method": "POST",
       "features": {}
     },
+    "composerTweetMediaQuery": {
+      "url": "https://x.com/i/api/graphql/ySGc-PsyqrUvp7WID8xERg/composerTweetMediaQuery",
+      "queryId": "ySGc-PsyqrUvp7WID8xERg",
+      "method": "GET",
+      "features": {}
+    },
     "CommunitiesSearchQuery": {
       "url": "https://x.com/i/api/graphql/HKgnJbw10TZW41Na4ToaSw/CommunitiesSearchQuery",
       "queryId": "HKgnJbw10TZW41Na4ToaSw",
@@ -10197,6 +10059,102 @@
     "TopicTimelineQuery": {
       "url": "https://x.com/i/api/graphql/Cxnq5D_m4Gzus6zjPptTFQ/TopicTimelineQuery",
       "queryId": "Cxnq5D_m4Gzus6zjPptTFQ",
+      "method": "GET",
+      "features": {}
+    },
+    "communityPinItemPinMutation": {
+      "url": "https://x.com/i/api/graphql/TRJ-_ORQgQb2DFA9Z5YeSg/communityPinItemPinMutation",
+      "queryId": "TRJ-_ORQgQb2DFA9Z5YeSg",
+      "method": "POST",
+      "features": {}
+    },
+    "communityPinItemUnpinMutation": {
+      "url": "https://x.com/i/api/graphql/942OES60PKhALUGBhdi51Q/communityPinItemUnpinMutation",
+      "queryId": "942OES60PKhALUGBhdi51Q",
+      "method": "POST",
+      "features": {}
+    },
+    "conversationControlSubmenuQuery": {
+      "url": "https://x.com/i/api/graphql/lPuCb2Symyb3VyIwgRTyAw/conversationControlSubmenuQuery",
+      "queryId": "lPuCb2Symyb3VyIwgRTyAw",
+      "method": "GET",
+      "features": {}
+    },
+    "changeConversationControlPutMutation": {
+      "url": "https://x.com/i/api/graphql/JcC1R6di386zo9N1hzwT2g/changeConversationControlPutMutation",
+      "queryId": "JcC1R6di386zo9N1hzwT2g",
+      "method": "POST",
+      "features": {}
+    },
+    "changeConversationControlRegionsMutation": {
+      "url": "https://x.com/i/api/graphql/OCA4hZKzGqnR03K3pbwiwA/changeConversationControlRegionsMutation",
+      "queryId": "OCA4hZKzGqnR03K3pbwiwA",
+      "method": "POST",
+      "features": {}
+    },
+    "changeConversationControlDeleteMutation": {
+      "url": "https://x.com/i/api/graphql/TNey-5ne2xyvtZZzuFp1_Q/changeConversationControlDeleteMutation",
+      "queryId": "TNey-5ne2xyvtZZzuFp1_Q",
+      "method": "POST",
+      "features": {}
+    },
+    "deleteTweetMutation": {
+      "url": "https://x.com/i/api/graphql/6DqoQrCrai4VWFRVzm9pDg/deleteTweetMutation",
+      "queryId": "6DqoQrCrai4VWFRVzm9pDg",
+      "method": "POST",
+      "features": {}
+    },
+    "hideReplyItemMutation": {
+      "url": "https://x.com/i/api/graphql/1f7RxTcjV-lv-Ukb99gNtw/hideReplyItemMutation",
+      "queryId": "1f7RxTcjV-lv-Ukb99gNtw",
+      "method": "POST",
+      "features": {}
+    },
+    "hideReplyItemViewerQuery": {
+      "url": "https://x.com/i/api/graphql/dQt9H3FyNLpd79m_WoRbFQ/hideReplyItemViewerQuery",
+      "queryId": "dQt9H3FyNLpd79m_WoRbFQ",
+      "method": "GET",
+      "features": {}
+    },
+    "highlightItemQuery": {
+      "url": "https://x.com/i/api/graphql/EA8JGE6546iRHAicb2Skeg/highlightItemQuery",
+      "queryId": "EA8JGE6546iRHAicb2Skeg",
+      "method": "GET",
+      "features": {}
+    },
+    "highlightItemHighlightMutation": {
+      "url": "https://x.com/i/api/graphql/q4z-89ITdS2Yh084Id5KPg/highlightItemHighlightMutation",
+      "queryId": "q4z-89ITdS2Yh084Id5KPg",
+      "method": "POST",
+      "features": {}
+    },
+    "highlightItemUndoMutation": {
+      "url": "https://x.com/i/api/graphql/lx9JyiJERMsCyROrznuavg/highlightItemUndoMutation",
+      "queryId": "lx9JyiJERMsCyROrznuavg",
+      "method": "POST",
+      "features": {}
+    },
+    "pinTweetMutation": {
+      "url": "https://x.com/i/api/graphql/ReAecBenw5QY3kp2p59bPQ/pinTweetMutation",
+      "queryId": "ReAecBenw5QY3kp2p59bPQ",
+      "method": "POST",
+      "features": {}
+    },
+    "unpinTweetMutation": {
+      "url": "https://x.com/i/api/graphql/L5kEIFZ9TlPrs0S17s5vXA/unpinTweetMutation",
+      "queryId": "L5kEIFZ9TlPrs0S17s5vXA",
+      "method": "POST",
+      "features": {}
+    },
+    "unhideReplyMutation": {
+      "url": "https://x.com/i/api/graphql/_Jv2LKeUpKTfOn4JN8qIAQ/unhideReplyMutation",
+      "queryId": "_Jv2LKeUpKTfOn4JN8qIAQ",
+      "method": "POST",
+      "features": {}
+    },
+    "composerCardPreviewQuery": {
+      "url": "https://x.com/i/api/graphql/C1r84YfBL_DG4qOwIaQfjA/composerCardPreviewQuery",
+      "queryId": "C1r84YfBL_DG4qOwIaQfjA",
       "method": "GET",
       "features": {}
     },
@@ -10236,21 +10194,87 @@
       "method": "GET",
       "features": {}
     },
-    "cancelFollowRequestMutation": {
-      "url": "https://x.com/i/api/graphql/46LY_rIBJx7QNZ6ziF9ROg/cancelFollowRequestMutation",
-      "queryId": "46LY_rIBJx7QNZ6ziF9ROg",
+    "shareButtonRemoveFromFolderMutation": {
+      "url": "https://x.com/i/api/graphql/SY9QbhwNFyBWejAW_g3OmQ/shareButtonRemoveFromFolderMutation",
+      "queryId": "SY9QbhwNFyBWejAW_g3OmQ",
       "method": "POST",
+      "features": {}
+    },
+    "tagPeopleTypeaheadQuery": {
+      "url": "https://x.com/i/api/graphql/H15XdtmQmtf7NKr1aT8-HQ/tagPeopleTypeaheadQuery",
+      "queryId": "H15XdtmQmtf7NKr1aT8-HQ",
+      "method": "GET",
+      "features": {}
+    },
+    "videoEditModalVideoDownloadsQuery": {
+      "url": "https://x.com/i/api/graphql/wNaBkzVfM21koxRr3iCuAQ/videoEditModalVideoDownloadsQuery",
+      "queryId": "wNaBkzVfM21koxRr3iCuAQ",
+      "method": "GET",
+      "features": {}
+    },
+    "tweetMediaQuery": {
+      "url": "https://x.com/i/api/graphql/yBfVrwC1P6YBnv2EGfIwdg/tweetMediaQuery",
+      "queryId": "yBfVrwC1P6YBnv2EGfIwdg",
+      "method": "GET",
+      "features": {}
+    },
+    "altTextReminderPreferenceQuery": {
+      "url": "https://x.com/i/api/graphql/sFKwzoLBwtm9vXzpVNF5lA/altTextReminderPreferenceQuery",
+      "queryId": "sFKwzoLBwtm9vXzpVNF5lA",
+      "method": "GET",
+      "features": {}
+    },
+    "cashtagAttachmentsExactMatchQuery": {
+      "url": "https://x.com/i/api/graphql/VrEkUh11rXqw9Lm9YNlnHw/cashtagAttachmentsExactMatchQuery",
+      "queryId": "VrEkUh11rXqw9Lm9YNlnHw",
+      "method": "GET",
+      "features": {}
+    },
+    "composerQuotedTweetQuery": {
+      "url": "https://x.com/i/api/graphql/zSwWiq1kPEzKmbLvtY4vkg/composerQuotedTweetQuery",
+      "queryId": "zSwWiq1kPEzKmbLvtY4vkg",
+      "method": "GET",
+      "features": {}
+    },
+    "composerReplyRecipientsPickerQuery": {
+      "url": "https://x.com/i/api/graphql/v7EToGfbcSXZmBNBJp6xeg/composerReplyRecipientsPickerQuery",
+      "queryId": "v7EToGfbcSXZmBNBJp6xeg",
+      "method": "GET",
+      "features": {}
+    },
+    "mediaUploadFromMediaIdQuery": {
+      "url": "https://x.com/i/api/graphql/LOCSEHeZPL-CxOOw3kUgxw/mediaUploadFromMediaIdQuery",
+      "queryId": "LOCSEHeZPL-CxOOw3kUgxw",
+      "method": "GET",
+      "features": {}
+    },
+    "createTweetNoteTweetMutation": {
+      "url": "https://x.com/i/api/graphql/Bon3Eb993oBh37byIClZbw/createTweetNoteTweetMutation",
+      "queryId": "Bon3Eb993oBh37byIClZbw",
+      "method": "POST",
+      "features": {}
+    },
+    "repostQuotedPostMutation": {
+      "url": "https://x.com/i/api/graphql/U24oXI7C52VA2tfibxpb3A/repostQuotedPostMutation",
+      "queryId": "U24oXI7C52VA2tfibxpb3A",
+      "method": "POST",
+      "features": {}
+    },
+    "repostQuotedPostScribeItemQuery": {
+      "url": "https://x.com/i/api/graphql/LJb63uSCWrNIG7b357YZBA/repostQuotedPostScribeItemQuery",
+      "queryId": "LJb63uSCWrNIG7b357YZBA",
+      "method": "GET",
+      "features": {}
+    },
+    "replyBoostUpsellQuery": {
+      "url": "https://x.com/i/api/graphql/WrkCfv6IoNxxEBkVghIhYA/replyBoostUpsellQuery",
+      "queryId": "WrkCfv6IoNxxEBkVghIhYA",
+      "method": "GET",
       "features": {}
     },
     "usePremiumPaywallOnLoadMutation": {
       "url": "https://x.com/i/api/graphql/F6gikc1Bwzry7oHMrdrYzg/usePremiumPaywallOnLoadMutation",
       "queryId": "F6gikc1Bwzry7oHMrdrYzg",
-      "method": "POST",
-      "features": {}
-    },
-    "shareButtonRemoveFromFolderMutation": {
-      "url": "https://x.com/i/api/graphql/SY9QbhwNFyBWejAW_g3OmQ/shareButtonRemoveFromFolderMutation",
-      "queryId": "SY9QbhwNFyBWejAW_g3OmQ",
       "method": "POST",
       "features": {}
     },
@@ -10500,18 +10524,6 @@
       "method": "POST",
       "features": {}
     },
-    "contentDisclosureModalUpdateMutation": {
-      "url": "https://x.com/i/api/graphql/1krd8b9SDstju5nwug0ZpA/contentDisclosureModalUpdateMutation",
-      "queryId": "1krd8b9SDstju5nwug0ZpA",
-      "method": "POST",
-      "features": {}
-    },
-    "contentDisclosureModalRemoveMutation": {
-      "url": "https://x.com/i/api/graphql/I9onr3Eop_ZumF0fOWc8EQ/contentDisclosureModalRemoveMutation",
-      "queryId": "I9onr3Eop_ZumF0fOWc8EQ",
-      "method": "POST",
-      "features": {}
-    },
     "ConversationItem_RenameConversationMutation": {
       "url": "https://x.com/i/api/graphql/bGjN_WgGMm3ugR5LI9MyAA/ConversationItem_RenameConversationMutation",
       "queryId": "bGjN_WgGMm3ugR5LI9MyAA",
@@ -10527,12 +10539,6 @@
     "ConsentScreen_xprofileMutation": {
       "url": "https://x.com/i/api/graphql/4RvEtxr03YPi6jxZZ_PkoQ/ConsentScreen_xprofileMutation",
       "queryId": "4RvEtxr03YPi6jxZZ_PkoQ",
-      "method": "POST",
-      "features": {}
-    },
-    "broadcastViewerSessionMutation": {
-      "url": "https://x.com/i/api/graphql/wFTcxlvdzE_sGOARhfP_rg/broadcastViewerSessionMutation",
-      "queryId": "wFTcxlvdzE_sGOARhfP_rg",
       "method": "POST",
       "features": {}
     },
