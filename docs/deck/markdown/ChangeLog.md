@@ -9644,3 +9644,16 @@
 - payments_auth_token_with_jwt_enabled<br>
 #### remove<br>
 - None<br>
+## 2026/12/01<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- manage_store_source_app<br>
+- xchat_grok_bots_claim_gating_enabled<br>
+- responsive_web_grok_usage_limit_x_subscription_switch_enabled<br>
+#### remove<br>
+- None<br>
