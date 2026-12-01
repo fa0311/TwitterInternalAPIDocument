@@ -558,21 +558,21 @@ This document is entirely auto-generated and may contain errors.<br>
 
 ```internal process
 # Error
-{"Default":"function()"{"children":"e","style":"t","type":n="audiospace"}{var i;let o;return()(0,a.jsx){"...()":{"...()(0,l.nQ)":"_","colors":[o.primary,o.secondary],"locations":[-.1505,1.0496]}}},"Animated":"function()"{let t;return()(0,a.jsx){"style":[c.container,e.style],"children":"()(0,a.jsx)"{...
+{"Default":"function()"{"children":"e","style":"t","type":n="audiospace"}{var i;let o;return()(0,a.jsx){"...()":{"...()(0,l.nQ)":"_","colors":[o.primary,o.secondary],"locations":[-.1505,1.0496]}}},"Animated":"function()"{let t;return()(0,a.jsx){"style":[d.container,e.style],"children":"()(0,a.jsx)"{...
 ```
 | constant      | value        |
 |:--------------|:-------------|
-| superFollower | d().fc065ee4 |
+| superFollower | c().fc065ee4 |
 
 | constant      | value                                                                                                                                                                                                                  |
 |:--------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| superFollower | {'graphic': 'h.default', 'headline': 'd().e453f536', 'subtext': 'd().bd4cb7a0', 'actionLabel': 'd().g7099a02', 'actionLink': 'https://help.x.com/using-twitter/subscriptions', 'secondaryActionLabel': 'd().c2637ef6'} |
+| superFollower | {'graphic': 'h.default', 'headline': 'c().e453f536', 'subtext': 'c().bd4cb7a0', 'actionLabel': 'c().g7099a02', 'actionLink': 'https://help.x.com/using-twitter/subscriptions', 'secondaryActionLabel': 'c().c2637ef6'} |
 
 | constant        | value        |
 |:----------------|:-------------|
-| followsYou      | d().efb17190 |
-| superFollowsYou | d().g57b5f6c |
-| superFollower   | d().a77a27c0 |
+| followsYou      | c().efb17190 |
+| superFollowsYou | c().g57b5f6c |
+| superFollower   | c().a77a27c0 |
 
 | constant        | value   |
 |:----------------|:--------|
@@ -2073,10 +2073,6 @@ This document is entirely auto-generated and may contain errors.<br>
 | SUCCESS    | rweb/promotedContent/LOG_SUCCESS |
 | FAILURE    | rweb/promotedContent/LOG_FAILURE |
 
-```internal process
-# Error
-{"₊":"+","₋":"-","₌":"=","₍":"()","₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9",ₐ:"a",ₑ:"e",ₕ:"h",ᵢ:"i",ⱼ:"j",ₖ:"k",ₗ:"l",ₘ:"m",ₙ:"n",ₒ:"o",ₚ:"p",ᵣ:"r",ₛ:"s",ₜ:"t",ᵤ:"u",ᵥ:"v",ₓ:"x",ᵦ:"β",ᵧ:"γ",ᵨ:"ρ",ᵩ:"ϕ",ᵪ:"χ","⁺":"+","⁻":"-","⁼":"=","⁽":"(\",\"₎\":\")","⁰":"0","¹...
-```
 | constant   | value      |
 |:-----------|:-----------|
 | GROUP      | GroupDm    |
@@ -4851,11 +4847,11 @@ This document is entirely auto-generated and may contain errors.<br>
 |:-----------|:--------|
 | SENSITIVE  | f       |
 | BLOCKED    | g       |
-| BLOCKED_BY | b       |
+| BLOCKED_BY | y       |
 
 ```internal process
 # Error
-{[f]:{"title":"d().j32d345e","button":"d().c3d89aca","body":"void 0"},[g]:{"title":"d().a01d5a7c","body":"()"{"screenName":"e"}"0",m.jsxd(=>).I18NFormatMessage,{"$i18n":"cc70dc63","screenName":"e","children":"()(0,m.jsx)"{"link":"_","children":"d().i859a9d4"}}},[b]:{"title":"d().b2311b70","body":"d(...
+{[f]:{"title":"d().j32d345e","button":"d().c3d89aca","body":"void 0"},[g]:{"title":"d().a01d5a7c","body":"()"{"screenName":"e"}"0",m.jsxd(=>).I18NFormatMessage,{"$i18n":"cc70dc63","screenName":"e","children":"()(0,m.jsx)"{"link":"_","children":"d().i859a9d4"}}},[y]:{"title":"d().b2311b70","body":"d(...
 ```
 | constant             | value     |
 |:---------------------|:----------|
@@ -10400,6 +10396,10 @@ This document is entirely auto-generated and may contain errors.<br>
 | lightning          | lightning          |
 | arrows             | arrows             |
 
+```internal process
+# Error
+{"₊":"+","₋":"-","₌":"=","₍":"()","₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9",ₐ:"a",ₑ:"e",ₕ:"h",ᵢ:"i",ⱼ:"j",ₖ:"k",ₗ:"l",ₘ:"m",ₙ:"n",ₒ:"o",ₚ:"p",ᵣ:"r",ₛ:"s",ₜ:"t",ᵤ:"u",ᵥ:"v",ₓ:"x",ᵦ:"β",ᵧ:"γ",ᵨ:"ρ",ᵩ:"ϕ",ᵪ:"χ","⁺":"+","⁻":"-","⁼":"=","⁽":"(\",\"₎\":\")","⁰":"0","¹...
+```
 | constant             | value                |
 |:---------------------|:---------------------|
 | FacepileGroup        | FacepileGroup        |
@@ -15079,8 +15079,8 @@ This document is entirely auto-generated and may contain errors.<br>
 
 | constant   | value               |
 |:-----------|:--------------------|
-| today      | h().relativeDays()  |
-| tomorrow   | h(0).relativeDays() |
+| today      | f().relativeDays()  |
+| tomorrow   | f(0).relativeDays() |
 
 | constant     | value        |
 |:-------------|:-------------|
@@ -19329,44 +19329,44 @@ This document is entirely auto-generated and may contain errors.<br>
 | constant                          | value   |
 |:----------------------------------|:--------|
 | __proto__                         | null    |
-| fixNegotiationNeeded              | ox      |
-| shimAddTrackRemoveTrack           | ok      |
-| shimAddTrackRemoveTrackWithNative | ov      |
-| shimGetSendersWithDtmf            | oy      |
-| shimGetUserMedia                  | om      |
-| shimMediaStream                   | og      |
-| shimOnTrack                       | of      |
-| shimPeerConnection                | oC      |
-| shimSenderReceiverGetStats        | ob      |
+| fixNegotiationNeeded              | rx      |
+| shimAddTrackRemoveTrack           | rk      |
+| shimAddTrackRemoveTrackWithNative | rv      |
+| shimGetSendersWithDtmf            | ry      |
+| shimGetUserMedia                  | rm      |
+| shimMediaStream                   | rg      |
+| shimOnTrack                       | rf      |
+| shimPeerConnection                | rC      |
+| shimSenderReceiverGetStats        | rb      |
 
 ```internal process
 # Error
-{"__proto__":"null","shimAddTransceiver":"oP","shimCreateAnswer":"oD","shimCreateOffer":"oM","shimGetDisplayMedia":"function()"{e.navigator.mediaDevices&&"getDisplayMedia"in e.navigator.mediaDevices||e.navigator.mediaDevices&&(){"if()"{let e=new DOMException();return e.name="NotFoundError",e.code=8,...
+{"__proto__":"null","shimAddTransceiver":"rP","shimCreateAnswer":"rD","shimCreateOffer":"rM","shimGetDisplayMedia":"function()"{e.navigator.mediaDevices&&"getDisplayMedia"in e.navigator.mediaDevices||e.navigator.mediaDevices&&(){"if()"{let e=new DOMException();return e.name="NotFoundError",e.code=8,...
 ```
 | constant                  | value   |
 |:--------------------------|:--------|
 | __proto__                 | null    |
-| shimAudioContext          | oW      |
-| shimCallbacksAPI          | oF      |
-| shimConstraints           | oU      |
-| shimCreateOfferLegacy     | oV      |
-| shimGetUserMedia          | oB      |
-| shimLocalStreamsAPI       | oO      |
-| shimRTCIceServerUrls      | oz      |
-| shimRemoteStreamsAPI      | oN      |
-| shimTrackEventTransceiver | oH      |
+| shimAudioContext          | rW      |
+| shimCallbacksAPI          | rF      |
+| shimConstraints           | rU      |
+| shimCreateOfferLegacy     | rV      |
+| shimGetUserMedia          | rB      |
+| shimLocalStreamsAPI       | rO      |
+| shimRTCIceServerUrls      | rz      |
+| shimRemoteStreamsAPI      | rN      |
+| shimTrackEventTransceiver | rH      |
 
 | constant                             | value   |
 |:-------------------------------------|:--------|
 | __proto__                            | null    |
-| removeExtmapAllowMixed               | o1      |
-| shimAddIceCandidateNullOrEmpty       | o2      |
-| shimConnectionState                  | o0      |
-| shimMaxMessageSize                   | oQ      |
-| shimParameterlessSetLocalDescription | o4      |
-| shimRTCIceCandidate                  | oY      |
-| shimRTCIceCandidateRelayProtocol     | oX      |
-| shimSendThrowTypeError               | oZ      |
+| removeExtmapAllowMixed               | r1      |
+| shimAddIceCandidateNullOrEmpty       | r2      |
+| shimConnectionState                  | r0      |
+| shimMaxMessageSize                   | rQ      |
+| shimParameterlessSetLocalDescription | r4      |
+| shimRTCIceCandidate                  | rY      |
+| shimRTCIceCandidateRelayProtocol     | rX      |
+| shimSendThrowTypeError               | rZ      |
 
 | constant   | value    |
 |:-----------|:---------|
@@ -20599,9 +20599,9 @@ This document is entirely auto-generated and may contain errors.<br>
 | interest           | {'backgroundColor': 'green50', 'color': 'green500', 'bold': '!1', 'fontSize': 'subtext1', 'fontWeight': 'medium'}                            |
 | mostPopular        | {'backgroundColor': 'purple50', 'color': 'purple900', 'bold': '!0', 'fontSize': 'subtext3'}                                                  |
 | priority           | {'backgroundColor': 'blue50', 'color': 'blue900', 'bold': '!0', 'fontSize': 'subtext3'}                                                      |
-| alt                | B                                                                                                                                            |
-| gif                | B                                                                                                                                            |
-| hd                 | B                                                                                                                                            |
+| alt                | E                                                                                                                                            |
+| gif                | E                                                                                                                                            |
+| hd                 | E                                                                                                                                            |
 | likedByAuthor      | {'backgroundColor': 'gray50', 'bold': '!1', 'color': 'gray700'}                                                                              |
 | urlCardTitle       | {'align': 'left', 'backgroundColor': 'translucentBlack77', 'bold': '!1', 'color': 'white', 'numberOfLines': '1', 'textOverflow': 'ellipsis'} |
 | modBadge           | {'backgroundColor': 'gray900', 'bold': '!0', 'color': 'gray0', 'fontSize': 'subtext3'}                                                       |
@@ -20639,7 +20639,7 @@ This document is entirely auto-generated and may contain errors.<br>
 | constant    | value     |
 |:------------|:----------|
 | memberships | []        |
-| fetchStatus | i.Ay.NONE |
+| fetchStatus | n.Ay.NONE |
 
 | constant   | value                   |
 |:-----------|:------------------------|
@@ -24341,11 +24341,11 @@ This document is entirely auto-generated and may contain errors.<br>
 | constant      | value   |
 |:--------------|:--------|
 | commerce-core | s       |
-| commerce-ui   | 4.78.1  |
+| commerce-ui   | 4.82.0  |
 
 ```internal process
 # Error
-{"versions":"Object.freeze()"{"commerce-core":"s","commerce-ui":"4.78.1"}}
+{"versions":"Object.freeze()"{"commerce-core":"s","commerce-ui":"4.82.0"}}
 ```
 | constant        | value           |
 |:----------------|:----------------|
