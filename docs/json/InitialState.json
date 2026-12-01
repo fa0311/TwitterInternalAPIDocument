@@ -9348,7 +9348,7 @@
           "value": "false"
         },
         "timeline_scroll_pointer_events_optimization": {
-          "value": "true"
+          "value": "false"
         },
         "topic_landing_page_clearer_controls_enabled": {
           "value": "true"
@@ -10372,12 +10372,6 @@
         ],
         "responsive_web_verified_organizations_application_requirements_enabled": [
           "premium_business_application_redesign_19473"
-        ],
-        "grok_xweb_paid_quota_upsell_enabled": [
-          "grok_xweb_paid_quota_upsell_19862"
-        ],
-        "timeline_scroll_pointer_events_optimization": [
-          "timeline_pointer_events_19084"
         ]
       },
       "impressions": {
@@ -10386,24 +10380,14 @@
           "bucket": "treatment",
           "version": "1"
         },
-        "grok_xweb_paid_quota_upsell_19862": {
-          "key": "grok_xweb_paid_quota_upsell_19862",
-          "bucket": "control",
-          "version": "3"
-        },
         "premium_business_application_redesign_19473": {
           "key": "premium_business_application_redesign_19473",
           "bucket": "control",
           "version": "4"
-        },
-        "timeline_pointer_events_19084": {
-          "key": "timeline_pointer_events_19084",
-          "bucket": "treatment",
-          "version": "5"
         }
       },
       "keysRead": {},
-      "settingsVersion": "457f54d5b951a41752769633cd18e45f"
+      "settingsVersion": "b8291d4383696c3332215de563351b44"
     },
     "debug": {},
     "featureSetToken": "871cdf24ce8906f2cf5ccb662fd21c360c012672",

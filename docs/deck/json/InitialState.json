@@ -690,6 +690,9 @@
       "complat_compact_phone_checkout_arm": {
         "value": "compact"
       },
+      "complat_cursor_merge_web_enabled": {
+        "value": "false"
+      },
       "complat_enabled": {
         "value": "true"
       },
@@ -710,6 +713,15 @@
       },
       "complat_premium_hub_upgrade_card_enabled": {
         "value": "true"
+      },
+      "complat_replacement_upgrade_android_arm": {
+        "value": ""
+      },
+      "complat_replacement_upgrade_arm": {
+        "value": ""
+      },
+      "complat_replacement_upgrade_web_arm": {
+        "value": ""
       },
       "complat_responsive_web_castle_minting_enabled": {
         "value": "false"
@@ -1398,6 +1410,9 @@
       },
       "payments_auth_token_enabled": {
         "value": "true"
+      },
+      "payments_auth_token_with_jwt_enabled": {
+        "value": "false"
       },
       "payments_forward_with_enabled": {
         "value": "true"
@@ -2936,7 +2951,7 @@
         "value": "true"
       },
       "responsive_web_supervision_entrypoint_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "responsive_web_suppress_app_button_banner_suppressed": {
         "value": "false"
@@ -4985,7 +5000,7 @@
         "value": "9223372036854775807"
       },
       "xchat_grok_bots": {
-        "value": "false"
+        "value": "true"
       },
       "xchat_grok_bots_transcript_page_size": {
         "value": "50"
@@ -5772,6 +5787,9 @@
         "complat_compact_phone_checkout_arm": {
           "value": "compact"
         },
+        "complat_cursor_merge_web_enabled": {
+          "value": "true"
+        },
         "complat_enabled": {
           "value": "true"
         },
@@ -5792,6 +5810,15 @@
         },
         "complat_premium_hub_upgrade_card_enabled": {
           "value": "true"
+        },
+        "complat_replacement_upgrade_android_arm": {
+          "value": ""
+        },
+        "complat_replacement_upgrade_arm": {
+          "value": ""
+        },
+        "complat_replacement_upgrade_web_arm": {
+          "value": ""
         },
         "complat_responsive_web_castle_minting_enabled": {
           "value": "false"
@@ -6480,6 +6507,9 @@
         },
         "payments_auth_token_enabled": {
           "value": "true"
+        },
+        "payments_auth_token_with_jwt_enabled": {
+          "value": "false"
         },
         "payments_forward_with_enabled": {
           "value": "true"
@@ -9328,7 +9358,7 @@
           "value": "false"
         },
         "timeline_scroll_pointer_events_optimization": {
-          "value": "true"
+          "value": "false"
         },
         "topic_landing_page_clearer_controls_enabled": {
           "value": "true"
@@ -10352,12 +10382,6 @@
         ],
         "responsive_web_verified_organizations_application_requirements_enabled": [
           "premium_business_application_redesign_19473"
-        ],
-        "grok_xweb_paid_quota_upsell_enabled": [
-          "grok_xweb_paid_quota_upsell_19862"
-        ],
-        "timeline_scroll_pointer_events_optimization": [
-          "timeline_pointer_events_19084"
         ]
       },
       "impressions": {
@@ -10366,27 +10390,17 @@
           "bucket": "treatment",
           "version": "1"
         },
-        "grok_xweb_paid_quota_upsell_19862": {
-          "key": "grok_xweb_paid_quota_upsell_19862",
-          "bucket": "control",
-          "version": "3"
-        },
         "premium_business_application_redesign_19473": {
           "key": "premium_business_application_redesign_19473",
           "bucket": "control",
           "version": "4"
-        },
-        "timeline_pointer_events_19084": {
-          "key": "timeline_pointer_events_19084",
-          "bucket": "treatment",
-          "version": "5"
         }
       },
       "keysRead": {},
-      "settingsVersion": "3f1b2b46964b107a7a2b28156944e8f7"
+      "settingsVersion": "723bcc307d83220d95bbe1893bc3ad23"
     },
     "debug": {},
-    "featureSetToken": "c0c6dfc087db4f3ba7ec7ac61acf3c221448c65f",
+    "featureSetToken": "871cdf24ce8906f2cf5ccb662fd21c360c012672",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}

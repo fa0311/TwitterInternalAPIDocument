@@ -1,7 +1,7 @@
 {
   "env": "prod",
   "isCanary": "false",
-  "sha": "51b6321fed77f8e16694b439ae462863e2dd5816",
+  "sha": "deb8735ea79da7a7ef2b2c271aa7a279956b4f0c",
   "isLoggedIn": "true",
   "isTwoffice": "false",
   "hasMultiAccountCookie": "true",
@@ -10,7 +10,7 @@
     "rweb",
     "msw"
   ],
-  "serverDate": "1795986486668",
+  "serverDate": "1796072961734",
   "cookies": {
     "version": "1661819456366",
     "fetchedTime": "1661971138705",

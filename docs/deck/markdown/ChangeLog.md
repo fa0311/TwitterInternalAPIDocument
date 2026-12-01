@@ -9629,3 +9629,18 @@
 - subscriptions_upsells_home_sidebar_grok_bot_offer_black_friday<br>
 #### remove<br>
 - xchat_group_description_enabled<br>
+## 2026/11/30<br>
+### API<br>
+#### add<br>
+- useLoadXMoneyApiLinkPreviewTransferLinkDetailsQuery<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- complat_cursor_merge_web_enabled<br>
+- complat_replacement_upgrade_android_arm<br>
+- complat_replacement_upgrade_arm<br>
+- complat_replacement_upgrade_web_arm<br>
+- payments_auth_token_with_jwt_enabled<br>
+#### remove<br>
+- None<br>
