@@ -50111,8 +50111,8 @@
   {
     "n": "",
     "exports": {
-      "queryId": "wFTcxlvdzE_sGOARhfP_rg",
-      "operationName": "broadcastViewerSessionMutation",
+      "queryId": "igfzSylm2VIW-ooc4Eh7nA",
+      "operationName": "sendLiveChatMutation",
       "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
@@ -50124,8 +50124,177 @@
   {
     "n": "",
     "exports": {
-      "queryId": "igfzSylm2VIW-ooc4Eh7nA",
-      "operationName": "sendLiveChatMutation",
+      "queryId": "C1r84YfBL_DG4qOwIaQfjA",
+      "operationName": "composerCardPreviewQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "wNaBkzVfM21koxRr3iCuAQ",
+      "operationName": "videoEditModalVideoDownloadsQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "yBfVrwC1P6YBnv2EGfIwdg",
+      "operationName": "tweetMediaQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "sFKwzoLBwtm9vXzpVNF5lA",
+      "operationName": "altTextReminderPreferenceQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "VrEkUh11rXqw9Lm9YNlnHw",
+      "operationName": "cashtagAttachmentsExactMatchQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "zSwWiq1kPEzKmbLvtY4vkg",
+      "operationName": "composerQuotedTweetQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "v7EToGfbcSXZmBNBJp6xeg",
+      "operationName": "composerReplyRecipientsPickerQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "LOCSEHeZPL-CxOOw3kUgxw",
+      "operationName": "mediaUploadFromMediaIdQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "dfMtscmxaKto918sMX9MGw",
+      "operationName": "createTweetNoteTweetMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "U24oXI7C52VA2tfibxpb3A",
+      "operationName": "repostQuotedPostMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "LJb63uSCWrNIG7b357YZBA",
+      "operationName": "repostQuotedPostScribeItemQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "WrkCfv6IoNxxEBkVghIhYA",
+      "operationName": "replyBoostUpsellQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "oolM4YvaGr4OPfmhHsHZ6g",
+      "operationName": "downvoteButtonCreateMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "PJk7J4-y_25wgj4-vph7pA",
+      "operationName": "downvoteButtonDeleteMutation",
       "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
@@ -50345,19 +50514,6 @@
   {
     "n": "",
     "exports": {
-      "queryId": "bmC5VmRgzWUQZWgha8AHyw",
-      "operationName": "ArticleByTweetId",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
       "queryId": "uXZUITOkOzsUQ1sN5eMWYQ",
       "operationName": "DMReportMessageListQuery",
       "operationType": "query",
@@ -50374,58 +50530,6 @@
       "queryId": "N5zJnXkL9Rl3A1tFDwgmcQ",
       "operationName": "DelegateSwitcherQuery",
       "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "37L23gQGLEVrvAP5Y8PHYw",
-      "operationName": "smartTagMediumAttachmentQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "82TffQyvFASQ4TYTEcnTMQ",
-      "operationName": "smartTagAttachmentFooterRefetchQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "YH1-Q_Jrwxxw7fLChyvo8A",
-      "operationName": "mentionTypeaheadQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "46LY_rIBJx7QNZ6ziF9ROg",
-      "operationName": "cancelFollowRequestMutation",
-      "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -50514,6 +50618,19 @@
   {
     "n": "",
     "exports": {
+      "queryId": "8BHPNHSEsQZwhozWKu35zQ",
+      "operationName": "cashtagTypeaheadQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
       "queryId": "qWQ4udyD6PykpSA6svaYRA",
       "operationName": "RelayUserNameQuery",
       "operationType": "query",
@@ -50569,19 +50686,6 @@
       "queryId": "Zloowu1zsJMyR24X-2HBRw",
       "operationName": "SmartTagAttachmentFooterRefetchQuery",
       "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "sf1qaIEUoCnCpqHSJg-61Q",
-      "operationName": "postTranslationFeedbackMutation",
-      "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -50813,6 +50917,19 @@
   {
     "n": "",
     "exports": {
+      "queryId": "udftOPQXpWlyKimahFfGGA",
+      "operationName": "smartTagAttachmentCardQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
       "queryId": "zWs8BlUk9DyCZQ04cHzqPQ",
       "operationName": "UserJobListQueryScreenJobsQuery",
       "operationType": "query",
@@ -50878,19 +50995,6 @@
   {
     "n": "",
     "exports": {
-      "queryId": "g_ojjFZ1fZRKgz9KCVtpQA",
-      "operationName": "replyDownvoteTraySpamReportMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
       "queryId": "TzOG2twZEfhr9KmClvVVqA",
       "operationName": "AboutAccountQuery",
       "operationType": "query",
@@ -50917,86 +51021,8 @@
   {
     "n": "",
     "exports": {
-      "queryId": "dmCalhCZr-kK8D7H3k4CKQ",
-      "operationName": "liveEventReminderButtonMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "kinP-3xrZVsSSru-17VdkA",
-      "operationName": "liveEventReminderButtonQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "Ged7bXqSBozUMh8CJFaw2Q",
-      "operationName": "unifiedCardReminderSubscribeMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "R5PI5Lm07eA2Ic9Q4PS09w",
-      "operationName": "unifiedCardReminderQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
       "queryId": "jTTS9lZmxUq-eYwmY8pHiA",
       "operationName": "BookmarkDelete",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "oolM4YvaGr4OPfmhHsHZ6g",
-      "operationName": "downvoteButtonCreateMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "PJk7J4-y_25wgj4-vph7pA",
-      "operationName": "downvoteButtonDeleteMutation",
       "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
@@ -51086,7 +51112,7 @@
   {
     "n": "",
     "exports": {
-      "queryId": "--rWT1N5T9LZb0sxq3Hyfw",
+      "queryId": "cJ_l4s-f9fnZ108KbGIXRA",
       "operationName": "businessInsightsGroupsTabSelectedClusterQuery",
       "operationType": "query",
       "metadata": {
@@ -51112,7 +51138,7 @@
   {
     "n": "",
     "exports": {
-      "queryId": "9pJc2-WYpCQfq9-6kWrRxg",
+      "queryId": "6buTOMYp3gTttfXRbO2m0A",
       "operationName": "businessInsightsMonitorTabPostsQuery",
       "operationType": "query",
       "metadata": {
@@ -51125,35 +51151,9 @@
   {
     "n": "",
     "exports": {
-      "queryId": "g28M7yzeKmoN2unHoOg46A",
+      "queryId": "0h80t-j5gn67An1NaPdIIg",
       "operationName": "businessInsightsOverviewTabQuery",
       "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "1krd8b9SDstju5nwug0ZpA",
-      "operationName": "contentDisclosureModalUpdateMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "I9onr3Eop_ZumF0fOWc8EQ",
-      "operationName": "contentDisclosureModalRemoveMutation",
-      "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -51229,7 +51229,7 @@
   {
     "n": "",
     "exports": {
-      "queryId": "c7yTlPd4LJJnkC8UqGJUQw",
+      "queryId": "kMyzOUfNQjxHwJvcoQbLxg",
       "operationName": "viewerQuery",
       "operationType": "query",
       "metadata": {
@@ -51466,6 +51466,32 @@
       "queryId": "KCzv96qeUky_-C22g3lZSw",
       "operationName": "useSuperFollowsCreateStripeOnboardingUrlMutation",
       "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "Ged7bXqSBozUMh8CJFaw2Q",
+      "operationName": "unifiedCardReminderSubscribeMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "R5PI5Lm07eA2Ic9Q4PS09w",
+      "operationName": "unifiedCardReminderQuery",
+      "operationType": "query",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -51931,6 +51957,45 @@
   {
     "n": "",
     "exports": {
+      "queryId": "Z29SvwA4r8Afc_wHMrwZfQ",
+      "operationName": "userHoverCardBodyQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "nTdL9vr0pBDAPhatGB3f2w",
+      "operationName": "userHoverCardCachedQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "mOFFV0205ENeaj1IqZNWKQ",
+      "operationName": "leaveConversationMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
       "queryId": "lqIzyQL1p3XCZg77zekzZA",
       "operationName": "IDVerificationUpdateHideLabelMutation",
       "operationType": "mutation",
@@ -52128,6 +52193,45 @@
     "exports": {
       "queryId": "XJNuv2BqGIvqxxrOy0kJZw",
       "operationName": "ConferenceChatMessageItemQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "d4xIcusscQ1tzVMQ3BPQ-Q",
+      "operationName": "useClientEducationFlagMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "Dc5XWdBH4h3osUw-YLckyA",
+      "operationName": "clientEducationIfNeededQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "nV-_RPfp4XancbArHwbT5Q",
+      "operationName": "liveEventCardVideoQuery",
       "operationType": "query",
       "metadata": {
         "featureSwitches": [],
@@ -52360,8 +52464,8 @@
   {
     "n": "",
     "exports": {
-      "queryId": "Z29SvwA4r8Afc_wHMrwZfQ",
-      "operationName": "userHoverCardBodyQuery",
+      "queryId": "bmC5VmRgzWUQZWgha8AHyw",
+      "operationName": "ArticleByTweetId",
       "operationType": "query",
       "metadata": {
         "featureSwitches": [],
@@ -52373,8 +52477,8 @@
   {
     "n": "",
     "exports": {
-      "queryId": "nTdL9vr0pBDAPhatGB3f2w",
-      "operationName": "userHoverCardCachedQuery",
+      "queryId": "foX3C6-uluC-QSwC7WsYBQ",
+      "operationName": "smartTagHoverCardQuery",
       "operationType": "query",
       "metadata": {
         "featureSwitches": [],
@@ -52607,19 +52711,6 @@
   {
     "n": "",
     "exports": {
-      "queryId": "foX3C6-uluC-QSwC7WsYBQ",
-      "operationName": "smartTagHoverCardQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
       "queryId": "FcTvA4eO2nyBa638dOnNlQ",
       "operationName": "JobScreenQuery",
       "operationType": "query",
@@ -52763,6 +52854,19 @@
   {
     "n": "",
     "exports": {
+      "queryId": "ySGc-PsyqrUvp7WID8xERg",
+      "operationName": "composerTweetMediaQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
       "queryId": "PtT7DMn9eI8yFh-jkG-fGg",
       "operationName": "LocationSpotlightQuery",
       "operationType": "query",
@@ -52828,8 +52932,34 @@
   {
     "n": "",
     "exports": {
-      "queryId": "dlKfvS2_6obFDC4KNs6pqg",
-      "operationName": "gifPickerButtonQuery",
+      "queryId": "TRJ-_ORQgQb2DFA9Z5YeSg",
+      "operationName": "communityPinItemPinMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "942OES60PKhALUGBhdi51Q",
+      "operationName": "communityPinItemUnpinMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "lPuCb2Symyb3VyIwgRTyAw",
+      "operationName": "conversationControlSubmenuQuery",
       "operationType": "query",
       "metadata": {
         "featureSwitches": [],
@@ -52841,8 +52971,164 @@
   {
     "n": "",
     "exports": {
-      "queryId": "udftOPQXpWlyKimahFfGGA",
-      "operationName": "smartTagAttachmentCardQuery",
+      "queryId": "JcC1R6di386zo9N1hzwT2g",
+      "operationName": "changeConversationControlPutMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "OCA4hZKzGqnR03K3pbwiwA",
+      "operationName": "changeConversationControlRegionsMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "TNey-5ne2xyvtZZzuFp1_Q",
+      "operationName": "changeConversationControlDeleteMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "6DqoQrCrai4VWFRVzm9pDg",
+      "operationName": "deleteTweetMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "1f7RxTcjV-lv-Ukb99gNtw",
+      "operationName": "hideReplyItemMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "dQt9H3FyNLpd79m_WoRbFQ",
+      "operationName": "hideReplyItemViewerQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "EA8JGE6546iRHAicb2Skeg",
+      "operationName": "highlightItemQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "q4z-89ITdS2Yh084Id5KPg",
+      "operationName": "highlightItemHighlightMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "lx9JyiJERMsCyROrznuavg",
+      "operationName": "highlightItemUndoMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "ReAecBenw5QY3kp2p59bPQ",
+      "operationName": "pinTweetMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "L5kEIFZ9TlPrs0S17s5vXA",
+      "operationName": "unpinTweetMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "_Jv2LKeUpKTfOn4JN8qIAQ",
+      "operationName": "unhideReplyMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "Yue6fuEIBEf-nAmyoIrPow",
+      "operationName": "hashtagTypeaheadQuery",
       "operationType": "query",
       "metadata": {
         "featureSwitches": [],
@@ -52906,6 +53192,32 @@
   {
     "n": "",
     "exports": {
+      "queryId": "1krd8b9SDstju5nwug0ZpA",
+      "operationName": "contentDisclosureModalUpdateMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "I9onr3Eop_ZumF0fOWc8EQ",
+      "operationName": "contentDisclosureModalRemoveMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
       "queryId": "XOYcrYzUO9kc12arb3tXzA",
       "operationName": "SnoozeTagsSheetQuery",
       "operationType": "query",
@@ -52958,6 +53270,19 @@
   {
     "n": "",
     "exports": {
+      "queryId": "SY9QbhwNFyBWejAW_g3OmQ",
+      "operationName": "shareButtonRemoveFromFolderMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
       "queryId": "QJcsjMx0SFGQLmcamETmyQ",
       "operationName": "usePaymentsAccountStatusQuery",
       "operationType": "query",
@@ -52984,9 +53309,9 @@
   {
     "n": "",
     "exports": {
-      "queryId": "8BHPNHSEsQZwhozWKu35zQ",
-      "operationName": "cashtagTypeaheadQuery",
-      "operationType": "query",
+      "queryId": "g_ojjFZ1fZRKgz9KCVtpQA",
+      "operationName": "replyDownvoteTraySpamReportMutation",
+      "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -52997,9 +53322,9 @@
   {
     "n": "",
     "exports": {
-      "queryId": "mOFFV0205ENeaj1IqZNWKQ",
-      "operationName": "leaveConversationMutation",
-      "operationType": "mutation",
+      "queryId": "dlKfvS2_6obFDC4KNs6pqg",
+      "operationName": "gifPickerButtonQuery",
+      "operationType": "query",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -53442,19 +53767,6 @@
       "queryId": "q48czDjETWjUNO2iNHSpyQ",
       "operationName": "useUpdateJobMutation",
       "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "Yue6fuEIBEf-nAmyoIrPow",
-      "operationName": "hashtagTypeaheadQuery",
-      "operationType": "query",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -54232,32 +54544,6 @@
   {
     "n": "",
     "exports": {
-      "queryId": "HRUnGa5D7lhiBWCK6f0ekQ",
-      "operationName": "autoTranslateSettingsButtonQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "hffWjLb0BWezxaM2VqdQJg",
-      "operationName": "autoTranslateSettingsButtonSaveMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
       "queryId": "mzoqrVGwk-YTSGME1dRfXQ",
       "operationName": "ProfileSpotlightsQuery",
       "operationType": "query",
@@ -54622,8 +54908,8 @@
   {
     "n": "",
     "exports": {
-      "queryId": "d4xIcusscQ1tzVMQ3BPQ-Q",
-      "operationName": "useClientEducationFlagMutation",
+      "queryId": "sf1qaIEUoCnCpqHSJg-61Q",
+      "operationName": "postTranslationFeedbackMutation",
       "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
@@ -54635,9 +54921,22 @@
   {
     "n": "",
     "exports": {
-      "queryId": "Dc5XWdBH4h3osUw-YLckyA",
-      "operationName": "clientEducationIfNeededQuery",
+      "queryId": "HRUnGa5D7lhiBWCK6f0ekQ",
+      "operationName": "autoTranslateSettingsButtonQuery",
       "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "hffWjLb0BWezxaM2VqdQJg",
+      "operationName": "autoTranslateSettingsButtonSaveMutation",
+      "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -54778,9 +55077,9 @@
   {
     "n": "",
     "exports": {
-      "queryId": "nV-_RPfp4XancbArHwbT5Q",
-      "operationName": "liveEventCardVideoQuery",
-      "operationType": "query",
+      "queryId": "wFTcxlvdzE_sGOARhfP_rg",
+      "operationName": "broadcastViewerSessionMutation",
+      "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -54858,6 +55157,19 @@
     "exports": {
       "queryId": "VjcMAfH8MXzaWoNmAsUidw",
       "operationName": "useShareGrokConversationMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "46LY_rIBJx7QNZ6ziF9ROg",
+      "operationName": "cancelFollowRequestMutation",
       "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
@@ -55025,19 +55337,6 @@
   {
     "n": "",
     "exports": {
-      "queryId": "ySGc-PsyqrUvp7WID8xERg",
-      "operationName": "composerTweetMediaQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
       "queryId": "HKgnJbw10TZW41Na4ToaSw",
       "operationName": "CommunitiesSearchQuery",
       "operationType": "query",
@@ -55077,203 +55376,8 @@
   {
     "n": "",
     "exports": {
-      "queryId": "TRJ-_ORQgQb2DFA9Z5YeSg",
-      "operationName": "communityPinItemPinMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "942OES60PKhALUGBhdi51Q",
-      "operationName": "communityPinItemUnpinMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "lPuCb2Symyb3VyIwgRTyAw",
-      "operationName": "conversationControlSubmenuQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "JcC1R6di386zo9N1hzwT2g",
-      "operationName": "changeConversationControlPutMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "OCA4hZKzGqnR03K3pbwiwA",
-      "operationName": "changeConversationControlRegionsMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "TNey-5ne2xyvtZZzuFp1_Q",
-      "operationName": "changeConversationControlDeleteMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "6DqoQrCrai4VWFRVzm9pDg",
-      "operationName": "deleteTweetMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "1f7RxTcjV-lv-Ukb99gNtw",
-      "operationName": "hideReplyItemMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "dQt9H3FyNLpd79m_WoRbFQ",
-      "operationName": "hideReplyItemViewerQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "EA8JGE6546iRHAicb2Skeg",
-      "operationName": "highlightItemQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "q4z-89ITdS2Yh084Id5KPg",
-      "operationName": "highlightItemHighlightMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "lx9JyiJERMsCyROrznuavg",
-      "operationName": "highlightItemUndoMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "ReAecBenw5QY3kp2p59bPQ",
-      "operationName": "pinTweetMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "L5kEIFZ9TlPrs0S17s5vXA",
-      "operationName": "unpinTweetMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "_Jv2LKeUpKTfOn4JN8qIAQ",
-      "operationName": "unhideReplyMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "C1r84YfBL_DG4qOwIaQfjA",
-      "operationName": "composerCardPreviewQuery",
+      "queryId": "H15XdtmQmtf7NKr1aT8-HQ",
+      "operationName": "tagPeopleTypeaheadQuery",
       "operationType": "query",
       "metadata": {
         "featureSwitches": [],
@@ -55363,178 +55467,22 @@
   {
     "n": "",
     "exports": {
-      "queryId": "SY9QbhwNFyBWejAW_g3OmQ",
-      "operationName": "shareButtonRemoveFromFolderMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "H15XdtmQmtf7NKr1aT8-HQ",
-      "operationName": "tagPeopleTypeaheadQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "wNaBkzVfM21koxRr3iCuAQ",
-      "operationName": "videoEditModalVideoDownloadsQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "yBfVrwC1P6YBnv2EGfIwdg",
-      "operationName": "tweetMediaQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "sFKwzoLBwtm9vXzpVNF5lA",
-      "operationName": "altTextReminderPreferenceQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "VrEkUh11rXqw9Lm9YNlnHw",
-      "operationName": "cashtagAttachmentsExactMatchQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "zSwWiq1kPEzKmbLvtY4vkg",
-      "operationName": "composerQuotedTweetQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "v7EToGfbcSXZmBNBJp6xeg",
-      "operationName": "composerReplyRecipientsPickerQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "LOCSEHeZPL-CxOOw3kUgxw",
-      "operationName": "mediaUploadFromMediaIdQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "Bon3Eb993oBh37byIClZbw",
-      "operationName": "createTweetNoteTweetMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "U24oXI7C52VA2tfibxpb3A",
-      "operationName": "repostQuotedPostMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "LJb63uSCWrNIG7b357YZBA",
-      "operationName": "repostQuotedPostScribeItemQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "WrkCfv6IoNxxEBkVghIhYA",
-      "operationName": "replyBoostUpsellQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
       "queryId": "F6gikc1Bwzry7oHMrdrYzg",
       "operationName": "usePremiumPaywallOnLoadMutation",
       "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "YH1-Q_Jrwxxw7fLChyvo8A",
+      "operationName": "mentionTypeaheadQuery",
+      "operationType": "query",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
@@ -56104,9 +56052,61 @@
   {
     "n": "",
     "exports": {
+      "queryId": "37L23gQGLEVrvAP5Y8PHYw",
+      "operationName": "smartTagMediumAttachmentQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "82TffQyvFASQ4TYTEcnTMQ",
+      "operationName": "smartTagAttachmentFooterRefetchQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
       "queryId": "4RvEtxr03YPi6jxZZ_PkoQ",
       "operationName": "ConsentScreen_xprofileMutation",
       "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "dmCalhCZr-kK8D7H3k4CKQ",
+      "operationName": "liveEventReminderButtonMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "kinP-3xrZVsSSru-17VdkA",
+      "operationName": "liveEventReminderButtonQuery",
+      "operationType": "query",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
