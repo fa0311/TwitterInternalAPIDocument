@@ -109,8 +109,8 @@
           "profile_interstitial_type": "",
           "is_translator": "false",
           "translator_type": "none",
-          "followers_count": "18",
-          "friends_count": "170",
+          "followers_count": "17",
+          "friends_count": "169",
           "media_count": "4",
           "statuses_count": "134",
           "url": "https://t.co/sgZOSvMZXx",
@@ -1289,6 +1289,9 @@
         "value": "false"
       },
       "machine_translation_holdback_logged_out": {
+        "value": "false"
+      },
+      "manage_store_source_app": {
         "value": "false"
       },
       "march_madness_brackets_enabled": {
@@ -5002,6 +5005,9 @@
       "xchat_grok_bots": {
         "value": "true"
       },
+      "xchat_grok_bots_claim_gating_enabled": {
+        "value": "true"
+      },
       "xchat_grok_bots_transcript_page_size": {
         "value": "50"
       },
@@ -6388,6 +6394,9 @@
         "machine_translation_holdback_logged_out": {
           "value": "false"
         },
+        "manage_store_source_app": {
+          "value": "false"
+        },
         "march_madness_brackets_enabled": {
           "value": "true"
         },
@@ -6509,7 +6518,7 @@
           "value": "true"
         },
         "payments_auth_token_with_jwt_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "payments_forward_with_enabled": {
           "value": "true"
@@ -7395,6 +7404,9 @@
         },
         "responsive_web_grok_tweet_translation_limit": {
           "value": "50000"
+        },
+        "responsive_web_grok_usage_limit_x_subscription_switch_enabled": {
+          "value": "false"
         },
         "responsive_web_grok_use_new_layout": {
           "value": "true"
@@ -10099,6 +10111,9 @@
         "xchat_grok_bots": {
           "value": "true"
         },
+        "xchat_grok_bots_claim_gating_enabled": {
+          "value": "true"
+        },
         "xchat_grok_bots_transcript_page_size": {
           "value": "50"
         },
@@ -10397,10 +10412,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "723bcc307d83220d95bbe1893bc3ad23"
+      "settingsVersion": "be92a05b86be51727add65ca9e23351b"
     },
     "debug": {},
-    "featureSetToken": "871cdf24ce8906f2cf5ccb662fd21c360c012672",
+    "featureSetToken": "3853a52927ed26df2176d638ae6577e005a5fd27",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
