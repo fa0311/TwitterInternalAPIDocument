@@ -7750,6 +7750,7 @@
   "ec5fd35a": "When someone requests to follow you, it’ll show up here for you to accept or decline.",
   "da878dc0": "Accept",
   "ec2d8342": "Decline",
+  "cb6ba20c": "Your parent or guardian needs to approve this follow request.",
   "j85d8d90": "No follow request pending for that user.",
   "c3d23f10": "Looks like there was a slight hiccup. Don’t worry though, it’s not your fault. Click below to try again.",
   "d2613123": "Subscribe - {price}/mo",
