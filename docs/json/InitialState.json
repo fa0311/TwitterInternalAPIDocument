@@ -109,8 +109,8 @@
           "profile_interstitial_type": "",
           "is_translator": "false",
           "translator_type": "none",
-          "followers_count": "17",
-          "friends_count": "169",
+          "followers_count": "18",
+          "friends_count": "170",
           "media_count": "4",
           "statuses_count": "134",
           "url": "https://t.co/sgZOSvMZXx",
@@ -2291,6 +2291,9 @@
       },
       "responsive_web_grok_tweet_translation_limit": {
         "value": "50000"
+      },
+      "responsive_web_grok_usage_limit_x_subscription_switch_enabled": {
+        "value": "false"
       },
       "responsive_web_grok_use_new_layout": {
         "value": "true"
@@ -5820,7 +5823,7 @@
           "value": "false"
         },
         "complat_wallet_sheet_address_arm": {
-          "value": "card"
+          "value": "card_reprice"
         },
         "complat_x_grant_entrypoints_enabled": {
           "value": "true"
@@ -6385,7 +6388,7 @@
           "value": "false"
         },
         "manage_store_source_app": {
-          "value": "false"
+          "value": "true"
         },
         "march_madness_brackets_enabled": {
           "value": "true"
@@ -8146,7 +8149,7 @@
           "value": "false"
         },
         "responsive_web_twitter_article_media_limit": {
-          "value": "25"
+          "value": "100"
         },
         "responsive_web_twitter_article_notes_tab_enabled": {
           "value": "true"
@@ -9174,7 +9177,7 @@
           "value": "false"
         },
         "subscriptions_upsells_home_sidebar_grok_bot_offer_black_friday": {
-          "value": "true"
+          "value": "false"
         },
         "subscriptions_upsells_home_sidebar_grok_promo": {
           "value": "false"
@@ -9850,7 +9853,7 @@
             "nba:1925951454121967616",
             "nhl:1925951775544061952",
             "f1:1925950746756800513",
-            "epl:1925950498420469760",
+            "epl:1925951020036751361",
             "laliga:1925951079100928001",
             "bundesliga:1925951257107206144",
             "seriea:1925951109660577792",
@@ -10402,10 +10405,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "759e70100f49fc49c7598fe205efec36"
+      "settingsVersion": "d77b1dc0b9643df1821dad66117dd500"
     },
     "debug": {},
-    "featureSetToken": "3853a52927ed26df2176d638ae6577e005a5fd27",
+    "featureSetToken": "070ad8ecbcfe84660b17b47a95ca3c325a5fec67",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
