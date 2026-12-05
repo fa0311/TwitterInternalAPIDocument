@@ -10649,3 +10649,15 @@
 - responsive_web_grok_usage_limit_x_subscription_switch_enabled<br>
 #### remove<br>
 - None<br>
+## 2026/12/05<br>
+### API<br>
+#### add<br>
+- CohostInviteRespondMutation<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- responsive_web_cohost_invite_page_enabled<br>
+- responsive_web_twitter_article_free_creation_enabled<br>
+#### remove<br>
+- None<br>

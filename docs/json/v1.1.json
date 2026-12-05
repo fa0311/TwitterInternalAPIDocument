@@ -144,19 +144,19 @@
     ]
   },
   {
-    "queryId": "geo/places",
-    "dispatch_key": "get",
+    "queryId": "keyregistry/register",
+    "dispatch_key": "post",
     "dispatch": [
-      "get",
+      "post",
       "",
       "https://api.x.com/1.1/{queryId}.json"
     ]
   },
   {
-    "queryId": "keyregistry/register",
-    "dispatch_key": "post",
+    "queryId": "geo/places",
+    "dispatch_key": "get",
     "dispatch": [
-      "post",
+      "get",
       "",
       "https://api.x.com/1.1/{queryId}.json"
     ]

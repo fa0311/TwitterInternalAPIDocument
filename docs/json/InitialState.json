@@ -717,7 +717,7 @@
         "value": "false"
       },
       "complat_wallet_sheet_address_arm": {
-        "value": "card"
+        "value": "card_reprice"
       },
       "complat_x_grant_entrypoints_enabled": {
         "value": "true"
@@ -1826,6 +1826,9 @@
       },
       "responsive_web_chat_enabled": {
         "value": "true"
+      },
+      "responsive_web_cohost_invite_page_enabled": {
+        "value": "false"
       },
       "responsive_web_commerce_shop_spotlight_enabled": {
         "value": "false"
@@ -3033,6 +3036,9 @@
       "responsive_web_twitter_article_content_debounce_ms": {
         "value": "3000"
       },
+      "responsive_web_twitter_article_free_creation_enabled": {
+        "value": "false"
+      },
       "responsive_web_twitter_article_latex_enabled": {
         "value": "true"
       },
@@ -3043,7 +3049,7 @@
         "value": "false"
       },
       "responsive_web_twitter_article_media_limit": {
-        "value": "25"
+        "value": "100"
       },
       "responsive_web_twitter_article_notes_tab_enabled": {
         "value": "true"
@@ -4747,7 +4753,7 @@
           "nba:1925951454121967616",
           "nhl:1925951775544061952",
           "f1:1925950746756800513",
-          "epl:1925950498420469760",
+          "epl:1925951020036751361",
           "laliga:1925951079100928001",
           "bundesliga:1925951257107206144",
           "seriea:1925951109660577792",
@@ -6933,6 +6939,9 @@
         "responsive_web_chat_enabled": {
           "value": "true"
         },
+        "responsive_web_cohost_invite_page_enabled": {
+          "value": "false"
+        },
         "responsive_web_commerce_shop_spotlight_enabled": {
           "value": "false"
         },
@@ -8138,6 +8147,9 @@
         },
         "responsive_web_twitter_article_content_debounce_ms": {
           "value": "3000"
+        },
+        "responsive_web_twitter_article_free_creation_enabled": {
+          "value": "true"
         },
         "responsive_web_twitter_article_latex_enabled": {
           "value": "true"
@@ -10405,10 +10417,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "d77b1dc0b9643df1821dad66117dd500"
+      "settingsVersion": "9376724b8b60956b2ab75a6ab6c96159"
     },
     "debug": {},
-    "featureSetToken": "070ad8ecbcfe84660b17b47a95ca3c325a5fec67",
+    "featureSetToken": "31657038b67509683747217dfb2c89b774718f32",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}

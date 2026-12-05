@@ -8153,7 +8153,7 @@
           "value": "3000"
         },
         "responsive_web_twitter_article_free_creation_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "responsive_web_twitter_article_latex_enabled": {
           "value": "true"
@@ -10421,7 +10421,7 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "67f6f4d0d24dcec8342f80f61d17d608"
+      "settingsVersion": "e3a4e5c925f54e1ca3e425c2fe7b5b8b"
     },
     "debug": {},
     "featureSetToken": "bb26b45360916aa97ac4100cea77558cf4c67c47",
