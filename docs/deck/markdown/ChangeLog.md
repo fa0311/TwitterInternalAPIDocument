@@ -9668,3 +9668,14 @@
 - responsive_web_twitter_article_free_creation_enabled<br>
 #### remove<br>
 - None<br>
+## 2026/12/08<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- xchat_automatically_resolve_posts<br>
+#### remove<br>
+- None<br>
