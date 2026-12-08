@@ -5836,7 +5836,7 @@
           "value": "false"
         },
         "complat_wallet_sheet_address_arm": {
-          "value": "card_reprice"
+          "value": "card_prequote"
         },
         "complat_x_grant_entrypoints_enabled": {
           "value": "true"
@@ -8093,7 +8093,7 @@
           "value": "false"
         },
         "responsive_web_timezone_header_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "responsive_web_tracer_global_trace_sample_rate": {
           "value": "1"
@@ -9955,6 +9955,9 @@
         "xchat_attachment_viewer_enabled": {
           "value": "false"
         },
+        "xchat_automatically_resolve_posts": {
+          "value": "false"
+        },
         "xchat_av_call_card_interaction_enabled": {
           "value": "true"
         },
@@ -10421,7 +10424,7 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "e3a4e5c925f54e1ca3e425c2fe7b5b8b"
+      "settingsVersion": "8ccd840391eaba2d418129723000b549"
     },
     "debug": {},
     "featureSetToken": "bb26b45360916aa97ac4100cea77558cf4c67c47",
