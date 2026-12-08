@@ -10661,3 +10661,18 @@
 - responsive_web_twitter_article_free_creation_enabled<br>
 #### remove<br>
 - None<br>
+## 2026/12/08<br>
+### API<br>
+#### add<br>
+- LinkSharingScreenMutation<br>
+- LinkSharingScreenQuery<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- premium_business_offers_promo_variant<br>
+- responsive_web_max_transparency_short_label_enabled<br>
+- responsive_web_share_link_attribution_setting_enabled<br>
+- xchat_automatically_resolve_posts<br>
+#### remove<br>
+- None<br>
