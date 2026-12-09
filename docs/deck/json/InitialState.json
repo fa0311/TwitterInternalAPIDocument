@@ -9956,7 +9956,7 @@
           "value": "false"
         },
         "xchat_automatically_resolve_posts": {
-          "value": "false"
+          "value": "true"
         },
         "xchat_av_call_card_interaction_enabled": {
           "value": "true"
@@ -10424,7 +10424,7 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "8ccd840391eaba2d418129723000b549"
+      "settingsVersion": "7ff41fb8c88e74c77c316a239ec25bc7"
     },
     "debug": {},
     "featureSetToken": "bb26b45360916aa97ac4100cea77558cf4c67c47",
