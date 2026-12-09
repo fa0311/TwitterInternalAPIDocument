@@ -9354,6 +9354,12 @@
       "method": "GET",
       "features": {}
     },
+    "usePricesQuery": {
+      "url": "https://x.com/i/api/graphql/_Xc8ub2M0szTPSj4UOIvCw/usePricesQuery",
+      "queryId": "_Xc8ub2M0szTPSj4UOIvCw",
+      "method": "GET",
+      "features": {}
+    },
     "ManageAffiliateBadgesQuery": {
       "url": "https://x.com/i/api/graphql/DlrOqocXwzWgm0CWhM2EfA/ManageAffiliateBadgesQuery",
       "queryId": "DlrOqocXwzWgm0CWhM2EfA",
@@ -9417,6 +9423,18 @@
     "UnifiedLanguagePivotMenuLanguagesQuery": {
       "url": "https://x.com/i/api/graphql/8o3965laaTQBsqfrfY8Drw/UnifiedLanguagePivotMenuLanguagesQuery",
       "queryId": "8o3965laaTQBsqfrfY8Drw",
+      "method": "GET",
+      "features": {}
+    },
+    "LinkSharingScreenMutation": {
+      "url": "https://x.com/i/api/graphql/xN4dWq1EA6BfNhZRFglOdQ/LinkSharingScreenMutation",
+      "queryId": "xN4dWq1EA6BfNhZRFglOdQ",
+      "method": "POST",
+      "features": {}
+    },
+    "LinkSharingScreenQuery": {
+      "url": "https://x.com/i/api/graphql/7q0UlVmaFVZyTpMkUJ6kMQ/LinkSharingScreenQuery",
+      "queryId": "7q0UlVmaFVZyTpMkUJ6kMQ",
       "method": "GET",
       "features": {}
     },
@@ -9693,12 +9711,6 @@
     "usePartnershipDataQuery": {
       "url": "https://x.com/i/api/graphql/cEWLmPKB9O1zlPrkM4xPnQ/usePartnershipDataQuery",
       "queryId": "cEWLmPKB9O1zlPrkM4xPnQ",
-      "method": "GET",
-      "features": {}
-    },
-    "usePricesQuery": {
-      "url": "https://x.com/i/api/graphql/_Xc8ub2M0szTPSj4UOIvCw/usePricesQuery",
-      "queryId": "_Xc8ub2M0szTPSj4UOIvCw",
       "method": "GET",
       "features": {}
     },

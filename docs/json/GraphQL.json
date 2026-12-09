@@ -57569,6 +57569,19 @@
   {
     "n": "",
     "exports": {
+      "queryId": "_Xc8ub2M0szTPSj4UOIvCw",
+      "operationName": "usePricesQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
       "queryId": "DlrOqocXwzWgm0CWhM2EfA",
       "operationName": "ManageAffiliateBadgesQuery",
       "operationType": "query",
@@ -57701,6 +57714,32 @@
     "exports": {
       "queryId": "8o3965laaTQBsqfrfY8Drw",
       "operationName": "UnifiedLanguagePivotMenuLanguagesQuery",
+      "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "xN4dWq1EA6BfNhZRFglOdQ",
+      "operationName": "LinkSharingScreenMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "7q0UlVmaFVZyTpMkUJ6kMQ",
+      "operationName": "LinkSharingScreenQuery",
       "operationType": "query",
       "metadata": {
         "featureSwitches": [],
@@ -58299,19 +58338,6 @@
     "exports": {
       "queryId": "cEWLmPKB9O1zlPrkM4xPnQ",
       "operationName": "usePartnershipDataQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "_Xc8ub2M0szTPSj4UOIvCw",
-      "operationName": "usePricesQuery",
       "operationType": "query",
       "metadata": {
         "featureSwitches": [],

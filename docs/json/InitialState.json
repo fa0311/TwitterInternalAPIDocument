@@ -717,7 +717,7 @@
         "value": "false"
       },
       "complat_wallet_sheet_address_arm": {
-        "value": "card_reprice"
+        "value": "card_prequote"
       },
       "complat_x_grant_entrypoints_enabled": {
         "value": "true"
@@ -1460,6 +1460,9 @@
       },
       "premium_business_offers_navbar_premium_signup_hidden": {
         "value": "false"
+      },
+      "premium_business_offers_promo_variant": {
+        "value": ""
       },
       "premium_business_offers_signup_navbar_tab_enabled": {
         "value": "false"
@@ -2427,6 +2430,9 @@
       "responsive_web_login_signup_sheet_app_install_cta_enabled": {
         "value": "true"
       },
+      "responsive_web_max_transparency_short_label_enabled": {
+        "value": "false"
+      },
       "responsive_web_media_download_video_share_menu_enabled": {
         "value": "true"
       },
@@ -2907,6 +2913,9 @@
       "responsive_web_share_link_attribution_enabled": {
         "value": "true"
       },
+      "responsive_web_share_link_attribution_setting_enabled": {
+        "value": "true"
+      },
       "responsive_web_share_only_tweet_url_omit_title_and_text": {
         "value": "true"
       },
@@ -2977,7 +2986,7 @@
         "value": "false"
       },
       "responsive_web_timezone_header_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "responsive_web_tracer_global_trace_sample_rate": {
         "value": "1"
@@ -3037,7 +3046,7 @@
         "value": "3000"
       },
       "responsive_web_twitter_article_free_creation_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "responsive_web_twitter_article_latex_enabled": {
         "value": "true"
@@ -4839,6 +4848,9 @@
       "xchat_attachment_viewer_enabled": {
         "value": "false"
       },
+      "xchat_automatically_resolve_posts": {
+        "value": "false"
+      },
       "xchat_av_call_card_interaction_enabled": {
         "value": "true"
       },
@@ -5829,7 +5841,7 @@
           "value": "false"
         },
         "complat_wallet_sheet_address_arm": {
-          "value": "card_reprice"
+          "value": "card_prequote"
         },
         "complat_x_grant_entrypoints_enabled": {
           "value": "true"
@@ -6572,6 +6584,9 @@
         },
         "premium_business_offers_navbar_premium_signup_hidden": {
           "value": "false"
+        },
+        "premium_business_offers_promo_variant": {
+          "value": ""
         },
         "premium_business_offers_signup_navbar_tab_enabled": {
           "value": "false"
@@ -7539,6 +7554,9 @@
         "responsive_web_login_signup_sheet_app_install_cta_enabled": {
           "value": "true"
         },
+        "responsive_web_max_transparency_short_label_enabled": {
+          "value": "false"
+        },
         "responsive_web_media_download_video_share_menu_enabled": {
           "value": "true"
         },
@@ -8019,6 +8037,9 @@
         "responsive_web_share_link_attribution_enabled": {
           "value": "true"
         },
+        "responsive_web_share_link_attribution_setting_enabled": {
+          "value": "true"
+        },
         "responsive_web_share_only_tweet_url_omit_title_and_text": {
           "value": "true"
         },
@@ -8089,7 +8110,7 @@
           "value": "false"
         },
         "responsive_web_timezone_header_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "responsive_web_tracer_global_trace_sample_rate": {
           "value": "1"
@@ -9951,6 +9972,9 @@
         "xchat_attachment_viewer_enabled": {
           "value": "false"
         },
+        "xchat_automatically_resolve_posts": {
+          "value": "false"
+        },
         "xchat_av_call_card_interaction_enabled": {
           "value": "true"
         },
@@ -10417,10 +10441,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "9376724b8b60956b2ab75a6ab6c96159"
+      "settingsVersion": "b8b05dc8f740cc0e11040609ce0cc9cc"
     },
     "debug": {},
-    "featureSetToken": "31657038b67509683747217dfb2c89b774718f32",
+    "featureSetToken": "f95907abc8910b0057e11aad464733bbab403965",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
