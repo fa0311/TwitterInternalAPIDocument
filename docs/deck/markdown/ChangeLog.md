@@ -9679,3 +9679,20 @@
 - xchat_automatically_resolve_posts<br>
 #### remove<br>
 - None<br>
+## 2026/12/10<br>
+### API<br>
+#### add<br>
+- GrokBotInXChatSettings<br>
+- CohostInviteRespondMutation<br>
+- LinkSharingScreenMutation<br>
+- LinkSharingScreenQuery<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- grok_bot_show_all_bots_synced_enabled<br>
+- premium_business_offers_promo_variant<br>
+- responsive_web_cohost_invite_page_enabled<br>
+- responsive_web_share_link_attribution_setting_enabled<br>
+#### remove<br>
+- rweb_xchat_markdown_tables_enabled<br>
