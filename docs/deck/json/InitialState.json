@@ -727,7 +727,7 @@
         "value": "false"
       },
       "complat_wallet_sheet_address_arm": {
-        "value": "card_reprice"
+        "value": "card_prequote"
       },
       "complat_x_grant_entrypoints_enabled": {
         "value": "true"
@@ -956,6 +956,9 @@
         "value": "false"
       },
       "grok_bot_settings": {
+        "value": "true"
+      },
+      "grok_bot_show_all_bots_synced_enabled": {
         "value": "true"
       },
       "grok_created_with_grok_label_domains": {
@@ -1471,6 +1474,9 @@
       "premium_business_offers_navbar_premium_signup_hidden": {
         "value": "false"
       },
+      "premium_business_offers_promo_variant": {
+        "value": ""
+      },
       "premium_business_offers_signup_navbar_tab_enabled": {
         "value": "false"
       },
@@ -1836,6 +1842,9 @@
       },
       "responsive_web_chat_enabled": {
         "value": "true"
+      },
+      "responsive_web_cohost_invite_page_enabled": {
+        "value": "false"
       },
       "responsive_web_commerce_shop_spotlight_enabled": {
         "value": "false"
@@ -2914,6 +2923,9 @@
       "responsive_web_share_link_attribution_enabled": {
         "value": "true"
       },
+      "responsive_web_share_link_attribution_setting_enabled": {
+        "value": "true"
+      },
       "responsive_web_share_only_tweet_url_omit_title_and_text": {
         "value": "true"
       },
@@ -2984,7 +2996,7 @@
         "value": "false"
       },
       "responsive_web_timezone_header_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "responsive_web_tracer_global_trace_sample_rate": {
         "value": "1"
@@ -3044,7 +3056,7 @@
         "value": "3000"
       },
       "responsive_web_twitter_article_free_creation_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "responsive_web_twitter_article_latex_enabled": {
         "value": "true"
@@ -3509,9 +3521,6 @@
         "value": "false"
       },
       "rweb_xchat_loudness_control_enabled": {
-        "value": "false"
-      },
-      "rweb_xchat_markdown_tables_enabled": {
         "value": "false"
       },
       "rweb_xchat_scroller_rewrite_enabled": {
@@ -4846,6 +4855,9 @@
       "xchat_attachment_viewer_enabled": {
         "value": "false"
       },
+      "xchat_automatically_resolve_posts": {
+        "value": "true"
+      },
       "xchat_av_call_card_interaction_enabled": {
         "value": "true"
       },
@@ -6067,6 +6079,9 @@
         "grok_bot_settings": {
           "value": "true"
         },
+        "grok_bot_show_all_bots_synced_enabled": {
+          "value": "true"
+        },
         "grok_created_with_grok_label_domains": {
           "value": []
         },
@@ -6580,6 +6595,9 @@
         "premium_business_offers_navbar_premium_signup_hidden": {
           "value": "false"
         },
+        "premium_business_offers_promo_variant": {
+          "value": ""
+        },
         "premium_business_offers_signup_navbar_tab_enabled": {
           "value": "false"
         },
@@ -6945,6 +6963,9 @@
         },
         "responsive_web_chat_enabled": {
           "value": "true"
+        },
+        "responsive_web_cohost_invite_page_enabled": {
+          "value": "false"
         },
         "responsive_web_commerce_shop_spotlight_enabled": {
           "value": "false"
@@ -8023,6 +8044,9 @@
         "responsive_web_share_link_attribution_enabled": {
           "value": "true"
         },
+        "responsive_web_share_link_attribution_setting_enabled": {
+          "value": "true"
+        },
         "responsive_web_share_only_tweet_url_omit_title_and_text": {
           "value": "true"
         },
@@ -8234,10 +8258,10 @@
           "value": "3000"
         },
         "responsive_web_verified_organizations_application_requirements_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "responsive_web_verified_organizations_application_two_column_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "responsive_web_verified_organizations_enterprise_insights_enabled": {
           "value": "false"
@@ -8618,9 +8642,6 @@
           "value": "false"
         },
         "rweb_xchat_loudness_control_enabled": {
-          "value": "false"
-        },
-        "rweb_xchat_markdown_tables_enabled": {
           "value": "false"
         },
         "rweb_xchat_scroller_rewrite_enabled": {
@@ -10403,12 +10424,6 @@
       "impression_pointers": {
         "complat_home_sidebar_migration_card_enabled": [
           "complat_migration_entrypoint_home_sidebar_20020"
-        ],
-        "responsive_web_verified_organizations_application_two_column_enabled": [
-          "premium_business_application_redesign_19473"
-        ],
-        "responsive_web_verified_organizations_application_requirements_enabled": [
-          "premium_business_application_redesign_19473"
         ]
       },
       "impressions": {
@@ -10416,18 +10431,13 @@
           "key": "complat_migration_entrypoint_home_sidebar_20020",
           "bucket": "treatment",
           "version": "1"
-        },
-        "premium_business_application_redesign_19473": {
-          "key": "premium_business_application_redesign_19473",
-          "bucket": "control",
-          "version": "4"
         }
       },
       "keysRead": {},
-      "settingsVersion": "7ff41fb8c88e74c77c316a239ec25bc7"
+      "settingsVersion": "7c4894fa9a922186bdd5aca3708ffb70"
     },
     "debug": {},
-    "featureSetToken": "bb26b45360916aa97ac4100cea77558cf4c67c47",
+    "featureSetToken": "85c1bdc4631c180d35a3408859d2b44e124f112d",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
