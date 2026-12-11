@@ -9696,3 +9696,17 @@
 - responsive_web_share_link_attribution_setting_enabled<br>
 #### remove<br>
 - rweb_xchat_markdown_tables_enabled<br>
+## 2026/12/11<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- complat_x_app_holder_opening_arm<br>
+- responsive_web_grok_replaces_view_count_enabled<br>
+- live_broadcast_captions_notice_min_duration_sec<br>
+- live_broadcast_captions_notice_once_enabled<br>
+#### remove<br>
+- None<br>
