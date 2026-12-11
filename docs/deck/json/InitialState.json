@@ -729,6 +729,9 @@
       "complat_wallet_sheet_address_arm": {
         "value": "card_prequote"
       },
+      "complat_x_app_holder_opening_arm": {
+        "value": ""
+      },
       "complat_x_grant_entrypoints_enabled": {
         "value": "true"
       },
@@ -2231,6 +2234,9 @@
         "value": "true"
       },
       "responsive_web_grok_regen_configs": {
+        "value": "false"
+      },
+      "responsive_web_grok_replaces_view_count_enabled": {
         "value": "false"
       },
       "responsive_web_grok_route_disabled_search_think_to_paywall": {
@@ -5836,10 +5842,10 @@
           "value": "true"
         },
         "complat_replacement_upgrade_android_arm": {
-          "value": ""
+          "value": "offered"
         },
         "complat_replacement_upgrade_arm": {
-          "value": ""
+          "value": "offered"
         },
         "complat_replacement_upgrade_web_arm": {
           "value": ""
@@ -5849,6 +5855,9 @@
         },
         "complat_wallet_sheet_address_arm": {
           "value": "card_prequote"
+        },
+        "complat_x_app_holder_opening_arm": {
+          "value": "first-tab"
         },
         "complat_x_grant_entrypoints_enabled": {
           "value": "true"
@@ -6317,6 +6326,12 @@
           "value": "true"
         },
         "krs_registration_enabled": {
+          "value": "false"
+        },
+        "live_broadcast_captions_notice_min_duration_sec": {
+          "value": "3"
+        },
+        "live_broadcast_captions_notice_once_enabled": {
           "value": "false"
         },
         "live_clipping_attribution_enabled": {
@@ -6965,7 +6980,7 @@
           "value": "true"
         },
         "responsive_web_cohost_invite_page_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "responsive_web_commerce_shop_spotlight_enabled": {
           "value": "false"
@@ -7353,6 +7368,9 @@
         },
         "responsive_web_grok_regen_configs": {
           "value": "true"
+        },
+        "responsive_web_grok_replaces_view_count_enabled": {
+          "value": "false"
         },
         "responsive_web_grok_route_disabled_search_think_to_paywall": {
           "value": "true"
@@ -10424,6 +10442,9 @@
       "impression_pointers": {
         "complat_home_sidebar_migration_card_enabled": [
           "complat_migration_entrypoint_home_sidebar_20020"
+        ],
+        "complat_x_app_holder_opening_arm": [
+          "complat_x_app_holder_opening_20703"
         ]
       },
       "impressions": {
@@ -10431,13 +10452,18 @@
           "key": "complat_migration_entrypoint_home_sidebar_20020",
           "bucket": "treatment",
           "version": "1"
+        },
+        "complat_x_app_holder_opening_20703": {
+          "key": "complat_x_app_holder_opening_20703",
+          "bucket": "control",
+          "version": "2"
         }
       },
       "keysRead": {},
-      "settingsVersion": "7c4894fa9a922186bdd5aca3708ffb70"
+      "settingsVersion": "980f674d92b037b0c0b09931616cef85"
     },
     "debug": {},
-    "featureSetToken": "85c1bdc4631c180d35a3408859d2b44e124f112d",
+    "featureSetToken": "98bd76a2621ba89ebc6d6ce11fd835d3980b5d42",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
