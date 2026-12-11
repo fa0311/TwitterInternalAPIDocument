@@ -1191,6 +1191,12 @@
       "krs_registration_enabled": {
         "value": "false"
       },
+      "live_broadcast_captions_notice_min_duration_sec": {
+        "value": "3"
+      },
+      "live_broadcast_captions_notice_once_enabled": {
+        "value": "false"
+      },
       "live_clipping_attribution_enabled": {
         "value": "true"
       },
@@ -1837,7 +1843,7 @@
         "value": "true"
       },
       "responsive_web_cohost_invite_page_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "responsive_web_commerce_shop_spotlight_enabled": {
         "value": "false"
@@ -3131,12 +3137,6 @@
       },
       "responsive_web_verified_organizations_affiliate_fetch_limit": {
         "value": "3000"
-      },
-      "responsive_web_verified_organizations_application_requirements_enabled": {
-        "value": "false"
-      },
-      "responsive_web_verified_organizations_application_two_column_enabled": {
-        "value": "false"
       },
       "responsive_web_verified_organizations_enterprise_insights_enabled": {
         "value": "false"
@@ -5832,10 +5832,10 @@
           "value": "true"
         },
         "complat_replacement_upgrade_android_arm": {
-          "value": ""
+          "value": "offered"
         },
         "complat_replacement_upgrade_arm": {
-          "value": ""
+          "value": "offered"
         },
         "complat_replacement_upgrade_web_arm": {
           "value": ""
@@ -6970,7 +6970,7 @@
           "value": "true"
         },
         "responsive_web_cohost_invite_page_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "responsive_web_commerce_shop_spotlight_enabled": {
           "value": "false"
@@ -8264,12 +8264,6 @@
         },
         "responsive_web_verified_organizations_affiliate_fetch_limit": {
           "value": "3000"
-        },
-        "responsive_web_verified_organizations_application_requirements_enabled": {
-          "value": "true"
-        },
-        "responsive_web_verified_organizations_application_two_column_enabled": {
-          "value": "true"
         },
         "responsive_web_verified_organizations_enterprise_insights_enabled": {
           "value": "false"
@@ -10450,10 +10444,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "d1506cd72c6f445e8ea315cd393cba17"
+      "settingsVersion": "64ba4576cfa4ccde32ea231b4313c1bc"
     },
     "debug": {},
-    "featureSetToken": "98bd76a2621ba89ebc6d6ce11fd835d3980b5d42",
+    "featureSetToken": "1328262a091fbc77e6e4c91420d9182173d48532",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
