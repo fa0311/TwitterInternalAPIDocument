@@ -10692,3 +10692,15 @@
 #### remove<br>
 - responsive_web_max_transparency_short_label_enabled<br>
 - rweb_xchat_markdown_tables_enabled<br>
+## 2026/12/11<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- responsive_web_verified_organizations_application_requirements_enabled<br>
+- responsive_web_verified_organizations_application_two_column_enabled<br>
