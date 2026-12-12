@@ -10676,3 +10676,31 @@
 - xchat_automatically_resolve_posts<br>
 #### remove<br>
 - None<br>
+## 2026/12/10<br>
+### API<br>
+#### add<br>
+- GrokBotInXChatSettings<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- complat_x_app_holder_opening_arm<br>
+- grok_bot_show_all_bots_synced_enabled<br>
+- responsive_web_grok_replaces_view_count_enabled<br>
+- live_broadcast_captions_notice_min_duration_sec<br>
+- live_broadcast_captions_notice_once_enabled<br>
+#### remove<br>
+- responsive_web_max_transparency_short_label_enabled<br>
+- rweb_xchat_markdown_tables_enabled<br>
+## 2026/12/11<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- responsive_web_verified_organizations_application_requirements_enabled<br>
+- responsive_web_verified_organizations_application_two_column_enabled<br>
