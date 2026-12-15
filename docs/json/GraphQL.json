@@ -60143,19 +60143,6 @@
   {
     "n": "",
     "exports": {
-      "queryId": "-SrjRECbT748W8I2ScRvtA",
-      "operationName": "usePaymentsWidgetsQuery",
-      "operationType": "query",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
       "queryId": "FvpFlPHGQnKVIZThdcODJg",
       "operationName": "BusinessHeaderAuthorizeQuery",
       "operationType": "query",
