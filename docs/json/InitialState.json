@@ -109,7 +109,7 @@
           "profile_interstitial_type": "",
           "is_translator": "false",
           "translator_type": "none",
-          "followers_count": "18",
+          "followers_count": "19",
           "friends_count": "170",
           "media_count": "4",
           "statuses_count": "134",
@@ -1442,9 +1442,6 @@
       },
       "payments_web_advanced": {
         "value": "false"
-      },
-      "payments_web_core_profile_widget_enabled": {
-        "value": "true"
       },
       "people_search_interests_filter_enabled": {
         "value": "false"
@@ -6570,9 +6567,6 @@
         "payments_web_advanced": {
           "value": "false"
         },
-        "payments_web_core_profile_widget_enabled": {
-          "value": "true"
-        },
         "people_search_interests_filter_enabled": {
           "value": "false"
         },
@@ -6833,6 +6827,9 @@
         },
         "responsive_web_birdwatch_home_page_enabled": {
           "value": "false"
+        },
+        "responsive_web_birdwatch_home_prefetch_enabled": {
+          "value": "true"
         },
         "responsive_web_birdwatch_live_note_classification_enabled": {
           "value": "false"
@@ -7360,7 +7357,7 @@
           "value": "true"
         },
         "responsive_web_grok_replaces_view_count_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "responsive_web_grok_route_disabled_search_think_to_paywall": {
           "value": "true"
@@ -10444,10 +10441,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "b4e40ab028b5e56c383d880c1ddb678b"
+      "settingsVersion": "98ab90b34368ec09f414a470442a9e4d"
     },
     "debug": {},
-    "featureSetToken": "1328262a091fbc77e6e4c91420d9182173d48532",
+    "featureSetToken": "f5ca72eb8556d3a32d193a8c573e1ba24fab6e81",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
