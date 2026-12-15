@@ -10602,12 +10602,6 @@
       "method": "GET",
       "features": {}
     },
-    "usePaymentsWidgetsQuery": {
-      "url": "https://x.com/i/api/graphql/-SrjRECbT748W8I2ScRvtA/usePaymentsWidgetsQuery",
-      "queryId": "-SrjRECbT748W8I2ScRvtA",
-      "method": "GET",
-      "features": {}
-    },
     "BusinessHeaderAuthorizeQuery": {
       "url": "https://x.com/i/api/graphql/FvpFlPHGQnKVIZThdcODJg/BusinessHeaderAuthorizeQuery",
       "queryId": "FvpFlPHGQnKVIZThdcODJg",
