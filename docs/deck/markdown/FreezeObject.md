@@ -2010,21 +2010,21 @@ This document is entirely auto-generated and may contain errors.<br>
 
 ```internal process
 # Error
-{"Default":"function()"{"children":"e","style":"t","type":r="audiospace"}{var n;let l;return()(0,a.jsx){"...()":{"...()(0,i.nQ)":"_","colors":[l.primary,l.secondary],"locations":[-.1505,1.0496]}}},"Animated":"function()"{let t;return()(0,a.jsx){"style":[d.container,e.style],"children":"()(0,a.jsx)"{...
+{"Default":"function()"{"children":"e","style":"t","type":r="audiospace"}{var n;let l;return()(0,a.jsx){"...()":{"...()(0,i.nQ)":"_","colors":[l.primary,l.secondary],"locations":[-.1505,1.0496]}}},"Animated":"function()"{let t;return()(0,a.jsx){"style":[c.container,e.style],"children":"()(0,a.jsx)"{...
 ```
 | constant      | value        |
 |:--------------|:-------------|
-| superFollower | c().fc065ee4 |
+| superFollower | d().fc065ee4 |
 
 | constant      | value                                                                                                                                                                                                                  |
 |:--------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| superFollower | {'graphic': 'u.default', 'headline': 'c().e453f536', 'subtext': 'c().bd4cb7a0', 'actionLabel': 'c().g7099a02', 'actionLink': 'https://help.x.com/using-twitter/subscriptions', 'secondaryActionLabel': 'c().c2637ef6'} |
+| superFollower | {'graphic': 'u.default', 'headline': 'd().e453f536', 'subtext': 'd().bd4cb7a0', 'actionLabel': 'd().g7099a02', 'actionLink': 'https://help.x.com/using-twitter/subscriptions', 'secondaryActionLabel': 'd().c2637ef6'} |
 
 | constant        | value        |
 |:----------------|:-------------|
-| followsYou      | c().efb17190 |
-| superFollowsYou | c().g57b5f6c |
-| superFollower   | c().a77a27c0 |
+| followsYou      | d().efb17190 |
+| superFollowsYou | d().g57b5f6c |
+| superFollower   | d().a77a27c0 |
 
 | constant        | value   |
 |:----------------|:--------|
@@ -6424,7 +6424,7 @@ This document is entirely auto-generated and may contain errors.<br>
 
 ```internal process
 # Error
-{"all":{"icon":"sf","label":"R().i8ea6d4e"},"community":{"icon":"sb","label":"R().a176d0d8"},"by_invitation":{"icon":"sy","label":"R().gc7e52ca"},"followers":{"icon":"sb","label":"R().a83724ac"},"subscribers":{"icon":"sf","label":"R().feb7560a"},"community_members":{"icon":"sx","label":"R().h257006e...
+{"all":{"icon":"sb","label":"R().i8ea6d4e"},"community":{"icon":"sw","label":"R().a176d0d8"},"by_invitation":{"icon":"sx","label":"R().gc7e52ca"},"followers":{"icon":"sw","label":"R().a83724ac"},"subscribers":{"icon":"sb","label":"R().feb7560a"},"community_members":{"icon":"sC","label":"R().h257006e...
 ```
 | constant   | value   |
 |:-----------|:--------|
@@ -13981,6 +13981,7 @@ This document is entirely auto-generated and may contain errors.<br>
 |:-------------------|:--------|
 | text               |         |
 | cardUrl            | void 0  |
+| previewCardUrl     | void 0  |
 | cashtagAttachments | void 0  |
 | contentDisclosure  | void 0  |
 | mediaIds           | []      |
@@ -18737,7 +18738,7 @@ This document is entirely auto-generated and may contain errors.<br>
 | shimAddIceCandidateNullOrEmpty       | o2      |
 | shimConnectionState                  | o0      |
 | shimMaxMessageSize                   | oQ      |
-| shimParameterlessSetLocalDescription | o3      |
+| shimParameterlessSetLocalDescription | o4      |
 | shimRTCIceCandidate                  | oY      |
 | shimRTCIceCandidateRelayProtocol     | oX      |
 | shimSendThrowTypeError               | oZ      |
@@ -23850,12 +23851,6 @@ This document is entirely auto-generated and may contain errors.<br>
 # Error
 {"versions":"Object.freeze()"{"commerce-core":"c","commerce-ui":"4.91.0"}}
 ```
-| constant       | value          |
-|:---------------|:---------------|
-| ExternalWidget | ExternalWidget |
-| OwnProfile     | OwnProfile     |
-| SideMenu       | SideMenu       |
-
 | constant   |   value |
 |:-----------|--------:|
 | latency    |    2000 |

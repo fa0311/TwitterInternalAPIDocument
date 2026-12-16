@@ -9710,3 +9710,16 @@
 - live_broadcast_captions_notice_once_enabled<br>
 #### remove<br>
 - None<br>
+## 2026/12/15<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- usePaymentsWidgetsQuery<br>
+### Feature Switch<br>
+#### add<br>
+- responsive_web_birdwatch_home_prefetch_enabled<br>
+#### remove<br>
+- payments_web_core_profile_widget_enabled<br>
+- responsive_web_verified_organizations_application_requirements_enabled<br>
+- responsive_web_verified_organizations_application_two_column_enabled<br>

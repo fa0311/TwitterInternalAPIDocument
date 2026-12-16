@@ -25506,17 +25506,6 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## usePaymentsWidgetsQuery<br>
-Request URL: `https://x.com/i/api/graphql/-SrjRECbT748W8I2ScRvtA/usePaymentsWidgetsQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## BusinessHeaderAuthorizeQuery<br>
 Request URL: `https://x.com/i/api/graphql/FvpFlPHGQnKVIZThdcODJg/BusinessHeaderAuthorizeQuery`<br>
 Request Method: `GET`<br>

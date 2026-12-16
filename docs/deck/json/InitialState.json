@@ -109,7 +109,7 @@
           "profile_interstitial_type": "",
           "is_translator": "false",
           "translator_type": "none",
-          "followers_count": "18",
+          "followers_count": "19",
           "friends_count": "170",
           "media_count": "4",
           "statuses_count": "134",
@@ -1201,6 +1201,12 @@
       "krs_registration_enabled": {
         "value": "false"
       },
+      "live_broadcast_captions_notice_min_duration_sec": {
+        "value": "3"
+      },
+      "live_broadcast_captions_notice_once_enabled": {
+        "value": "false"
+      },
       "live_clipping_attribution_enabled": {
         "value": "true"
       },
@@ -1446,9 +1452,6 @@
       },
       "payments_web_advanced": {
         "value": "false"
-      },
-      "payments_web_core_profile_widget_enabled": {
-        "value": "true"
       },
       "people_search_interests_filter_enabled": {
         "value": "false"
@@ -1847,7 +1850,7 @@
         "value": "true"
       },
       "responsive_web_cohost_invite_page_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "responsive_web_commerce_shop_spotlight_enabled": {
         "value": "false"
@@ -3141,12 +3144,6 @@
       },
       "responsive_web_verified_organizations_affiliate_fetch_limit": {
         "value": "3000"
-      },
-      "responsive_web_verified_organizations_application_requirements_enabled": {
-        "value": "false"
-      },
-      "responsive_web_verified_organizations_application_two_column_enabled": {
-        "value": "false"
       },
       "responsive_web_verified_organizations_enterprise_insights_enabled": {
         "value": "false"
@@ -6580,9 +6577,6 @@
         "payments_web_advanced": {
           "value": "false"
         },
-        "payments_web_core_profile_widget_enabled": {
-          "value": "true"
-        },
         "people_search_interests_filter_enabled": {
           "value": "false"
         },
@@ -6843,6 +6837,9 @@
         },
         "responsive_web_birdwatch_home_page_enabled": {
           "value": "false"
+        },
+        "responsive_web_birdwatch_home_prefetch_enabled": {
+          "value": "true"
         },
         "responsive_web_birdwatch_live_note_classification_enabled": {
           "value": "false"
@@ -7370,7 +7367,7 @@
           "value": "true"
         },
         "responsive_web_grok_replaces_view_count_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "responsive_web_grok_route_disabled_search_think_to_paywall": {
           "value": "true"
@@ -8274,12 +8271,6 @@
         },
         "responsive_web_verified_organizations_affiliate_fetch_limit": {
           "value": "3000"
-        },
-        "responsive_web_verified_organizations_application_requirements_enabled": {
-          "value": "true"
-        },
-        "responsive_web_verified_organizations_application_two_column_enabled": {
-          "value": "true"
         },
         "responsive_web_verified_organizations_enterprise_insights_enabled": {
           "value": "false"
@@ -10460,10 +10451,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "2823906b2adec41c0e5c33bc69a3a23c"
+      "settingsVersion": "816e149c00e8895b260fa254c8477e9d"
     },
     "debug": {},
-    "featureSetToken": "98bd76a2621ba89ebc6d6ce11fd835d3980b5d42",
+    "featureSetToken": "f5ca72eb8556d3a32d193a8c573e1ba24fab6e81",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}

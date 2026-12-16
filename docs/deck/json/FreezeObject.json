@@ -1831,24 +1831,24 @@
     "HAS_HIRING": "Has Hiring",
     "PRE_APPROVED_VO": "PreApproved VO"
   },
-  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":r=\"audiospace\"}{var n;let l;return()(0,a.jsx){\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[l.primary,l.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,a.jsx){\"style\":[d.container,e.style],\"children\":\"()(0,a.jsx)\"{\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"c\",\"getColors\":\"i.Yt\",\"getDarkModeColors\":\"i.Cq\"}",
+  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":r=\"audiospace\"}{var n;let l;return()(0,a.jsx){\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[l.primary,l.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,a.jsx){\"style\":[c.container,e.style],\"children\":\"()(0,a.jsx)\"{\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"d\",\"getColors\":\"i.Yt\",\"getDarkModeColors\":\"i.Cq\"}",
   {
-    "superFollower": "c().fc065ee4"
+    "superFollower": "d().fc065ee4"
   },
   {
     "superFollower": {
       "graphic": "u.default",
-      "headline": "c().e453f536",
-      "subtext": "c().bd4cb7a0",
-      "actionLabel": "c().g7099a02",
+      "headline": "d().e453f536",
+      "subtext": "d().bd4cb7a0",
+      "actionLabel": "d().g7099a02",
       "actionLink": "https://help.x.com/using-twitter/subscriptions",
-      "secondaryActionLabel": "c().c2637ef6"
+      "secondaryActionLabel": "d().c2637ef6"
     }
   },
   {
-    "followsYou": "c().efb17190",
-    "superFollowsYou": "c().g57b5f6c",
-    "superFollower": "c().a77a27c0"
+    "followsYou": "d().efb17190",
+    "superFollowsYou": "d().g57b5f6c",
+    "superFollower": "d().a77a27c0"
   },
   {
     "followsYou": "gray700",
@@ -6192,7 +6192,7 @@
     "Pivot": "Pivot",
     "Reorder": "Reorder"
   },
-  "{\"all\":{\"icon\":\"sf\",\"label\":\"R().i8ea6d4e\"},\"community\":{\"icon\":\"sb\",\"label\":\"R().a176d0d8\"},\"by_invitation\":{\"icon\":\"sy\",\"label\":\"R().gc7e52ca\"},\"followers\":{\"icon\":\"sb\",\"label\":\"R().a83724ac\"},\"subscribers\":{\"icon\":\"sf\",\"label\":\"R().feb7560a\"},\"community_members\":{\"icon\":\"sx\",\"label\":\"R().h257006e\"},\"super_followers_exclusive\":{\"icon\":\"sf\",\"label\":\"R().ebe1d850\"},\"trusted_friends_tweet\":{\"icon\":\"sw\",\"label\":\"_\"},\"verified\":{\"icon\":\"sC\",\"label\":p?R().g3206d68:\"R().b121464a\"},\"premium\":{\"icon\":\"sC\",\"label\":\"R().e69ada9e\"},\"my_network\":{\"icon\":\"sA\",\"label\":\"R().f255ccf8\"}}",
+  "{\"all\":{\"icon\":\"sb\",\"label\":\"R().i8ea6d4e\"},\"community\":{\"icon\":\"sw\",\"label\":\"R().a176d0d8\"},\"by_invitation\":{\"icon\":\"sx\",\"label\":\"R().gc7e52ca\"},\"followers\":{\"icon\":\"sw\",\"label\":\"R().a83724ac\"},\"subscribers\":{\"icon\":\"sb\",\"label\":\"R().feb7560a\"},\"community_members\":{\"icon\":\"sC\",\"label\":\"R().h257006e\"},\"super_followers_exclusive\":{\"icon\":\"sb\",\"label\":\"R().ebe1d850\"},\"trusted_friends_tweet\":{\"icon\":\"sA\",\"label\":\"_\"},\"verified\":{\"icon\":\"sT\",\"label\":p?R().g3206d68:\"R().b121464a\"},\"premium\":{\"icon\":\"sT\",\"label\":\"R().e69ada9e\"},\"my_network\":{\"icon\":\"sv\",\"label\":\"R().f255ccf8\"}}",
   {
     "in": "in",
     "out": "out",
@@ -11597,7 +11597,7 @@
     "Trending": "Trending"
   },
   "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":n=\"audiospace\"}{var r;let l;return()(0,s.jsx){\"...()\":{\"...()(0,o.nQ)\":\"_\",\"colors\":[l.primary,l.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,s.jsx){\"style\":[c.container,e.style],\"children\":\"()(0,s.jsx)\"{\"...()\":{\"...()(0,o.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"d\",\"getColors\":\"o.Yt\",\"getDarkModeColors\":\"o.Cq\"}",
-  "{\"ActionsBar\":\"w.A\",\"ActionMenu\":\"function()\"{\"Icon\":\"e\",\"isDisabled\":\"t\",\"items\":\"n\",\"onOpen\":\"i\"}{\"let l=r.useCallback()\"{\"items\":\"n\",\"onCloseRequested\":\"e\"}{\"Icon\":\"e\",\"isDisabled\":\"t\",\"onClick\":\"i\",\"renderActionMenu\":\"l\"}},\"CallToAction\":\"l.Ay\",\"ContentDisclosure\":\"v.i\",\"EditCallout\":\"_.A\",\"Education\":\"C.A\",\"HighlightedUserLabel\":\"a.A\",\"Media\":\"S.A\",\"Place\":\"i.Ay\",\"PromotedDetails\":\"d.A\",\"PromotedUserProfileCard\":\"function()\"{\"followButton\":\"e\",\"isUserProtected\":\"t\",\"isUserVerified\":\"n\",\"knownFollowers\":\"r\",\"link\":\"i\",\"onClick\":\"l\",\"onScreenNameClick\":\"o\",\"promotedContent\":\"s\",\"style\":\"a\",\"userDescription\":\"c\",\"userId\":\"d\",\"userName\":\"u\",\"userScreenName\":\"h\"}{\"return()(0,y.jsx)\"{\"style\":\"a\",\"children\":\"()(0,y.jsx)\"{\"link\":\"i\",\"onClick\":\"l\",\"style\":\"R.root\",\"children\":\"()(0,y.jsx)\"{\"followButton\":\"e\",\"isUserProtected\":\"t\",\"isUserVerified\":\"n\",\"knownFollowers\":\"r\",\"onScreenNameClick\":\"o\",\"promotedContent\":\"s\",\"userDescription\":\"c\",\"userId\":\"d\",\"userName\":\"u\",\"userScreenName\":\"h\"}}}},\"ReplyContext\":\"E.Ay\",\"RichContent\":\"L.A\",\"SocialContext\":\"m.A\",\"Text\":\"M.A\",\"Tombstone\":\"g.A\",\"Timestamp\":\"h.A\",\"UserAvatar\":\"F.A\",\"UserFollowIndicator\":\"B.A\",\"UserName\":\"D.A\",\"ArticleCard\":\"A.A\"}",
+  "{\"ActionsBar\":\"w.A\",\"ActionMenu\":\"function()\"{\"Icon\":\"e\",\"isDisabled\":\"t\",\"items\":\"n\",\"onOpen\":\"i\"}{\"let l=r.useCallback()\"{\"items\":\"n\",\"onCloseRequested\":\"e\"}{\"Icon\":\"e\",\"isDisabled\":\"t\",\"onClick\":\"i\",\"renderActionMenu\":\"l\"}},\"CallToAction\":\"l.Ay\",\"ContentDisclosure\":\"v.i\",\"EditCallout\":\"_.A\",\"Education\":\"C.A\",\"HighlightedUserLabel\":\"a.A\",\"Media\":\"S.A\",\"Place\":\"i.Ay\",\"PromotedDetails\":\"d.A\",\"PromotedUserProfileCard\":\"function()\"{\"followButton\":\"e\",\"isUserProtected\":\"t\",\"isUserVerified\":\"n\",\"knownFollowers\":\"r\",\"link\":\"i\",\"onClick\":\"l\",\"onScreenNameClick\":\"o\",\"promotedContent\":\"s\",\"style\":\"a\",\"userDescription\":\"c\",\"userId\":\"d\",\"userName\":\"u\",\"userScreenName\":\"h\"}{\"return()(0,b.jsx)\"{\"style\":\"a\",\"children\":\"()(0,b.jsx)\"{\"link\":\"i\",\"onClick\":\"l\",\"style\":\"R.root\",\"children\":\"()(0,b.jsx)\"{\"followButton\":\"e\",\"isUserProtected\":\"t\",\"isUserVerified\":\"n\",\"knownFollowers\":\"r\",\"onScreenNameClick\":\"o\",\"promotedContent\":\"s\",\"userDescription\":\"c\",\"userId\":\"d\",\"userName\":\"u\",\"userScreenName\":\"h\"}}}},\"ReplyContext\":\"E.Ay\",\"RichContent\":\"L.A\",\"SocialContext\":\"m.A\",\"Text\":\"M.A\",\"Tombstone\":\"g.A\",\"Timestamp\":\"h.A\",\"UserAvatar\":\"F.A\",\"UserFollowIndicator\":\"B.A\",\"UserName\":\"D.A\",\"ArticleCard\":\"A.A\"}",
   "{\"hideCardVanity\":()=>!0}",
   {
     "superFollower": "d().fc065ee4"
@@ -13149,6 +13149,7 @@
   {
     "text": "",
     "cardUrl": "void 0",
+    "previewCardUrl": "void 0",
     "cashtagAttachments": "void 0",
     "contentDisclosure": "void 0",
     "mediaIds": [],
@@ -17756,7 +17757,7 @@
     "shimAddIceCandidateNullOrEmpty": "o2",
     "shimConnectionState": "o0",
     "shimMaxMessageSize": "oQ",
-    "shimParameterlessSetLocalDescription": "o3",
+    "shimParameterlessSetLocalDescription": "o4",
     "shimRTCIceCandidate": "oY",
     "shimRTCIceCandidateRelayProtocol": "oX",
     "shimSendThrowTypeError": "oZ"
@@ -22509,11 +22510,6 @@
     "commerce-ui": "4.91.0"
   },
   "{\"versions\":\"Object.freeze()\"{\"commerce-core\":\"c\",\"commerce-ui\":\"4.91.0\"}}",
-  {
-    "ExternalWidget": "ExternalWidget",
-    "OwnProfile": "OwnProfile",
-    "SideMenu": "SideMenu"
-  },
   {
     "latency": "2e3"
   },
