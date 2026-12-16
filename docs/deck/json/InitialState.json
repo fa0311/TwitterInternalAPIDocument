@@ -1714,6 +1714,9 @@
       "responsive_web_birdwatch_home_page_enabled": {
         "value": "false"
       },
+      "responsive_web_birdwatch_home_prefetch_enabled": {
+        "value": "true"
+      },
       "responsive_web_birdwatch_live_note_classification_enabled": {
         "value": "false"
       },
@@ -2240,7 +2243,7 @@
         "value": "false"
       },
       "responsive_web_grok_replaces_view_count_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "responsive_web_grok_route_disabled_search_think_to_paywall": {
         "value": "true"
@@ -10346,7 +10349,7 @@
           "value": "false"
         },
         "xchat_send_contents_encryption_version": {
-          "value": "0"
+          "value": "1"
         },
         "xchat_send_franking_data": {
           "value": "true"
@@ -10451,10 +10454,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "816e149c00e8895b260fa254c8477e9d"
+      "settingsVersion": "e329e82b653cc8182d8c62b5fef2132a"
     },
     "debug": {},
-    "featureSetToken": "f5ca72eb8556d3a32d193a8c573e1ba24fab6e81",
+    "featureSetToken": "a6274006f02b6c9cfa445e8879b766290f953fa2",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
