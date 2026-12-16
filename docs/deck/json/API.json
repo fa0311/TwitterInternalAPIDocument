@@ -996,8 +996,8 @@
       }
     },
     "BirdwatchFetchContributorNotesSlice": {
-      "url": "https://x.com/i/api/graphql/oP0BATsYv5gPPb-iiG1sjg/BirdwatchFetchContributorNotesSlice",
-      "queryId": "oP0BATsYv5gPPb-iiG1sjg",
+      "url": "https://x.com/i/api/graphql/CDM3AsOoiKh5FbT4GNth8Q/BirdwatchFetchContributorNotesSlice",
+      "queryId": "CDM3AsOoiKh5FbT4GNth8Q",
       "method": "GET",
       "features": {
         "responsive_web_birdwatch_media_notes_enabled": true,
@@ -1058,8 +1058,8 @@
       "features": {}
     },
     "BirdwatchCreateNote": {
-      "url": "https://x.com/i/api/graphql/dZ5t9-LyPZD4kGNP5PEQMQ/BirdwatchCreateNote",
-      "queryId": "dZ5t9-LyPZD4kGNP5PEQMQ",
+      "url": "https://x.com/i/api/graphql/XllEqjZ-79NAOexTNhY6qQ/BirdwatchCreateNote",
+      "queryId": "XllEqjZ-79NAOexTNhY6qQ",
       "method": "POST",
       "features": {
         "responsive_web_birdwatch_media_notes_enabled": true,
@@ -1272,8 +1272,8 @@
       }
     },
     "BirdwatchFetchNotes": {
-      "url": "https://x.com/i/api/graphql/FXliMyVVZbAxaiRcs9USqA/BirdwatchFetchNotes",
-      "queryId": "FXliMyVVZbAxaiRcs9USqA",
+      "url": "https://x.com/i/api/graphql/WStDAj7BmUiXzhUuSvg4Gw/BirdwatchFetchNotes",
+      "queryId": "WStDAj7BmUiXzhUuSvg4Gw",
       "method": "GET",
       "features": {
         "responsive_web_birdwatch_live_note_enabled": true,
@@ -1292,8 +1292,8 @@
       }
     },
     "BirdwatchFetchOneNote": {
-      "url": "https://x.com/i/api/graphql/eKB7Azg-Y5Yy0PhXFVDxiQ/BirdwatchFetchOneNote",
-      "queryId": "eKB7Azg-Y5Yy0PhXFVDxiQ",
+      "url": "https://x.com/i/api/graphql/SwnVtZyudQUPXBYSzF0Nmw/BirdwatchFetchOneNote",
+      "queryId": "SwnVtZyudQUPXBYSzF0Nmw",
       "method": "GET",
       "features": {
         "responsive_web_birdwatch_media_notes_enabled": true,
@@ -1473,8 +1473,8 @@
       }
     },
     "BirdwatchFetchSuggestionFeedbackOverview": {
-      "url": "https://x.com/i/api/graphql/XIjAXtmF2guG-m5d1PVRiw/BirdwatchFetchSuggestionFeedbackOverview",
-      "queryId": "XIjAXtmF2guG-m5d1PVRiw",
+      "url": "https://x.com/i/api/graphql/uDRHYxwv9BNrjRpA1n5bnQ/BirdwatchFetchSuggestionFeedbackOverview",
+      "queryId": "uDRHYxwv9BNrjRpA1n5bnQ",
       "method": "GET",
       "features": {
         "responsive_web_birdwatch_media_notes_enabled": true,
