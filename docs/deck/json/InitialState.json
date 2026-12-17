@@ -1714,6 +1714,9 @@
       "responsive_web_birdwatch_home_page_enabled": {
         "value": "false"
       },
+      "responsive_web_birdwatch_home_prefetch_enabled": {
+        "value": "true"
+      },
       "responsive_web_birdwatch_live_note_classification_enabled": {
         "value": "false"
       },
@@ -2240,7 +2243,7 @@
         "value": "false"
       },
       "responsive_web_grok_replaces_view_count_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "responsive_web_grok_route_disabled_search_think_to_paywall": {
         "value": "true"
@@ -6329,7 +6332,7 @@
           "value": "3"
         },
         "live_broadcast_captions_notice_once_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "live_clipping_attribution_enabled": {
           "value": "true"
@@ -8372,7 +8375,7 @@
           "value": "true"
         },
         "rweb_client_transaction_id_enabled": {
-          "value": "false"
+          "value": "true"
         },
         "rweb_composer_emoji_typeahead_enabled": {
           "value": "true"
@@ -9609,8 +9612,7 @@
             "share_tweet_via",
             "send_via_dm",
             "copy_link",
-            "add_to_bookmarks",
-            "like"
+            "add_to_bookmarks"
           ]
         },
         "tweet_limited_actions_config_enabled": {
@@ -10346,7 +10348,7 @@
           "value": "false"
         },
         "xchat_send_contents_encryption_version": {
-          "value": "0"
+          "value": "1"
         },
         "xchat_send_franking_data": {
           "value": "true"
@@ -10434,11 +10436,19 @@
         "complat_home_sidebar_migration_card_enabled": [
           "complat_migration_entrypoint_home_sidebar_20020"
         ],
+        "tweet_limited_actions_config_dynamic_product_ad": [
+          "ads_dpa_limited_actions_like_20779"
+        ],
         "complat_x_app_holder_opening_arm": [
           "complat_x_app_holder_opening_20703"
         ]
       },
       "impressions": {
+        "ads_dpa_limited_actions_like_20779": {
+          "key": "ads_dpa_limited_actions_like_20779",
+          "bucket": "treatment",
+          "version": "3"
+        },
         "complat_migration_entrypoint_home_sidebar_20020": {
           "key": "complat_migration_entrypoint_home_sidebar_20020",
           "bucket": "treatment",
@@ -10451,10 +10461,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "816e149c00e8895b260fa254c8477e9d"
+      "settingsVersion": "8a96dce877a6eec4f0b5482c5c7d890e"
     },
     "debug": {},
-    "featureSetToken": "f5ca72eb8556d3a32d193a8c573e1ba24fab6e81",
+    "featureSetToken": "a6274006f02b6c9cfa445e8879b766290f953fa2",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}

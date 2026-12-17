@@ -4176,7 +4176,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BirdwatchFetchContributorNotesSlice<br>
-Request URL: `https://x.com/i/api/graphql/oP0BATsYv5gPPb-iiG1sjg/BirdwatchFetchContributorNotesSlice`<br>
+Request URL: `https://x.com/i/api/graphql/CDM3AsOoiKh5FbT4GNth8Q/BirdwatchFetchContributorNotesSlice`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -4255,7 +4255,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BirdwatchCreateNote<br>
-Request URL: `https://x.com/i/api/graphql/dZ5t9-LyPZD4kGNP5PEQMQ/BirdwatchCreateNote`<br>
+Request URL: `https://x.com/i/api/graphql/XllEqjZ-79NAOexTNhY6qQ/BirdwatchCreateNote`<br>
 Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -4565,7 +4565,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BirdwatchFetchNotes<br>
-Request URL: `https://x.com/i/api/graphql/FXliMyVVZbAxaiRcs9USqA/BirdwatchFetchNotes`<br>
+Request URL: `https://x.com/i/api/graphql/WStDAj7BmUiXzhUuSvg4Gw/BirdwatchFetchNotes`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -4591,7 +4591,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BirdwatchFetchOneNote<br>
-Request URL: `https://x.com/i/api/graphql/eKB7Azg-Y5Yy0PhXFVDxiQ/BirdwatchFetchOneNote`<br>
+Request URL: `https://x.com/i/api/graphql/SwnVtZyudQUPXBYSzF0Nmw/BirdwatchFetchOneNote`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -4817,7 +4817,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BirdwatchFetchSuggestionFeedbackOverview<br>
-Request URL: `https://x.com/i/api/graphql/XIjAXtmF2guG-m5d1PVRiw/BirdwatchFetchSuggestionFeedbackOverview`<br>
+Request URL: `https://x.com/i/api/graphql/uDRHYxwv9BNrjRpA1n5bnQ/BirdwatchFetchSuggestionFeedbackOverview`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>

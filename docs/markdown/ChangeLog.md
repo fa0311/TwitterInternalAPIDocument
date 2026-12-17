@@ -10715,3 +10715,14 @@
 - responsive_web_birdwatch_home_prefetch_enabled<br>
 #### remove<br>
 - payments_web_core_profile_widget_enabled<br>
+## 2026/12/17<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- responsive_web_jetfuel_supplementary_frame_enabled<br>
+#### remove<br>
+- None<br>
