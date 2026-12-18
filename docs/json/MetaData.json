@@ -1,7 +1,7 @@
 {
   "env": "prod",
   "isCanary": "false",
-  "sha": "d45a2a9971a3ffaab0a19b6ce878fc630a60d016",
+  "sha": "819d0bb1a2cdfe05547173bc6d889701a3831f8f",
   "isLoggedIn": "true",
   "isTwoffice": "false",
   "hasMultiAccountCookie": "true",
@@ -10,7 +10,7 @@
     "rweb",
     "msw"
   ],
-  "serverDate": "1797471565835",
+  "serverDate": "1797552062772",
   "cookies": {
     "version": "1661819456366",
     "fetchedTime": "1661971138705",
@@ -106,6 +106,6 @@
   },
   "userHash": "08b4025dc60d9f3069d3cdbc7108f0744eae6d3c1227538d610d2ddaad93e345",
   "userId": "1787148517779406848",
-  "xchatEmbedBuild": "https://abs.twimg.com/x-web/xchat/embed/829183927f94f71f590fa67f2ddda9f4c4ad1e08/",
-  "xchatEmbedBuildFetchedAt": "1797471511428"
+  "xchatEmbedBuild": "https://abs.twimg.com/x-web/xchat/embed/6aff376c3ac996683996b2c7a89e839afb810515/",
+  "xchatEmbedBuildFetchedAt": "1797552012383"
 }
