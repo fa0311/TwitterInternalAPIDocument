@@ -105,7 +105,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -116,6 +116,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -160,7 +161,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -171,6 +172,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -358,7 +360,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -369,6 +371,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -413,7 +416,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -424,6 +427,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -470,6 +474,281 @@ Login Required: `...`<br>
 ## SportsLeagueFollow<br>
 Request URL: `https://x.com/i/api/graphql/ROSPydUYihwVnF1940yA3A/SportsLeagueFollow`<br>
 Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## AudioSpaceAddSharing<br>
+Request URL: `https://x.com/i/api/graphql/0CrTevh0Oxx1-M0px0-0cw/AudioSpaceAddSharing`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+
+#### queryId<br>
+`None`<br>
+## AudioSpaceById<br>
+Request URL: `https://x.com/i/api/graphql/zm3JmUpYWDXIUsf_33-ZrA/AudioSpaceById`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| spaces_2022_h2_spaces_communities                                       | boolean |          1 | nan       |
+| spaces_2022_h2_clipping                                                 | boolean |          1 | nan       |
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+
+#### queryId<br>
+`None`<br>
+## AudioSpaceDeleteSharing<br>
+Request URL: `https://x.com/i/api/graphql/YMbfLMTUUEzEEMibvvR26Q/AudioSpaceDeleteSharing`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## AudioSpaceSearch<br>
+Request URL: `https://x.com/i/api/graphql/NTq79TuSz6fHj8lQaferJw/AudioSpaceSearch`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## BrowseSpaceTopics<br>
+Request URL: `https://x.com/i/api/graphql/TYpVV9QioZfViHqEqRZxJA/BrowseSpaceTopics`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## HomeLatestTimeline<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
+
+#### queryId<br>
+`None`<br>
+## HomeTimeline<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
+
+#### queryId<br>
+`None`<br>
+## SubscribeToScheduledSpace<br>
+Request URL: `https://x.com/i/api/graphql/Sxn4YOlaAwEKjnjWV0h7Mw/SubscribeToScheduledSpace`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## UnsubscribeFromScheduledSpace<br>
+Request URL: `https://x.com/i/api/graphql/Zevhh76Msw574ZSs2NQHGQ/UnsubscribeFromScheduledSpace`<br>
+Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -631,7 +910,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -642,6 +921,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -686,7 +966,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -697,6 +977,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -906,7 +1187,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -917,6 +1198,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -961,7 +1243,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -972,6 +1254,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -1488,7 +1771,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ImmersiveMedia<br>
-Request URL: `https://x.com/i/api/graphql/kBIKnPM1tdmDOzkWklvT-g/ImmersiveMedia`<br>
+Request URL: `https://x.com/i/api/graphql/DtuBNV4GRF2vxObEIvXElA/ImmersiveMedia`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -1499,6 +1782,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -1543,7 +1827,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ImmersiveProfile<br>
-Request URL: `https://x.com/i/api/graphql/5jJJ5KdTgCkBF0dOyVRxKA/ImmersiveProfile`<br>
+Request URL: `https://x.com/i/api/graphql/Mdo0Uzm2Bx7tnNfl1e6BDg/ImmersiveProfile`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -1554,6 +1838,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -1595,28 +1880,6 @@ Login Required: `...`<br>
 | responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
 | responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
 
-#### queryId<br>
-`None`<br>
-## CreateWebSessionBind<br>
-Request URL: `https://x.com/i/api/graphql/0qFmnKTY3JwBZnqDdQrtHw/CreateWebSessionBind`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## RefreshWebSessionBind<br>
-Request URL: `https://x.com/i/api/graphql/N9LNeEU2xRb9vX_JRjgEjg/RefreshWebSessionBind`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
 #### queryId<br>
 `None`<br>
 ## SetDefault<br>
@@ -1966,7 +2229,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -1977,6 +2240,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -2021,7 +2285,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -2032,6 +2296,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -2098,7 +2363,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -2109,6 +2374,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -2153,7 +2419,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -2164,6 +2430,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -2208,7 +2475,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -2219,6 +2486,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -2263,7 +2531,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -2274,6 +2542,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -2328,8 +2597,149 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## AudioSpaceAddSharing<br>
+Request URL: `https://x.com/i/api/graphql/0CrTevh0Oxx1-M0px0-0cw/AudioSpaceAddSharing`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+
+#### queryId<br>
+`None`<br>
+## AudioSpaceById<br>
+Request URL: `https://x.com/i/api/graphql/zm3JmUpYWDXIUsf_33-ZrA/AudioSpaceById`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| spaces_2022_h2_spaces_communities                                       | boolean |          1 | nan       |
+| spaces_2022_h2_clipping                                                 | boolean |          1 | nan       |
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+
+#### queryId<br>
+`None`<br>
+## AudioSpaceDeleteSharing<br>
+Request URL: `https://x.com/i/api/graphql/YMbfLMTUUEzEEMibvvR26Q/AudioSpaceDeleteSharing`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## AudioSpaceSearch<br>
+Request URL: `https://x.com/i/api/graphql/NTq79TuSz6fHj8lQaferJw/AudioSpaceSearch`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## BrowseSpaceTopics<br>
+Request URL: `https://x.com/i/api/graphql/TYpVV9QioZfViHqEqRZxJA/BrowseSpaceTopics`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -2340,6 +2750,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -2384,7 +2795,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -2395,6 +2806,141 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
+
+#### queryId<br>
+`None`<br>
+## SubscribeToScheduledSpace<br>
+Request URL: `https://x.com/i/api/graphql/Sxn4YOlaAwEKjnjWV0h7Mw/SubscribeToScheduledSpace`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## UnsubscribeFromScheduledSpace<br>
+Request URL: `https://x.com/i/api/graphql/Zevhh76Msw574ZSs2NQHGQ/UnsubscribeFromScheduledSpace`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## HomeLatestTimeline<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
+
+#### queryId<br>
+`None`<br>
+## HomeTimeline<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -2754,7 +3300,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -2765,6 +3311,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -2809,7 +3356,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -2820,6 +3367,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -3060,7 +3608,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -3071,6 +3619,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -3115,7 +3664,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -3126,6 +3675,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -3332,8 +3882,171 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## SubscribeToScheduledSpace<br>
+Request URL: `https://x.com/i/api/graphql/Sxn4YOlaAwEKjnjWV0h7Mw/SubscribeToScheduledSpace`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## UnsubscribeFromScheduledSpace<br>
+Request URL: `https://x.com/i/api/graphql/Zevhh76Msw574ZSs2NQHGQ/UnsubscribeFromScheduledSpace`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## AudioSpaceAddSharing<br>
+Request URL: `https://x.com/i/api/graphql/0CrTevh0Oxx1-M0px0-0cw/AudioSpaceAddSharing`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+
+#### queryId<br>
+`None`<br>
+## AudioSpaceById<br>
+Request URL: `https://x.com/i/api/graphql/zm3JmUpYWDXIUsf_33-ZrA/AudioSpaceById`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| spaces_2022_h2_spaces_communities                                       | boolean |          1 | nan       |
+| spaces_2022_h2_clipping                                                 | boolean |          1 | nan       |
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+
+#### queryId<br>
+`None`<br>
+## AudioSpaceDeleteSharing<br>
+Request URL: `https://x.com/i/api/graphql/YMbfLMTUUEzEEMibvvR26Q/AudioSpaceDeleteSharing`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## AudioSpaceSearch<br>
+Request URL: `https://x.com/i/api/graphql/NTq79TuSz6fHj8lQaferJw/AudioSpaceSearch`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## BrowseSpaceTopics<br>
+Request URL: `https://x.com/i/api/graphql/TYpVV9QioZfViHqEqRZxJA/BrowseSpaceTopics`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -3344,6 +4057,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -3388,7 +4102,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -3399,6 +4113,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -3608,7 +4323,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -3619,6 +4334,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -3663,7 +4379,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -3674,6 +4390,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -3946,6 +4663,105 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## CreateDraftTweet<br>
+Request URL: `https://x.com/i/api/graphql/cH9HZWz_EW9gnswvA4ZRiQ/CreateDraftTweet`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## CreateScheduledTweet<br>
+Request URL: `https://x.com/i/api/graphql/LCVzRQGxOaGnOnYH01NQXg/CreateScheduledTweet`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## DeleteDraftTweet<br>
+Request URL: `https://x.com/i/api/graphql/bkh9G3FGgTldS9iTKWWYYw/DeleteDraftTweet`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## DeleteDraftTweets<br>
+Request URL: `https://x.com/i/api/graphql/h0rzaIYc9-v3zTQvx1J8OA/DeleteDraftTweets`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## DeleteScheduledTweet<br>
+Request URL: `https://x.com/i/api/graphql/CTOVqej0JBXAZSwkp1US0g/DeleteScheduledTweet`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## EditDraftTweet<br>
+Request URL: `https://x.com/i/api/graphql/JIeXE-I6BZXHfxsgOkyHYQ/EditDraftTweet`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## EditScheduledTweet<br>
+Request URL: `https://x.com/i/api/graphql/_mHkQ5LHpRRjSXKOcG6eZw/EditScheduledTweet`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## FetchDraftTweets<br>
+Request URL: `https://x.com/i/api/graphql/L9RqKWmAWxK6vGtR3Qdsxw/FetchDraftTweets`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## FetchScheduledTweets<br>
+Request URL: `https://x.com/i/api/graphql/H2elmT2R9DLhWoo0DZFNkA/FetchScheduledTweets`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## SportsLeagueFollow<br>
 Request URL: `https://x.com/i/api/graphql/ROSPydUYihwVnF1940yA3A/SportsLeagueFollow`<br>
 Request Method: `GET`<br>
@@ -3980,7 +4796,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -3991,6 +4807,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -4035,7 +4852,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -4046,6 +4863,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -4438,7 +5256,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BirdwatchFetchGlobalTimeline<br>
-Request URL: `https://x.com/i/api/graphql/qdIga6I1bHKjRWxePaAIgw/BirdwatchFetchGlobalTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/0OdplnnYh3d_r_4DKQ0NlA/BirdwatchFetchGlobalTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -4454,6 +5272,7 @@ Login Required: `...`<br>
 | verified_phone_label_enabled                                            | boolean |          0 | nan       |
 | responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
 | premium_content_api_read_enabled                                        | boolean |          0 | nan       |
 | communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
@@ -5209,7 +6028,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -5220,6 +6039,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -5264,7 +6084,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -5275,6 +6095,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -5504,7 +6325,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -5515,6 +6336,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -5559,7 +6381,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -5570,6 +6392,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -5754,116 +6577,6 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
-
-#### queryId<br>
-`None`<br>
-## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
-
-#### queryId<br>
-`None`<br>
 ## SubscribeToScheduledSpace<br>
 Request URL: `https://x.com/i/api/graphql/Sxn4YOlaAwEKjnjWV0h7Mw/SubscribeToScheduledSpace`<br>
 Request Method: `POST`<br>
@@ -5887,7 +6600,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -5898,6 +6611,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -5942,7 +6656,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -5953,6 +6667,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -6095,169 +6810,6 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## AudioSpaceAddSharing<br>
-Request URL: `https://x.com/i/api/graphql/0CrTevh0Oxx1-M0px0-0cw/AudioSpaceAddSharing`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-
-#### queryId<br>
-`None`<br>
-## AudioSpaceById<br>
-Request URL: `https://x.com/i/api/graphql/zm3JmUpYWDXIUsf_33-ZrA/AudioSpaceById`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| spaces_2022_h2_spaces_communities                                       | boolean |          1 | nan       |
-| spaces_2022_h2_clipping                                                 | boolean |          1 | nan       |
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-
-#### queryId<br>
-`None`<br>
-## AudioSpaceDeleteSharing<br>
-Request URL: `https://x.com/i/api/graphql/YMbfLMTUUEzEEMibvvR26Q/AudioSpaceDeleteSharing`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## AudioSpaceSearch<br>
-Request URL: `https://x.com/i/api/graphql/NTq79TuSz6fHj8lQaferJw/AudioSpaceSearch`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## BrowseSpaceTopics<br>
-Request URL: `https://x.com/i/api/graphql/TYpVV9QioZfViHqEqRZxJA/BrowseSpaceTopics`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## SubscribeToScheduledSpace<br>
-Request URL: `https://x.com/i/api/graphql/Sxn4YOlaAwEKjnjWV0h7Mw/SubscribeToScheduledSpace`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## UnsubscribeFromScheduledSpace<br>
-Request URL: `https://x.com/i/api/graphql/Zevhh76Msw574ZSs2NQHGQ/UnsubscribeFromScheduledSpace`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## CreateGrokConversation<br>
 Request URL: `https://x.com/i/api/graphql/vvC5uy7pWWHXS2aDi1FZeA/CreateGrokConversation`<br>
 Request Method: `POST`<br>
@@ -6270,7 +6822,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -6281,6 +6833,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -6325,7 +6878,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -6336,6 +6889,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -6395,105 +6949,6 @@ Login Required: `...`<br>
 | verified_phone_label_enabled                         | boolean | False      |
 | responsive_web_graphql_timeline_navigation_enabled   | boolean | True       |
 
-#### queryId<br>
-`None`<br>
-## CreateDraftTweet<br>
-Request URL: `https://x.com/i/api/graphql/cH9HZWz_EW9gnswvA4ZRiQ/CreateDraftTweet`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## CreateScheduledTweet<br>
-Request URL: `https://x.com/i/api/graphql/LCVzRQGxOaGnOnYH01NQXg/CreateScheduledTweet`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## DeleteDraftTweet<br>
-Request URL: `https://x.com/i/api/graphql/bkh9G3FGgTldS9iTKWWYYw/DeleteDraftTweet`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## DeleteDraftTweets<br>
-Request URL: `https://x.com/i/api/graphql/h0rzaIYc9-v3zTQvx1J8OA/DeleteDraftTweets`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## DeleteScheduledTweet<br>
-Request URL: `https://x.com/i/api/graphql/CTOVqej0JBXAZSwkp1US0g/DeleteScheduledTweet`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## EditDraftTweet<br>
-Request URL: `https://x.com/i/api/graphql/JIeXE-I6BZXHfxsgOkyHYQ/EditDraftTweet`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## EditScheduledTweet<br>
-Request URL: `https://x.com/i/api/graphql/_mHkQ5LHpRRjSXKOcG6eZw/EditScheduledTweet`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## FetchDraftTweets<br>
-Request URL: `https://x.com/i/api/graphql/L9RqKWmAWxK6vGtR3Qdsxw/FetchDraftTweets`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## FetchScheduledTweets<br>
-Request URL: `https://x.com/i/api/graphql/H2elmT2R9DLhWoo0DZFNkA/FetchScheduledTweets`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
 #### queryId<br>
 `None`<br>
 ## ListProductSubscriptions<br>
@@ -6581,7 +7036,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -6592,6 +7047,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -6636,7 +7092,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -6647,6 +7103,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -6975,7 +7432,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -6986,6 +7443,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -7030,7 +7488,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -7041,6 +7499,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -7398,7 +7857,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## SportsGameLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/U6pubAj-Z5nNUAVWoyAg_g/SportsGameLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/dEUobOCe1Qqpg5Jm2XjCEQ/SportsGameLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -7409,6 +7868,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -7453,7 +7913,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## SportsGameTopTimeline<br>
-Request URL: `https://x.com/i/api/graphql/lRpWKsJ8JdAGWbUy0jIaXQ/SportsGameTopTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/Dna0jPf4XT6cUs2IZTM-ZA/SportsGameTopTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -7464,6 +7924,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -7717,7 +8178,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -7728,6 +8189,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -7772,7 +8234,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -7783,6 +8245,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -8168,6 +8631,17 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## GenerateDrmToken<br>
+Request URL: `https://x.com/i/api/graphql/6csp1Dw5r5zveD-1qaqXdA/GenerateDrmToken`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## CurrentNflWeek<br>
 Request URL: `https://x.com/i/api/graphql/39djCiLUxjpUpGgLWjaDOA/CurrentNflWeek`<br>
 Request Method: `GET`<br>
@@ -8460,7 +8934,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## SportsGameLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/U6pubAj-Z5nNUAVWoyAg_g/SportsGameLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/dEUobOCe1Qqpg5Jm2XjCEQ/SportsGameLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -8471,6 +8945,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -8515,7 +8990,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## SportsGameTopTimeline<br>
-Request URL: `https://x.com/i/api/graphql/lRpWKsJ8JdAGWbUy0jIaXQ/SportsGameTopTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/Dna0jPf4XT6cUs2IZTM-ZA/SportsGameTopTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -8526,6 +9001,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -8812,7 +9288,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## DmMutedTimeline<br>
-Request URL: `https://x.com/i/api/graphql/xHDJRT9STOzJ-ygIrYZvGA/DmMutedTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/CA5Pd4WaqHkhkJRFHfYEAg/DmMutedTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -8823,6 +9299,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -8889,7 +9366,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -8900,6 +9377,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -8944,7 +9422,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -8955,6 +9433,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -9001,6 +9480,28 @@ Login Required: `...`<br>
 ## ViewerEmailSettings<br>
 Request URL: `https://x.com/i/api/graphql/YYJk-rhCD2EUmq49LugABA/ViewerEmailSettings`<br>
 Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## CreateWebSessionBind<br>
+Request URL: `https://x.com/i/api/graphql/0qFmnKTY3JwBZnqDdQrtHw/CreateWebSessionBind`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## RefreshWebSessionBind<br>
+Request URL: `https://x.com/i/api/graphql/N9LNeEU2xRb9vX_JRjgEjg/RefreshWebSessionBind`<br>
+Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -9151,7 +9652,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -9162,6 +9663,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -9206,7 +9708,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -9217,6 +9719,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -9274,127 +9777,6 @@ Login Required: `...`<br>
 ## UnsubscribeFromScheduledSpace<br>
 Request URL: `https://x.com/i/api/graphql/Zevhh76Msw574ZSs2NQHGQ/UnsubscribeFromScheduledSpace`<br>
 Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
-
-#### queryId<br>
-`None`<br>
-## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
-
-#### queryId<br>
-`None`<br>
-## GenerateDrmToken<br>
-Request URL: `https://x.com/i/api/graphql/6csp1Dw5r5zveD-1qaqXdA/GenerateDrmToken`<br>
-Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -9465,19 +9847,8 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## CreateGrokConversation<br>
-Request URL: `https://x.com/i/api/graphql/vvC5uy7pWWHXS2aDi1FZeA/CreateGrokConversation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -9488,6 +9859,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -9532,7 +9904,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -9543,6 +9915,130 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
+
+#### queryId<br>
+`None`<br>
+## CreateGrokConversation<br>
+Request URL: `https://x.com/i/api/graphql/vvC5uy7pWWHXS2aDi1FZeA/CreateGrokConversation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## HomeLatestTimeline<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
+| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
+| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
+| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
+| verified_phone_label_enabled                                            | boolean |          0 | nan       |
+| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
+| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
+| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
+| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
+| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
+| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
+| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
+| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
+| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
+| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
+| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
+| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
+| articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
+| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
+| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
+| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
+| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
+| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
+| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
+| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
+| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
+| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
+| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
+| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
+| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
+| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
+| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
+| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
+| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
+| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
+| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
+| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
+| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
+| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
+
+#### queryId<br>
+`None`<br>
+## HomeTimeline<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+| key                                                                     | type    |   variable | default   |
+|:------------------------------------------------------------------------|:--------|-----------:|:----------|
+| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
+| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -9587,7 +10083,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## Favoriters<br>
-Request URL: `https://x.com/i/api/graphql/ZU5x5ohwYBnM5LmnN_aiVw/Favoriters`<br>
+Request URL: `https://x.com/i/api/graphql/diuvnEjS_ktAbqk2OK9HtA/Favoriters`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -9598,6 +10094,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -9642,7 +10139,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## Retweeters<br>
-Request URL: `https://x.com/i/api/graphql/BcGpAy34xL0u_xeo5FHTqg/Retweeters`<br>
+Request URL: `https://x.com/i/api/graphql/7jk5HUlv3Xm8zqRCWo8S_Q/Retweeters`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -9653,6 +10150,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -9697,7 +10195,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## TweetEditHistory<br>
-Request URL: `https://x.com/i/api/graphql/UmHSqsiJwmu7OulTB58aPg/TweetEditHistory`<br>
+Request URL: `https://x.com/i/api/graphql/wzuCt_LZfJeip1GLVUMLOg/TweetEditHistory`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -9741,6 +10239,7 @@ Login Required: `...`<br>
 | longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
 | responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
 | articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
 | responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
 | responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
@@ -9893,7 +10392,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -9904,6 +10403,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -9948,7 +10448,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -9959,6 +10459,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10166,7 +10667,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10177,6 +10678,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10221,7 +10723,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10232,6 +10734,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10308,171 +10811,8 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## AudioSpaceAddSharing<br>
-Request URL: `https://x.com/i/api/graphql/0CrTevh0Oxx1-M0px0-0cw/AudioSpaceAddSharing`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-
-#### queryId<br>
-`None`<br>
-## AudioSpaceById<br>
-Request URL: `https://x.com/i/api/graphql/zm3JmUpYWDXIUsf_33-ZrA/AudioSpaceById`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| spaces_2022_h2_spaces_communities                                       | boolean |          1 | nan       |
-| spaces_2022_h2_clipping                                                 | boolean |          1 | nan       |
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-
-#### queryId<br>
-`None`<br>
-## AudioSpaceDeleteSharing<br>
-Request URL: `https://x.com/i/api/graphql/YMbfLMTUUEzEEMibvvR26Q/AudioSpaceDeleteSharing`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## AudioSpaceSearch<br>
-Request URL: `https://x.com/i/api/graphql/NTq79TuSz6fHj8lQaferJw/AudioSpaceSearch`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## BrowseSpaceTopics<br>
-Request URL: `https://x.com/i/api/graphql/TYpVV9QioZfViHqEqRZxJA/BrowseSpaceTopics`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## SubscribeToScheduledSpace<br>
-Request URL: `https://x.com/i/api/graphql/Sxn4YOlaAwEKjnjWV0h7Mw/SubscribeToScheduledSpace`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## UnsubscribeFromScheduledSpace<br>
-Request URL: `https://x.com/i/api/graphql/Zevhh76Msw574ZSs2NQHGQ/UnsubscribeFromScheduledSpace`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10483,6 +10823,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10527,7 +10868,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10538,6 +10879,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10582,7 +10924,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10593,6 +10935,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10637,7 +10980,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10648,6 +10991,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10692,7 +11036,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10703,6 +11047,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10747,7 +11092,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10758,6 +11103,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10901,7 +11247,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10912,6 +11258,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -10956,7 +11303,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -10967,6 +11314,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -11152,7 +11500,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -11163,6 +11511,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -11207,7 +11556,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -11218,6 +11567,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -11458,7 +11808,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -11469,6 +11819,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -11513,7 +11864,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -11524,6 +11875,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -11753,7 +12105,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -11764,6 +12116,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -11808,7 +12161,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -11819,6 +12172,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -12706,7 +13060,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/wMAJeFu5zFKGqVJYUtf1KA/HomeLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -12717,6 +13071,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -12761,7 +13116,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/gAjp1FPX2H4BOg7InW6LUA/HomeTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -12772,6 +13127,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -12838,7 +13194,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## Favoriters<br>
-Request URL: `https://x.com/i/api/graphql/ZU5x5ohwYBnM5LmnN_aiVw/Favoriters`<br>
+Request URL: `https://x.com/i/api/graphql/diuvnEjS_ktAbqk2OK9HtA/Favoriters`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -12849,6 +13205,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -12893,7 +13250,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## Retweeters<br>
-Request URL: `https://x.com/i/api/graphql/BcGpAy34xL0u_xeo5FHTqg/Retweeters`<br>
+Request URL: `https://x.com/i/api/graphql/7jk5HUlv3Xm8zqRCWo8S_Q/Retweeters`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -12904,6 +13261,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -12948,7 +13306,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## TweetEditHistory<br>
-Request URL: `https://x.com/i/api/graphql/UmHSqsiJwmu7OulTB58aPg/TweetEditHistory`<br>
+Request URL: `https://x.com/i/api/graphql/wzuCt_LZfJeip1GLVUMLOg/TweetEditHistory`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -12992,6 +13350,7 @@ Login Required: `...`<br>
 | longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
 | responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
 | articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
 | responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
 | responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
@@ -13382,7 +13741,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## SportsGameLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/U6pubAj-Z5nNUAVWoyAg_g/SportsGameLatestTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/dEUobOCe1Qqpg5Jm2XjCEQ/SportsGameLatestTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -13393,6 +13752,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -13437,7 +13797,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## SportsGameTopTimeline<br>
-Request URL: `https://x.com/i/api/graphql/lRpWKsJ8JdAGWbUy0jIaXQ/SportsGameTopTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/Dna0jPf4XT6cUs2IZTM-ZA/SportsGameTopTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -13448,6 +13808,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -13700,281 +14061,8 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## AudioSpaceAddSharing<br>
-Request URL: `https://x.com/i/api/graphql/0CrTevh0Oxx1-M0px0-0cw/AudioSpaceAddSharing`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-
-#### queryId<br>
-`None`<br>
-## AudioSpaceById<br>
-Request URL: `https://x.com/i/api/graphql/zm3JmUpYWDXIUsf_33-ZrA/AudioSpaceById`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| spaces_2022_h2_spaces_communities                                       | boolean |          1 | nan       |
-| spaces_2022_h2_clipping                                                 | boolean |          1 | nan       |
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-
-#### queryId<br>
-`None`<br>
-## AudioSpaceDeleteSharing<br>
-Request URL: `https://x.com/i/api/graphql/YMbfLMTUUEzEEMibvvR26Q/AudioSpaceDeleteSharing`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## AudioSpaceSearch<br>
-Request URL: `https://x.com/i/api/graphql/NTq79TuSz6fHj8lQaferJw/AudioSpaceSearch`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## BrowseSpaceTopics<br>
-Request URL: `https://x.com/i/api/graphql/TYpVV9QioZfViHqEqRZxJA/BrowseSpaceTopics`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## HomeLatestTimeline<br>
-Request URL: `https://x.com/i/api/graphql/OU8f68yfaJlbpTNIeZc33Q/HomeLatestTimeline`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
-
-#### queryId<br>
-`None`<br>
-## HomeTimeline<br>
-Request URL: `https://x.com/i/api/graphql/x_pyAlrvLS_gpSMHQGEoLQ/HomeTimeline`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-| key                                                                     | type    |   variable | default   |
-|:------------------------------------------------------------------------|:--------|-----------:|:----------|
-| rweb_video_screen_enabled                                               | boolean |          0 | nan       |
-| rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
-| profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
-| responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
-| rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
-| verified_phone_label_enabled                                            | boolean |          0 | nan       |
-| creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
-| responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
-| premium_content_api_read_enabled                                        | boolean |          0 | nan       |
-| communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
-| c9s_tweet_anatomy_moderator_badge_enabled                               | boolean |          1 | nan       |
-| responsive_web_grok_analyze_button_fetch_trends_enabled                 | boolean |          0 | nan       |
-| responsive_web_grok_analyze_post_followups_enabled                      | boolean |          1 | nan       |
-| rweb_cashtags_composer_attachment_enabled                               | boolean |          1 | nan       |
-| responsive_web_jetfuel_frame                                            | boolean |          1 | nan       |
-| rweb_sports_post_context_enabled                                        | boolean |          1 | nan       |
-| x_elections_post_context_enabled                                        | boolean |          1 | nan       |
-| responsive_web_grok_share_attachment_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_annotations_enabled                                 | boolean |          1 | nan       |
-| articles_preview_enabled                                                | boolean |          1 | nan       |
-| responsive_web_edit_tweet_api_enabled                                   | boolean |          1 | nan       |
-| rweb_conversational_replies_downvote_enabled                            | boolean |          0 | nan       |
-| graphql_is_translatable_rweb_tweet_is_translatable_enabled              | boolean |          1 | nan       |
-| view_counts_everywhere_api_enabled                                      | boolean |          1 | nan       |
-| longform_notetweets_consumption_enabled                                 | boolean |          1 | nan       |
-| responsive_web_twitter_article_tweet_consumption_enabled                | boolean |          1 | nan       |
-| content_disclosure_indicator_enabled                                    | boolean |          1 | nan       |
-| content_disclosure_ai_generated_indicator_enabled                       | boolean |          1 | nan       |
-| responsive_web_grok_show_grok_translated_post                           | boolean |          1 | nan       |
-| responsive_web_grok_analysis_button_from_backend                        | boolean |          1 | nan       |
-| post_ctas_fetch_enabled                                                 | boolean |          1 | nan       |
-| freedom_of_speech_not_reach_fetch_enabled                               | boolean |          1 | nan       |
-| standardized_nudges_misinfo                                             | boolean |          1 | nan       |
-| tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled | boolean |          1 | nan       |
-| longform_notetweets_rich_text_read_enabled                              | boolean |          1 | nan       |
-| longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
-| responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
-| responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
-| responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
-| responsive_web_made_on_x_label_enabled                                  | ...     |        nan | error     |
-| responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
-| responsive_web_enhance_cards_enabled                                    | boolean |          0 | nan       |
-
-#### queryId<br>
-`None`<br>
-## SubscribeToScheduledSpace<br>
-Request URL: `https://x.com/i/api/graphql/Sxn4YOlaAwEKjnjWV0h7Mw/SubscribeToScheduledSpace`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## UnsubscribeFromScheduledSpace<br>
-Request URL: `https://x.com/i/api/graphql/Zevhh76Msw574ZSs2NQHGQ/UnsubscribeFromScheduledSpace`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## Favoriters<br>
-Request URL: `https://x.com/i/api/graphql/ZU5x5ohwYBnM5LmnN_aiVw/Favoriters`<br>
+Request URL: `https://x.com/i/api/graphql/diuvnEjS_ktAbqk2OK9HtA/Favoriters`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -13985,6 +14073,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14029,7 +14118,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## Retweeters<br>
-Request URL: `https://x.com/i/api/graphql/BcGpAy34xL0u_xeo5FHTqg/Retweeters`<br>
+Request URL: `https://x.com/i/api/graphql/7jk5HUlv3Xm8zqRCWo8S_Q/Retweeters`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14040,6 +14129,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14084,7 +14174,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## TweetEditHistory<br>
-Request URL: `https://x.com/i/api/graphql/UmHSqsiJwmu7OulTB58aPg/TweetEditHistory`<br>
+Request URL: `https://x.com/i/api/graphql/wzuCt_LZfJeip1GLVUMLOg/TweetEditHistory`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14128,6 +14218,7 @@ Login Required: `...`<br>
 | longform_notetweets_inline_media_enabled                                | boolean |          0 | nan       |
 | responsive_web_nested_quote_preview_enabled                             | boolean |          1 | nan       |
 | articles_preview_enabled                                                | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | responsive_web_grok_community_note_auto_translation_is_enabled          | boolean |          1 | nan       |
 | responsive_web_grok_image_annotation_enabled                            | boolean |          1 | nan       |
 | responsive_web_grok_imagine_annotation_enabled                          | boolean |          1 | nan       |
@@ -14139,7 +14230,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## NotificationsTimeline<br>
-Request URL: `https://x.com/i/api/graphql/Dq3rS49hDF4W-3cNQyTxUg/NotificationsTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/zKYZSMsrh_LCHnDFT0R8zw/NotificationsTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14150,6 +14241,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14335,7 +14427,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BlockedAccountsAll<br>
-Request URL: `https://x.com/i/api/graphql/KoNT_KPFVWazz2UXiCgnPA/BlockedAccountsAll`<br>
+Request URL: `https://x.com/i/api/graphql/hHnGK1kNwCP6d2cXsHHmuA/BlockedAccountsAll`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14346,6 +14438,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14390,7 +14483,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BlockedAccountsImported<br>
-Request URL: `https://x.com/i/api/graphql/A_Y_YsPfy7XVv4DNUwsM0g/BlockedAccountsImported`<br>
+Request URL: `https://x.com/i/api/graphql/4_KlnWm3R2ZcbEi0X8lmXA/BlockedAccountsImported`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14401,6 +14494,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14445,7 +14539,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BlueVerifiedFollowers<br>
-Request URL: `https://x.com/i/api/graphql/i1nBl_Kxi4DFd1hrVL5JPg/BlueVerifiedFollowers`<br>
+Request URL: `https://x.com/i/api/graphql/7lX_7P3z4p559FWOIeCwmg/BlueVerifiedFollowers`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14456,6 +14550,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14500,7 +14595,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BookmarkFolderTimeline<br>
-Request URL: `https://x.com/i/api/graphql/bzYbbelCVfNfg373ps5Zpw/BookmarkFolderTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/IBPR7BliC4dF-i_sAv8c8A/BookmarkFolderTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14511,6 +14606,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14566,7 +14662,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## BookmarkSearchTimeline<br>
-Request URL: `https://x.com/i/api/graphql/th2sNkkdVxbJK-BM3xadMg/BookmarkSearchTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/3oJut4IhGMVdPga7KzAbRw/BookmarkSearchTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14577,6 +14673,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14632,7 +14729,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## Bookmarks<br>
-Request URL: `https://x.com/i/api/graphql/lOC7IY-FjEHCVWOFbsvcUg/Bookmarks`<br>
+Request URL: `https://x.com/i/api/graphql/-o3LMml9J5Q8INq3-2dxlw/Bookmarks`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14643,6 +14740,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14740,7 +14838,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CombinedLists<br>
-Request URL: `https://x.com/i/api/graphql/Dn35Q2zF0Ka4LQeI6tl-DA/CombinedLists`<br>
+Request URL: `https://x.com/i/api/graphql/7NgTA9VtTRq6Vi2Ev5lqEg/CombinedLists`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14751,6 +14849,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14795,7 +14894,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunitiesExploreTimeline<br>
-Request URL: `https://x.com/i/api/graphql/9TGen52VH_If9kLz3TBvnw/CommunitiesExploreTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/KmejGPdsCh3mIiG5_-DPBA/CommunitiesExploreTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14806,6 +14905,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14850,7 +14950,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunitiesMainDiscoveryModule<br>
-Request URL: `https://x.com/i/api/graphql/fzjuKl0j7HavlnY-iNBl6w/CommunitiesMainDiscoveryModule`<br>
+Request URL: `https://x.com/i/api/graphql/rg9HqTf1-8GZUmUxmgHEIA/CommunitiesMainDiscoveryModule`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14861,6 +14961,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14905,7 +15006,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunitiesMainPageTimeline<br>
-Request URL: `https://x.com/i/api/graphql/GxVTnuZ1f3zZRljq1ZNkYQ/CommunitiesMainPageTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/bOf38Oa42nBd_U24yJNd2w/CommunitiesMainPageTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14916,6 +15017,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -14978,7 +15080,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunitiesMembershipsTimeline<br>
-Request URL: `https://x.com/i/api/graphql/TsjHhMv_AeCYjNMcGNFuTQ/CommunitiesMembershipsTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/_C_LBOOkiibB3ruX40FrCw/CommunitiesMembershipsTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -14989,6 +15091,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -15033,7 +15136,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunityAboutTimeline<br>
-Request URL: `https://x.com/i/api/graphql/nQy8Wm7094iyv88IG2FXnA/CommunityAboutTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/M86FEO8B7K1IK5YdiS9bSQ/CommunityAboutTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -15044,6 +15147,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -15124,7 +15228,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunityDiscoveryTimeline<br>
-Request URL: `https://x.com/i/api/graphql/GbvzbJeeEYVWc8AkXrMQYA/CommunityDiscoveryTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/HPLfnM-g4PnpPAfv4uPyRw/CommunityDiscoveryTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -15135,6 +15239,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -15287,7 +15392,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunityHashtagsTimeline<br>
-Request URL: `https://x.com/i/api/graphql/eg4rNd3qXBfNYx_U9q3wbA/CommunityHashtagsTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/ZezlYu15KT_rg1o5hYOiBg/CommunityHashtagsTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -15298,6 +15403,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -15378,7 +15484,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunityMediaLoggedOutTimeline<br>
-Request URL: `https://x.com/i/api/graphql/203IGAl3B9eVJXDj1jza-Q/CommunityMediaLoggedOutTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/8fwV1lxGzCJd9ZiJ0Xc96g/CommunityMediaLoggedOutTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -15389,6 +15495,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -15433,7 +15540,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunityMediaTimeline<br>
-Request URL: `https://x.com/i/api/graphql/Rz0LeDqLzAkvxp3-c7c9FQ/CommunityMediaTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/kvKVCLm9bKQKK-BQr-zLfg/CommunityMediaTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -15444,6 +15551,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -15698,7 +15806,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunityTweetsLoggedOutTimeline<br>
-Request URL: `https://x.com/i/api/graphql/DdQAAHPFuRcwN3Cws4-pgQ/CommunityTweetsLoggedOutTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/qJykryeKGy4EJz-nOkPPYQ/CommunityTweetsLoggedOutTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -15709,6 +15817,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -15753,7 +15862,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunityTweetsRankedLoggedOutTimeline<br>
-Request URL: `https://x.com/i/api/graphql/LMPpya41_I3zIdQz6tyT9w/CommunityTweetsRankedLoggedOutTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/n3eCv9gGOWddjmW1TMilZQ/CommunityTweetsRankedLoggedOutTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -15764,6 +15873,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -15808,7 +15918,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunityTweetsTimeline<br>
-Request URL: `https://x.com/i/api/graphql/JhsGXFV-T74ynIxE1c15gg/CommunityTweetsTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/vg996pAgb55qJhjvxOu18g/CommunityTweetsTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -15819,6 +15929,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -15909,7 +16020,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ConnectTabTimeline<br>
-Request URL: `https://x.com/i/api/graphql/2UmPCCfsXnHEZE0sCxpMmQ/ConnectTabTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/6dgsepFxJpz1kU0fNKWeXg/ConnectTabTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -15920,6 +16031,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -16310,7 +16422,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ExplorePage<br>
-Request URL: `https://x.com/i/api/graphql/Qq7NWMz91TFde7gLKI7ocA/ExplorePage`<br>
+Request URL: `https://x.com/i/api/graphql/pacRL-pH8WzSkAzhWAJoGQ/ExplorePage`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -16326,6 +16438,7 @@ Login Required: `...`<br>
 | verified_phone_label_enabled                                            | boolean |          0 | nan       |
 | responsive_web_graphql_timeline_navigation_enabled                      | boolean |          1 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | creator_subscriptions_tweet_preview_api_enabled                         | boolean |          1 | nan       |
 | premium_content_api_read_enabled                                        | boolean |          0 | nan       |
 | communities_web_enable_tweet_community_results_fetch                    | boolean |          1 | nan       |
@@ -16365,7 +16478,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ExploreSidebar<br>
-Request URL: `https://x.com/i/api/graphql/BRj4-MwVnUewEwfXqAZpSg/ExploreSidebar`<br>
+Request URL: `https://x.com/i/api/graphql/551DyBC7evwOWBkfOPiEew/ExploreSidebar`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -16376,6 +16489,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -16442,7 +16556,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## Followers<br>
-Request URL: `https://x.com/i/api/graphql/gBGQix4qa0rHBnd_q-XP_g/Followers`<br>
+Request URL: `https://x.com/i/api/graphql/RE3xM4v1QcKYtlhEEcEuig/Followers`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -16453,6 +16567,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -16497,7 +16612,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## FollowersYouKnow<br>
-Request URL: `https://x.com/i/api/graphql/Ko8BqBUdigy9x2nUdHKxRg/FollowersYouKnow`<br>
+Request URL: `https://x.com/i/api/graphql/qZ-yDNr4jzw-4PdeqDhepw/FollowersYouKnow`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -16508,6 +16623,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -16552,7 +16668,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## Following<br>
-Request URL: `https://x.com/i/api/graphql/To8B9SokqBxBqbWbu-57wA/Following`<br>
+Request URL: `https://x.com/i/api/graphql/28TzLNUpOoduwH1w8n3vlw/Following`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -16563,6 +16679,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -16607,7 +16724,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## GenericTimelineById<br>
-Request URL: `https://x.com/i/api/graphql/024KOjUWTgmG_4ryu-UrAQ/GenericTimelineById`<br>
+Request URL: `https://x.com/i/api/graphql/3A6uOxKFLhyNZs8oLZYlWA/GenericTimelineById`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -16618,6 +16735,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -16673,7 +16791,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## GlobalCommunitiesLatestPostSearchTimeline<br>
-Request URL: `https://x.com/i/api/graphql/nlmEWHEfJtDxo5yfkNk6RA/GlobalCommunitiesLatestPostSearchTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/m3JwpCY0MuMXUFY5UrXVQg/GlobalCommunitiesLatestPostSearchTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -16684,6 +16802,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -16728,7 +16847,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## GlobalCommunitiesPostSearchTimeline<br>
-Request URL: `https://x.com/i/api/graphql/U6sRkrM6d0uoNZeFwlhU_Q/GlobalCommunitiesPostSearchTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/lEMSsw-2H3wMgKqi2Bvwug/GlobalCommunitiesPostSearchTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -16739,6 +16858,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -16937,7 +17057,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## Likes<br>
-Request URL: `https://x.com/i/api/graphql/WIrAdWTIpcDHsB3xuQbHCQ/Likes`<br>
+Request URL: `https://x.com/i/api/graphql/T3d9dQSqYsXq277yhUgNJQ/Likes`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -16948,6 +17068,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17082,7 +17203,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListCreationRecommendedUsers<br>
-Request URL: `https://x.com/i/api/graphql/mbKE807qmwWm9ZKWR2Ptgw/ListCreationRecommendedUsers`<br>
+Request URL: `https://x.com/i/api/graphql/O_P_b-qRZvE4eQka_OwtjQ/ListCreationRecommendedUsers`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17093,6 +17214,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17148,7 +17270,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListEditRecommendedUsers<br>
-Request URL: `https://x.com/i/api/graphql/0eEavUXZP3Wwx6HNu0WUSw/ListEditRecommendedUsers`<br>
+Request URL: `https://x.com/i/api/graphql/3c6ObkJrad4c4lGg9DP4zA/ListEditRecommendedUsers`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17159,6 +17281,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17203,7 +17326,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListLatestTweetsTimeline<br>
-Request URL: `https://x.com/i/api/graphql/nw_39EewhGYUhqzNkxURYw/ListLatestTweetsTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/7yT614JXCjkdG42WhigQ6A/ListLatestTweetsTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17214,6 +17337,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17258,7 +17382,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListMembers<br>
-Request URL: `https://x.com/i/api/graphql/cIhOc86jmcKGkN83jKTSaA/ListMembers`<br>
+Request URL: `https://x.com/i/api/graphql/OIEG37iplCmNuZ89h_jMeg/ListMembers`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17269,6 +17393,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17313,7 +17438,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListMemberships<br>
-Request URL: `https://x.com/i/api/graphql/vhwjJJtn6z2L039o-JByWQ/ListMemberships`<br>
+Request URL: `https://x.com/i/api/graphql/oue-G0ajPhz8cDGWpiyfUA/ListMemberships`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17324,6 +17449,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17379,7 +17505,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListOwnerships<br>
-Request URL: `https://x.com/i/api/graphql/8D-dnHD-K-cvlTwACRgdGw/ListOwnerships`<br>
+Request URL: `https://x.com/i/api/graphql/eV0Od3Yr3hqw0WOGw9PnqA/ListOwnerships`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17390,6 +17516,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17452,7 +17579,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListRankedTweetsTimeline<br>
-Request URL: `https://x.com/i/api/graphql/6x1oF_Z7_iTOt_a0-XXdqw/ListRankedTweetsTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/qW7d1C3zwjyzqVHv5kxBjg/ListRankedTweetsTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17463,6 +17590,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17525,7 +17653,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListSearchTimeline<br>
-Request URL: `https://x.com/i/api/graphql/QvUikgokw7tBJdAvR8rT6g/ListSearchTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/A99G5dxij9Vd8kJsl76QRg/ListSearchTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17536,6 +17664,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17598,7 +17727,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListSubscribers<br>
-Request URL: `https://x.com/i/api/graphql/1ATe6A0LIqQymyuqCRZ9yg/ListSubscribers`<br>
+Request URL: `https://x.com/i/api/graphql/4wrnwj9NviCAd7ucMjSFBw/ListSubscribers`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17609,6 +17738,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17700,7 +17830,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListsDiscovery<br>
-Request URL: `https://x.com/i/api/graphql/5nmdhpp7EfbD23Vi_MocEA/ListsDiscovery`<br>
+Request URL: `https://x.com/i/api/graphql/bfGD2b9UIrpx0ErfHCuABg/ListsDiscovery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17711,6 +17841,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17755,7 +17886,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ListsManagementPageTimeline<br>
-Request URL: `https://x.com/i/api/graphql/63hg1vX6Dhom1I4fAMqWyQ/ListsManagementPageTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/-FupKF05Ug3TnndpCupGbQ/ListsManagementPageTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17766,6 +17897,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17810,7 +17942,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## MediaTabVideoMixer<br>
-Request URL: `https://x.com/i/api/graphql/KRfC4WLjSSDuVulvw5EWSA/MediaTabVideoMixer`<br>
+Request URL: `https://x.com/i/api/graphql/ZZuSHe5_O4-pV7WSgJ5Ovw/MediaTabVideoMixer`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17821,6 +17953,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17876,7 +18009,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ModeratedTimeline<br>
-Request URL: `https://x.com/i/api/graphql/utm6eSHIDUEBFoDDAyNShg/ModeratedTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/x8YzB9KLVy6GkOM9ImqF6g/ModeratedTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17887,6 +18020,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -17931,7 +18065,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## MutedAccounts<br>
-Request URL: `https://x.com/i/api/graphql/-FHVphRA4i2xl-Hf26UGMg/MutedAccounts`<br>
+Request URL: `https://x.com/i/api/graphql/-TyxOj8zpZE8rs4gMO7pCA/MutedAccounts`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17942,6 +18076,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18065,7 +18200,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## ProfileFilter<br>
-Request URL: `https://x.com/i/api/graphql/qKxcJccRuItywaRq2khwQg/ProfileFilter`<br>
+Request URL: `https://x.com/i/api/graphql/IOv2nqMbtfT3lKdzOu2Byw/ProfileFilter`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18076,6 +18211,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18142,7 +18278,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunitiesRankedTimeline<br>
-Request URL: `https://x.com/i/api/graphql/us4X7oSNQfRSiFLXsOBRqQ/CommunitiesRankedTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/Qgpb4qZukC6zZnJ7Po3GAw/CommunitiesRankedTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18153,6 +18289,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18219,7 +18356,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## SearchTimeline<br>
-Request URL: `https://x.com/i/api/graphql/WcMk5GS1l9BTv_pVWxqS8A/SearchTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/sWZ1gDRWJeyq091NSuyu8A/SearchTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18230,6 +18367,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18285,7 +18423,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## SimilarPosts<br>
-Request URL: `https://x.com/i/api/graphql/n_KDHFb_NB-HKrxfNGAmkQ/SimilarPosts`<br>
+Request URL: `https://x.com/i/api/graphql/lZwnuXuTRYwTQ8ZlvYu2rA/SimilarPosts`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18296,6 +18434,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18340,7 +18479,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## SuperFollowers<br>
-Request URL: `https://x.com/i/api/graphql/QBLzeNdFPAurULKAhMldPQ/SuperFollowers`<br>
+Request URL: `https://x.com/i/api/graphql/9fgIqwflLU6B_g8L2ljb5A/SuperFollowers`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18351,6 +18490,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18450,7 +18590,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## TopicToFollowSidebar<br>
-Request URL: `https://x.com/i/api/graphql/eNV0U32RxnmsGTxeqfb3qw/TopicToFollowSidebar`<br>
+Request URL: `https://x.com/i/api/graphql/kJAHc5P9xc0f74rGYXVa0Q/TopicToFollowSidebar`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18461,6 +18601,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18527,7 +18668,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## TrendHistory<br>
-Request URL: `https://x.com/i/api/graphql/KZ0gRUc97KM6hmWeWNwLfw/TrendHistory`<br>
+Request URL: `https://x.com/i/api/graphql/U6Jh4pNIMJc4xgCnOJdylg/TrendHistory`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18538,6 +18679,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18582,7 +18724,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## TrendRelevantUsers<br>
-Request URL: `https://x.com/i/api/graphql/tUI3rx2ZgKR3a2LQOYSFWw/TrendRelevantUsers`<br>
+Request URL: `https://x.com/i/api/graphql/GuQb-eZyMv_-S2gYMzkb0A/TrendRelevantUsers`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18593,6 +18735,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18637,7 +18780,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## TVHomeMixer<br>
-Request URL: `https://x.com/i/api/graphql/4XMZ0ZBnC_m-X7EF8fel6w/TVHomeMixer`<br>
+Request URL: `https://x.com/i/api/graphql/iABHdum6JyliUFAr74iy4A/TVHomeMixer`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18648,6 +18791,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18692,7 +18836,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## TweetDetail<br>
-Request URL: `https://x.com/i/api/graphql/JSFuBgYJEe9FMyB4P9XwwA/TweetDetail`<br>
+Request URL: `https://x.com/i/api/graphql/lAupyVZsL-_LtGuRfwzAaQ/TweetDetail`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18703,6 +18847,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -18958,7 +19103,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UrtFixtures<br>
-Request URL: `https://x.com/i/api/graphql/CWcbauTUZP8QqEhX1Wjwog/UrtFixtures`<br>
+Request URL: `https://x.com/i/api/graphql/pFE47hYsPzmON7mCdSCH_Q/UrtFixtures`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -18969,6 +19114,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19013,7 +19159,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserArticlesTweets<br>
-Request URL: `https://x.com/i/api/graphql/0eAQp_lfbReL4IlI3tOUMQ/UserArticlesTweets`<br>
+Request URL: `https://x.com/i/api/graphql/hDIbfj0NbLZZnnvyqP3BXQ/UserArticlesTweets`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19024,6 +19170,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19068,7 +19215,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserBusinessProfileTeamTimeline<br>
-Request URL: `https://x.com/i/api/graphql/WLrM-X0szpuWkkfFSs-_Ow/UserBusinessProfileTeamTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/6D_Hjkb5_aYM4_KuJSBBlA/UserBusinessProfileTeamTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19079,6 +19226,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19182,7 +19330,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserCreatorSubscribers<br>
-Request URL: `https://x.com/i/api/graphql/mnEbB4aTPYZnkX8NjP8WuQ/UserCreatorSubscribers`<br>
+Request URL: `https://x.com/i/api/graphql/7Z0lzkn-7X1PjnHB9zrlAA/UserCreatorSubscribers`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19193,6 +19341,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19237,7 +19386,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserCreatorSubscriptions<br>
-Request URL: `https://x.com/i/api/graphql/Vkp8DQRgM3lzwMGyCvbl5w/UserCreatorSubscriptions`<br>
+Request URL: `https://x.com/i/api/graphql/M7HdNXrSwQTqtlVJ74ur5g/UserCreatorSubscriptions`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19248,6 +19397,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19292,7 +19442,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserHighlightsTweets<br>
-Request URL: `https://x.com/i/api/graphql/FJucF1E-ZTqvcHgxiGghTQ/UserHighlightsTweets`<br>
+Request URL: `https://x.com/i/api/graphql/j7E8uutJpI4SGW0nCl-h3g/UserHighlightsTweets`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19303,6 +19453,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19347,7 +19498,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserLiveTimeline<br>
-Request URL: `https://x.com/i/api/graphql/HYiLvzCZDY3WoTNBFv5elA/UserLiveTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/u3PPTi1MYx-pn4hB-WN9mw/UserLiveTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19358,6 +19509,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19402,7 +19554,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserMedia<br>
-Request URL: `https://x.com/i/api/graphql/Fv6CnXHD5TccFBPmj3VjLw/UserMedia`<br>
+Request URL: `https://x.com/i/api/graphql/o3AFZstutfMe1EMu7T_Rqg/UserMedia`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19413,6 +19565,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19457,7 +19610,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserOriginalsTimeline<br>
-Request URL: `https://x.com/i/api/graphql/Rf7jALCjMzGchW8lPvEIEw/UserOriginalsTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/keNl-IeO-93-eEGwf92lug/UserOriginalsTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19468,6 +19621,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19512,7 +19666,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserPhotoTimeline<br>
-Request URL: `https://x.com/i/api/graphql/fKwA8egO_qKRcbpdWx5ywA/UserPhotoTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/qoIf8Yc1tRoLCwdnbrS56g/UserPhotoTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19523,6 +19677,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19578,7 +19733,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserPromotableTweets<br>
-Request URL: `https://x.com/i/api/graphql/Z_2w-Wpn2uv5mYQfQ-HdAg/UserPromotableTweets`<br>
+Request URL: `https://x.com/i/api/graphql/3EJTUL4d3GH8gfHv5coumg/UserPromotableTweets`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19589,6 +19744,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19633,7 +19789,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserPromotedTweets<br>
-Request URL: `https://x.com/i/api/graphql/vLlSxzs9vUbChlRfDUrovg/UserPromotedTweets`<br>
+Request URL: `https://x.com/i/api/graphql/whOlOuGOVPBb5q5GwFSL8Q/UserPromotedTweets`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19644,6 +19800,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19688,7 +19845,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserRepliesTimeline<br>
-Request URL: `https://x.com/i/api/graphql/wx8Axy-IrFCQnwCuW2NuRA/UserRepliesTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/h-KouIis2bIeU7N4KW99sw/UserRepliesTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19699,6 +19856,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19743,7 +19901,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserRepostsTimeline<br>
-Request URL: `https://x.com/i/api/graphql/X3Yar4H4vE0i_QHX-mVGVg/UserRepostsTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/dLbJ-lLPUIfk8_aF1cpqWQ/UserRepostsTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19754,6 +19912,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19809,7 +19968,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserSuperFollowTweets<br>
-Request URL: `https://x.com/i/api/graphql/hwRc-kcjdKJxlfTdxlgi-w/UserSuperFollowTweets`<br>
+Request URL: `https://x.com/i/api/graphql/dBo3V5FgSfVq4WHy0N-QAg/UserSuperFollowTweets`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19820,6 +19979,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19864,7 +20024,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserTweets<br>
-Request URL: `https://x.com/i/api/graphql/E7eWBVGTMe_rk9nrEymkCQ/UserTweets`<br>
+Request URL: `https://x.com/i/api/graphql/mN2hRhHZqFTDnh7vOo1O7A/UserTweets`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19875,6 +20035,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19919,7 +20080,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserTweetsAndReplies<br>
-Request URL: `https://x.com/i/api/graphql/aQXjvQsOTuExO1EsFvyIaQ/UserTweetsAndReplies`<br>
+Request URL: `https://x.com/i/api/graphql/JttRpZ1SFc67ffAiIdivOw/UserTweetsAndReplies`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19930,6 +20091,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -19974,7 +20136,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## UserVideoTimeline<br>
-Request URL: `https://x.com/i/api/graphql/d62cEnrsDhZnEpr3bBApqg/UserVideoTimeline`<br>
+Request URL: `https://x.com/i/api/graphql/_p8I37DFdQ7nwUfwmjpu2Q/UserVideoTimeline`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -19985,6 +20147,7 @@ Login Required: `...`<br>
 |:------------------------------------------------------------------------|:--------|-----------:|:----------|
 | rweb_video_screen_enabled                                               | boolean |          0 | nan       |
 | rweb_cashtags_enabled                                                   | boolean |          1 | nan       |
+| responsive_web_jetfuel_supplementary_frame_enabled                      | boolean |          0 | nan       |
 | profile_label_improvements_pcf_label_in_post_enabled                    | boolean |          1 | nan       |
 | responsive_web_profile_redirect_enabled                                 | boolean |          1 | nan       |
 | rweb_tipjar_consumption_enabled                                         | boolean |          0 | nan       |
@@ -20270,50 +20433,6 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## InviteSpeakersQuery<br>
-Request URL: `https://x.com/i/api/graphql/Atqnih68zlZvyQgwZWpxeA/InviteSpeakersQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## useUserCellDataQuery<br>
-Request URL: `https://x.com/i/api/graphql/ViuR5lH4T0JM_PY7VDhG2w/useUserCellDataQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## sendLiveChatMutation<br>
-Request URL: `https://x.com/i/api/graphql/igfzSylm2VIW-ooc4Eh7nA/sendLiveChatMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## ConferenceChatMessageItemQuery<br>
-Request URL: `https://x.com/i/api/graphql/XJNuv2BqGIvqxxrOy0kJZw/ConferenceChatMessageItemQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## useDeleteProfileBlockMutation<br>
 Request URL: `https://x.com/i/api/graphql/EvvA9IQR0sKW0tGqXwSzKA/useDeleteProfileBlockMutation`<br>
 Request Method: `POST`<br>
@@ -20369,118 +20488,8 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## smartTagMediumAttachmentQuery<br>
-Request URL: `https://x.com/i/api/graphql/IB2TF_3wmHGD-AJHxePPWA/smartTagMediumAttachmentQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## smartTagAttachmentFooterRefetchQuery<br>
-Request URL: `https://x.com/i/api/graphql/lOqBfJf0lEPMttuqwaYY1Q/smartTagAttachmentFooterRefetchQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## composerCardPreviewQuery<br>
-Request URL: `https://x.com/i/api/graphql/ZB8jZiDAhMdJPZ9uUVcNzw/composerCardPreviewQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## videoEditModalVideoDownloadsQuery<br>
-Request URL: `https://x.com/i/api/graphql/wNaBkzVfM21koxRr3iCuAQ/videoEditModalVideoDownloadsQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## tweetMediaQuery<br>
-Request URL: `https://x.com/i/api/graphql/EEMH3MDJ0pKGX6gNR0XOjA/tweetMediaQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## altTextReminderPreferenceQuery<br>
-Request URL: `https://x.com/i/api/graphql/sFKwzoLBwtm9vXzpVNF5lA/altTextReminderPreferenceQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## cashtagAttachmentsExactMatchQuery<br>
-Request URL: `https://x.com/i/api/graphql/VrEkUh11rXqw9Lm9YNlnHw/cashtagAttachmentsExactMatchQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## composerQuotedTweetQuery<br>
-Request URL: `https://x.com/i/api/graphql/wV0dD4rS8adwtS-EpruJKw/composerQuotedTweetQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## composerReplyRecipientsPickerQuery<br>
-Request URL: `https://x.com/i/api/graphql/v7EToGfbcSXZmBNBJp6xeg/composerReplyRecipientsPickerQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## mediaUploadFromMediaIdQuery<br>
-Request URL: `https://x.com/i/api/graphql/LOCSEHeZPL-CxOOw3kUgxw/mediaUploadFromMediaIdQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## createTweetNoteTweetMutation<br>
-Request URL: `https://x.com/i/api/graphql/k1-hWverdCAFbrv3nGzp4w/createTweetNoteTweetMutation`<br>
+## sendLiveChatMutation<br>
+Request URL: `https://x.com/i/api/graphql/igfzSylm2VIW-ooc4Eh7nA/sendLiveChatMutation`<br>
 Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -20490,42 +20499,9 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## repostQuotedPostMutation<br>
-Request URL: `https://x.com/i/api/graphql/U24oXI7C52VA2tfibxpb3A/repostQuotedPostMutation`<br>
+## postTranslationFeedbackMutation<br>
+Request URL: `https://x.com/i/api/graphql/sf1qaIEUoCnCpqHSJg-61Q/postTranslationFeedbackMutation`<br>
 Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## repostQuotedPostScribeItemQuery<br>
-Request URL: `https://x.com/i/api/graphql/LJb63uSCWrNIG7b357YZBA/repostQuotedPostScribeItemQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## replyBoostUpsellQuery<br>
-Request URL: `https://x.com/i/api/graphql/WrkCfv6IoNxxEBkVghIhYA/replyBoostUpsellQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## composerTweetMediaQuery<br>
-Request URL: `https://x.com/i/api/graphql/lNV082fKKSLZlk8TiGZPlg/composerTweetMediaQuery`<br>
-Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -20589,8 +20565,8 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## combinedListsPageTimelineQuery<br>
-Request URL: `https://x.com/i/api/graphql/r2m1BO8z4hu1uuu7Z_-Qgg/combinedListsPageTimelineQuery`<br>
+## ArticleByTweetId<br>
+Request URL: `https://x.com/i/api/graphql/bmC5VmRgzWUQZWgha8AHyw/ArticleByTweetId`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -20600,8 +20576,8 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## hashtagTypeaheadQuery<br>
-Request URL: `https://x.com/i/api/graphql/Yue6fuEIBEf-nAmyoIrPow/hashtagTypeaheadQuery`<br>
+## combinedListsPageTimelineQuery<br>
+Request URL: `https://x.com/i/api/graphql/eLf-4em5J2hjKJjYLq3GWg/combinedListsPageTimelineQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -20732,6 +20708,17 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## smartTagHoverCardQuery<br>
+Request URL: `https://x.com/i/api/graphql/FjbSL_w-2b0cFCivRAb59A/smartTagHoverCardQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## DelegateSwitcherQuery<br>
 Request URL: `https://x.com/i/api/graphql/N5zJnXkL9Rl3A1tFDwgmcQ/DelegateSwitcherQuery`<br>
 Request Method: `GET`<br>
@@ -20778,6 +20765,28 @@ Login Required: `...`<br>
 `None`<br>
 ## LocationDisclaimerQuery<br>
 Request URL: `https://x.com/i/api/graphql/ctj9T1nd8yOCBvn11lEHyg/LocationDisclaimerQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## userHoverCardBodyQuery<br>
+Request URL: `https://x.com/i/api/graphql/6l-_0RngsgjFdWQ29L9hPA/userHoverCardBodyQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## userHoverCardCachedQuery<br>
+Request URL: `https://x.com/i/api/graphql/gXZt6j4wmxxYluAmVHGZrw/userHoverCardCachedQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -20875,6 +20884,17 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## smartTagAttachmentCardQuery<br>
+Request URL: `https://x.com/i/api/graphql/9TIRBdXgl0dKVtaZtaCXqg/smartTagAttachmentCardQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## muteUserLiveChatMutation<br>
 Request URL: `https://x.com/i/api/graphql/xgDX_8t3-6J88JaUI7lUCg/muteUserLiveChatMutation`<br>
 Request Method: `POST`<br>
@@ -20955,17 +20975,6 @@ Login Required: `...`<br>
 ## DelegatedAccountListQuery<br>
 Request URL: `https://x.com/i/api/graphql/iWqvCFQkkYoobdIjmXPKoA/DelegatedAccountListQuery`<br>
 Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## postTranslationFeedbackMutation<br>
-Request URL: `https://x.com/i/api/graphql/sf1qaIEUoCnCpqHSJg-61Q/postTranslationFeedbackMutation`<br>
-Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -21064,6 +21073,17 @@ Login Required: `...`<br>
 `None`<br>
 ## HighlightTweetSheetQuery<br>
 Request URL: `https://x.com/i/api/graphql/j5-kjpQseTlPnVtfck8i_Q/HighlightTweetSheetQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## cashtagTypeaheadQuery<br>
+Request URL: `https://x.com/i/api/graphql/fKopuBAib6SaPq6TLJKi0w/cashtagTypeaheadQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -21228,7 +21248,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## businessInsightsGroupsTabSelectedClusterQuery<br>
-Request URL: `https://x.com/i/api/graphql/h1ArnBePo4PJQmnU9k9teg/businessInsightsGroupsTabSelectedClusterQuery`<br>
+Request URL: `https://x.com/i/api/graphql/F3DS_-Wsz1AruooL9BqTbw/businessInsightsGroupsTabSelectedClusterQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -21250,7 +21270,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## businessInsightsMonitorTabPostsQuery<br>
-Request URL: `https://x.com/i/api/graphql/pbz2hTSTHIwGvqQPTAj0EA/businessInsightsMonitorTabPostsQuery`<br>
+Request URL: `https://x.com/i/api/graphql/_eKvDx4_jaH_N_WmE42qfw/businessInsightsMonitorTabPostsQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -21261,7 +21281,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## businessInsightsOverviewTabQuery<br>
-Request URL: `https://x.com/i/api/graphql/ospDOc51qPV50-vmoq7hcw/businessInsightsOverviewTabQuery`<br>
+Request URL: `https://x.com/i/api/graphql/JJaKK0tjLlUGifsCN8K1_g/businessInsightsOverviewTabQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -21327,29 +21347,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## viewerQuery<br>
-Request URL: `https://x.com/i/api/graphql/HcYiSYyoBzhBjXZILa031w/viewerQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## unifiedCardReminderSubscribeMutation<br>
-Request URL: `https://x.com/i/api/graphql/Ged7bXqSBozUMh8CJFaw2Q/unifiedCardReminderSubscribeMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## unifiedCardReminderQuery<br>
-Request URL: `https://x.com/i/api/graphql/R5PI5Lm07eA2Ic9Q4PS09w/unifiedCardReminderQuery`<br>
+Request URL: `https://x.com/i/api/graphql/sUuqkmiut_Gy0VhiipdyZw/viewerQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -21549,17 +21547,6 @@ Login Required: `...`<br>
 ## useSuperFollowsCreateStripeOnboardingUrlMutation<br>
 Request URL: `https://x.com/i/api/graphql/KCzv96qeUky_-C22g3lZSw/useSuperFollowsCreateStripeOnboardingUrlMutation`<br>
 Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## cashtagTypeaheadQuery<br>
-Request URL: `https://x.com/i/api/graphql/fKopuBAib6SaPq6TLJKi0w/cashtagTypeaheadQuery`<br>
-Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -21898,6 +21885,171 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## linkedMediaPreviewQuery<br>
+Request URL: `https://x.com/i/api/graphql/qjSeglYLaajrXCWxcmSr9Q/linkedMediaPreviewQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composeQueriesVideoPrefsQuery<br>
+Request URL: `https://x.com/i/api/graphql/Vn-cbqGIzXVqCq_U2-_aEA/composeQueriesVideoPrefsQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composeQueriesAltTextPromptQuery<br>
+Request URL: `https://x.com/i/api/graphql/nueU6YZm2kcMYPi5JZm7wQ/composeQueriesAltTextPromptQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composeQueriesMediaByKeysQuery<br>
+Request URL: `https://x.com/i/api/graphql/i8sHHtCLJ9-VuN3jCNtg0g/composeQueriesMediaByKeysQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composeQueriesCashtagLookupQuery<br>
+Request URL: `https://x.com/i/api/graphql/nszjHe7lYBQt5ErVvOMo-A/composeQueriesCashtagLookupQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composeQueriesCommunityByIdQuery<br>
+Request URL: `https://x.com/i/api/graphql/vl7FVhmMd4ojJLhE4ZOAMw/composeQueriesCommunityByIdQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## gifPickerModalQuery<br>
+Request URL: `https://x.com/i/api/graphql/s4V3_MFdUg7UlKxhWc_qHg/gifPickerModalQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composeOpeningsDraftListQuery<br>
+Request URL: `https://x.com/i/api/graphql/tRnuX6OLbSk98lKd5BGwNg/composeOpeningsDraftListQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composeOpeningsScheduledListQuery<br>
+Request URL: `https://x.com/i/api/graphql/18FnMHWiN-SnabVT574vbA/composeOpeningsScheduledListQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## replyRecipientsModalUsersQuery<br>
+Request URL: `https://x.com/i/api/graphql/7SJfNI7kOca3vsEqAHr_4A/replyRecipientsModalUsersQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## quotePostPreviewQuery<br>
+Request URL: `https://x.com/i/api/graphql/8QjCPKdqzq0biqoQCm3ndg/quotePostPreviewQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## tagPeopleModalSearchQuery<br>
+Request URL: `https://x.com/i/api/graphql/hCP-iGqwUWc2c49_aeGZMg/tagPeopleModalSearchQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## urlCardPreviewLookupQuery<br>
+Request URL: `https://x.com/i/api/graphql/_8BYojgIDsU74MteKOPpag/urlCardPreviewLookupQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## replyBoostUpsellModalQuery<br>
+Request URL: `https://x.com/i/api/graphql/LFHy6CDoopriChX-g34Uyw/replyBoostUpsellModalQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## hashtagTypeaheadQuery<br>
+Request URL: `https://x.com/i/api/graphql/Yue6fuEIBEf-nAmyoIrPow/hashtagTypeaheadQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## PinnedTimelinesManagementSheetQuery<br>
 Request URL: `https://x.com/i/api/graphql/9GXlcvTyuEyONW2ua63Zfw/PinnedTimelinesManagementSheetQuery`<br>
 Request Method: `GET`<br>
@@ -21953,72 +22105,6 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## gifPickerButtonQuery<br>
-Request URL: `https://x.com/i/api/graphql/dlKfvS2_6obFDC4KNs6pqg/gifPickerButtonQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## useClientEducationFlagMutation<br>
-Request URL: `https://x.com/i/api/graphql/d4xIcusscQ1tzVMQ3BPQ-Q/useClientEducationFlagMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## clientEducationIfNeededQuery<br>
-Request URL: `https://x.com/i/api/graphql/A8LNVPvWnU5HMorkMhgckg/clientEducationIfNeededQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## mentionTypeaheadQuery<br>
-Request URL: `https://x.com/i/api/graphql/YH1-Q_Jrwxxw7fLChyvo8A/mentionTypeaheadQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## liveEventReminderButtonMutation<br>
-Request URL: `https://x.com/i/api/graphql/dmCalhCZr-kK8D7H3k4CKQ/liveEventReminderButtonMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## liveEventReminderButtonQuery<br>
-Request URL: `https://x.com/i/api/graphql/kinP-3xrZVsSSru-17VdkA/liveEventReminderButtonQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## IDVerificationUpdateHideLabelMutation<br>
 Request URL: `https://x.com/i/api/graphql/lqIzyQL1p3XCZg77zekzZA/IDVerificationUpdateHideLabelMutation`<br>
 Request Method: `POST`<br>
@@ -22043,6 +22129,17 @@ Login Required: `...`<br>
 `None`<br>
 ## useNordQueryQuery<br>
 Request URL: `https://x.com/i/api/graphql/99lrYTKgO8IYX2akQGH9Ew/useNordQueryQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## gifPickerButtonQuery<br>
+Request URL: `https://x.com/i/api/graphql/dlKfvS2_6obFDC4KNs6pqg/gifPickerButtonQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -22162,6 +22259,160 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## InviteSpeakersQuery<br>
+Request URL: `https://x.com/i/api/graphql/Atqnih68zlZvyQgwZWpxeA/InviteSpeakersQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## useUserCellDataQuery<br>
+Request URL: `https://x.com/i/api/graphql/ViuR5lH4T0JM_PY7VDhG2w/useUserCellDataQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## ConferenceChatMessageItemQuery<br>
+Request URL: `https://x.com/i/api/graphql/XJNuv2BqGIvqxxrOy0kJZw/ConferenceChatMessageItemQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## FollowHostButtonQuery<br>
+Request URL: `https://x.com/i/api/graphql/bpY370mwoHjimSkkcTSk4A/FollowHostButtonQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composerCardPreviewQuery<br>
+Request URL: `https://x.com/i/api/graphql/ZB8jZiDAhMdJPZ9uUVcNzw/composerCardPreviewQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## videoEditModalVideoDownloadsQuery<br>
+Request URL: `https://x.com/i/api/graphql/wNaBkzVfM21koxRr3iCuAQ/videoEditModalVideoDownloadsQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## tweetMediaQuery<br>
+Request URL: `https://x.com/i/api/graphql/rthvcL0BvHV1FNg2mgddYg/tweetMediaQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## altTextReminderPreferenceQuery<br>
+Request URL: `https://x.com/i/api/graphql/sFKwzoLBwtm9vXzpVNF5lA/altTextReminderPreferenceQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## cashtagAttachmentsExactMatchQuery<br>
+Request URL: `https://x.com/i/api/graphql/VrEkUh11rXqw9Lm9YNlnHw/cashtagAttachmentsExactMatchQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composerQuotedTweetQuery<br>
+Request URL: `https://x.com/i/api/graphql/HpyaW-WOiQAUqj7u73ncAg/composerQuotedTweetQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## composerReplyRecipientsPickerQuery<br>
+Request URL: `https://x.com/i/api/graphql/mnU-iFMb_tmDcoLIPL0-2Q/composerReplyRecipientsPickerQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## mediaUploadFromMediaIdQuery<br>
+Request URL: `https://x.com/i/api/graphql/LOCSEHeZPL-CxOOw3kUgxw/mediaUploadFromMediaIdQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## replyBoostUpsellQuery<br>
+Request URL: `https://x.com/i/api/graphql/WrkCfv6IoNxxEBkVghIhYA/replyBoostUpsellQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## broadcastViewerSessionMutation<br>
+Request URL: `https://x.com/i/api/graphql/wFTcxlvdzE_sGOARhfP_rg/broadcastViewerSessionMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## LocationSelectorQuery<br>
 Request URL: `https://x.com/i/api/graphql/hbib0bN-dlHHvUhiy3YVyg/LocationSelectorQuery`<br>
 Request Method: `GET`<br>
@@ -22261,17 +22512,6 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## shareButtonRemoveFromFolderMutation<br>
-Request URL: `https://x.com/i/api/graphql/SY9QbhwNFyBWejAW_g3OmQ/shareButtonRemoveFromFolderMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## ScheduledPromotionsQuery<br>
 Request URL: `https://x.com/i/api/graphql/DwmNKZXS-QQLRd3_U17X3A/ScheduledPromotionsQuery`<br>
 Request Method: `GET`<br>
@@ -22360,8 +22600,173 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## replyDownvoteTraySpamReportMutation<br>
-Request URL: `https://x.com/i/api/graphql/g_ojjFZ1fZRKgz9KCVtpQA/replyDownvoteTraySpamReportMutation`<br>
+## useClientEducationFlagMutation<br>
+Request URL: `https://x.com/i/api/graphql/d4xIcusscQ1tzVMQ3BPQ-Q/useClientEducationFlagMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## communityPinItemPinMutation<br>
+Request URL: `https://x.com/i/api/graphql/TRJ-_ORQgQb2DFA9Z5YeSg/communityPinItemPinMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## communityPinItemUnpinMutation<br>
+Request URL: `https://x.com/i/api/graphql/942OES60PKhALUGBhdi51Q/communityPinItemUnpinMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## conversationControlSubmenuQuery<br>
+Request URL: `https://x.com/i/api/graphql/lPuCb2Symyb3VyIwgRTyAw/conversationControlSubmenuQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## changeConversationControlPutMutation<br>
+Request URL: `https://x.com/i/api/graphql/JcC1R6di386zo9N1hzwT2g/changeConversationControlPutMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## changeConversationControlRegionsMutation<br>
+Request URL: `https://x.com/i/api/graphql/OCA4hZKzGqnR03K3pbwiwA/changeConversationControlRegionsMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## changeConversationControlDeleteMutation<br>
+Request URL: `https://x.com/i/api/graphql/TNey-5ne2xyvtZZzuFp1_Q/changeConversationControlDeleteMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## deleteTweetMutation<br>
+Request URL: `https://x.com/i/api/graphql/6DqoQrCrai4VWFRVzm9pDg/deleteTweetMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## hideReplyItemMutation<br>
+Request URL: `https://x.com/i/api/graphql/1f7RxTcjV-lv-Ukb99gNtw/hideReplyItemMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## hideReplyItemViewerQuery<br>
+Request URL: `https://x.com/i/api/graphql/wFPZHlGX_vgqUiaN2Tl9Bg/hideReplyItemViewerQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## highlightItemQuery<br>
+Request URL: `https://x.com/i/api/graphql/EA8JGE6546iRHAicb2Skeg/highlightItemQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## highlightItemHighlightMutation<br>
+Request URL: `https://x.com/i/api/graphql/q4z-89ITdS2Yh084Id5KPg/highlightItemHighlightMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## highlightItemUndoMutation<br>
+Request URL: `https://x.com/i/api/graphql/lx9JyiJERMsCyROrznuavg/highlightItemUndoMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## pinTweetMutation<br>
+Request URL: `https://x.com/i/api/graphql/ReAecBenw5QY3kp2p59bPQ/pinTweetMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## unpinTweetMutation<br>
+Request URL: `https://x.com/i/api/graphql/L5kEIFZ9TlPrs0S17s5vXA/unpinTweetMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## unhideReplyMutation<br>
+Request URL: `https://x.com/i/api/graphql/_Jv2LKeUpKTfOn4JN8qIAQ/unhideReplyMutation`<br>
 Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -22373,6 +22778,28 @@ Login Required: `...`<br>
 `None`<br>
 ## CommunitySelectQuery<br>
 Request URL: `https://x.com/i/api/graphql/Lue1DfmoW2cc0225t_8z1w/CommunitySelectQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## smartTagMediumAttachmentQuery<br>
+Request URL: `https://x.com/i/api/graphql/IB2TF_3wmHGD-AJHxePPWA/smartTagMediumAttachmentQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## smartTagAttachmentFooterRefetchQuery<br>
+Request URL: `https://x.com/i/api/graphql/lOqBfJf0lEPMttuqwaYY1Q/smartTagAttachmentFooterRefetchQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -22451,6 +22878,28 @@ Login Required: `...`<br>
 ## likeTransferCreateTransferMutation<br>
 Request URL: `https://x.com/i/api/graphql/_5tBqOa5TecHNiOsYlQsQg/likeTransferCreateTransferMutation`<br>
 Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## liveEventReminderButtonMutation<br>
+Request URL: `https://x.com/i/api/graphql/dmCalhCZr-kK8D7H3k4CKQ/liveEventReminderButtonMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## liveEventReminderButtonQuery<br>
+Request URL: `https://x.com/i/api/graphql/kinP-3xrZVsSSru-17VdkA/liveEventReminderButtonQuery`<br>
+Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -22550,17 +22999,6 @@ Login Required: `...`<br>
 ## MonetizationSuperFollowsRenewalsQuery<br>
 Request URL: `https://x.com/i/api/graphql/KYq0z-VZwV9dl9ZN0gHZ4A/MonetizationSuperFollowsRenewalsQuery`<br>
 Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## leaveConversationMutation<br>
-Request URL: `https://x.com/i/api/graphql/mOFFV0205ENeaj1IqZNWKQ/leaveConversationMutation`<br>
-Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -22679,9 +23117,31 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## FollowHostButtonQuery<br>
-Request URL: `https://x.com/i/api/graphql/bpY370mwoHjimSkkcTSk4A/FollowHostButtonQuery`<br>
+## repostQuotedPostMutation<br>
+Request URL: `https://x.com/i/api/graphql/U24oXI7C52VA2tfibxpb3A/repostQuotedPostMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## repostQuotedPostScribeItemQuery<br>
+Request URL: `https://x.com/i/api/graphql/LJb63uSCWrNIG7b357YZBA/repostQuotedPostScribeItemQuery`<br>
 Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## createTweetNoteTweetMutation<br>
+Request URL: `https://x.com/i/api/graphql/91vsPF64TY-78EBqlnmb_g/createTweetNoteTweetMutation`<br>
+Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -22736,39 +23196,6 @@ Login Required: `...`<br>
 `None`<br>
 ## useUpdateLocationSpotlightMutation<br>
 Request URL: `https://x.com/i/api/graphql/HHgnquSqsnAi4OuhgWjvzQ/useUpdateLocationSpotlightMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## smartTagHoverCardQuery<br>
-Request URL: `https://x.com/i/api/graphql/FjbSL_w-2b0cFCivRAb59A/smartTagHoverCardQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## downvoteButtonCreateMutation<br>
-Request URL: `https://x.com/i/api/graphql/oolM4YvaGr4OPfmhHsHZ6g/downvoteButtonCreateMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## downvoteButtonDeleteMutation<br>
-Request URL: `https://x.com/i/api/graphql/PJk7J4-y_25wgj4-vph7pA/downvoteButtonDeleteMutation`<br>
 Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -22880,17 +23307,6 @@ Login Required: `...`<br>
 ## usePaymentsIssueReportMutation<br>
 Request URL: `https://x.com/i/api/graphql/Lko9MTXX3xrZ8DDkumk1Ww/usePaymentsIssueReportMutation`<br>
 Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## liveEventCardVideoQuery<br>
-Request URL: `https://x.com/i/api/graphql/Rxx1i0D4rpbzrcJp7ADNVQ/liveEventCardVideoQuery`<br>
-Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -23119,9 +23535,9 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## autoTranslateSettingsButtonQuery<br>
-Request URL: `https://x.com/i/api/graphql/HRUnGa5D7lhiBWCK6f0ekQ/autoTranslateSettingsButtonQuery`<br>
-Request Method: `GET`<br>
+## contentDisclosureModalUpdateMutation<br>
+Request URL: `https://x.com/i/api/graphql/1krd8b9SDstju5nwug0ZpA/contentDisclosureModalUpdateMutation`<br>
+Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -23130,8 +23546,19 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## autoTranslateSettingsButtonSaveMutation<br>
-Request URL: `https://x.com/i/api/graphql/hffWjLb0BWezxaM2VqdQJg/autoTranslateSettingsButtonSaveMutation`<br>
+## contentDisclosureModalRemoveMutation<br>
+Request URL: `https://x.com/i/api/graphql/I9onr3Eop_ZumF0fOWc8EQ/contentDisclosureModalRemoveMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## shareButtonRemoveFromFolderMutation<br>
+Request URL: `https://x.com/i/api/graphql/SY9QbhwNFyBWejAW_g3OmQ/shareButtonRemoveFromFolderMutation`<br>
 Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -23143,6 +23570,17 @@ Login Required: `...`<br>
 `None`<br>
 ## useTotalAdCampaignsForUserQuery<br>
 Request URL: `https://x.com/i/api/graphql/UFD9D7pipG78WFN0SJviDg/useTotalAdCampaignsForUserQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## clientEducationIfNeededQuery<br>
+Request URL: `https://x.com/i/api/graphql/A8LNVPvWnU5HMorkMhgckg/clientEducationIfNeededQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -23548,19 +23986,8 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## tagPeopleTypeaheadQuery<br>
-Request URL: `https://x.com/i/api/graphql/H15XdtmQmtf7NKr1aT8-HQ/tagPeopleTypeaheadQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## voCardsQuery<br>
-Request URL: `https://x.com/i/api/graphql/3bRaD5FCdUhS497_PuTcRQ/voCardsQuery`<br>
+Request URL: `https://x.com/i/api/graphql/CWSC039LhKj5iJrqD2ukeg/voCardsQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -23571,7 +23998,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## wallOfLoveCardQuery<br>
-Request URL: `https://x.com/i/api/graphql/J4j0SvNVtOAGJ0EOKB82Ug/wallOfLoveCardQuery`<br>
+Request URL: `https://x.com/i/api/graphql/45wHjcpOcKh31Zq2Ali7OA/wallOfLoveCardQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -23977,17 +24404,6 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## ArticleByTweetId<br>
-Request URL: `https://x.com/i/api/graphql/bmC5VmRgzWUQZWgha8AHyw/ArticleByTweetId`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## ProfileSpotlightsQuery<br>
 Request URL: `https://x.com/i/api/graphql/mzoqrVGwk-YTSGME1dRfXQ/ProfileSpotlightsQuery`<br>
 Request Method: `GET`<br>
@@ -24043,9 +24459,53 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## composerTweetMediaQuery<br>
+Request URL: `https://x.com/i/api/graphql/DXj1T2mC-nJiDsCQpLmSvw/composerTweetMediaQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## SmartTagHoverCardQuery<br>
 Request URL: `https://x.com/i/api/graphql/igWc8EF1MmtgFGvW6OCjYg/SmartTagHoverCardQuery`<br>
 Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## mentionTypeaheadQuery<br>
+Request URL: `https://x.com/i/api/graphql/bsdqYHwMVB4nnPi552u2wQ/mentionTypeaheadQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## autoTranslateSettingsButtonQuery<br>
+Request URL: `https://x.com/i/api/graphql/HRUnGa5D7lhiBWCK6f0ekQ/autoTranslateSettingsButtonQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## autoTranslateSettingsButtonSaveMutation<br>
+Request URL: `https://x.com/i/api/graphql/hffWjLb0BWezxaM2VqdQJg/autoTranslateSettingsButtonSaveMutation`<br>
+Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -24406,9 +24866,9 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## smartTagAttachmentCardQuery<br>
-Request URL: `https://x.com/i/api/graphql/9TIRBdXgl0dKVtaZtaCXqg/smartTagAttachmentCardQuery`<br>
-Request Method: `GET`<br>
+## leaveConversationMutation<br>
+Request URL: `https://x.com/i/api/graphql/mOFFV0205ENeaj1IqZNWKQ/leaveConversationMutation`<br>
+Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -24419,6 +24879,28 @@ Login Required: `...`<br>
 `None`<br>
 ## useNewsArticleQuery<br>
 Request URL: `https://x.com/i/api/graphql/KVlJUSCh1B-KfOe1HxZ9kA/useNewsArticleQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## unifiedCardReminderSubscribeMutation<br>
+Request URL: `https://x.com/i/api/graphql/Ged7bXqSBozUMh8CJFaw2Q/unifiedCardReminderSubscribeMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## unifiedCardReminderQuery<br>
+Request URL: `https://x.com/i/api/graphql/R5PI5Lm07eA2Ic9Q4PS09w/unifiedCardReminderQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -24615,6 +25097,17 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## replyDownvoteTraySpamReportMutation<br>
+Request URL: `https://x.com/i/api/graphql/g_ojjFZ1fZRKgz9KCVtpQA/replyDownvoteTraySpamReportMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## CommunitiesSearchQuery<br>
 Request URL: `https://x.com/i/api/graphql/HKgnJbw10TZW41Na4ToaSw/CommunitiesSearchQuery`<br>
 Request Method: `GET`<br>
@@ -24640,6 +25133,28 @@ Login Required: `...`<br>
 ## TopicTimelineQuery<br>
 Request URL: `https://x.com/i/api/graphql/Cxnq5D_m4Gzus6zjPptTFQ/TopicTimelineQuery`<br>
 Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## tagPeopleTypeaheadQuery<br>
+Request URL: `https://x.com/i/api/graphql/epRC7r2L-uwl4joqCcj6xg/tagPeopleTypeaheadQuery`<br>
+Request Method: `GET`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## cancelFollowRequestMutation<br>
+Request URL: `https://x.com/i/api/graphql/46LY_rIBJx7QNZ6ziF9ROg/cancelFollowRequestMutation`<br>
+Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -24692,6 +25207,72 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
+## saveDraftTweetCreateMutation<br>
+Request URL: `https://x.com/i/api/graphql/L1ZUuH2DJYw-9emzBHlsfQ/saveDraftTweetCreateMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## saveDraftTweetUpdateMutation<br>
+Request URL: `https://x.com/i/api/graphql/2UAH8Yo0jNWB6tlOyF1nKg/saveDraftTweetUpdateMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## deleteDraftTweetsMutation<br>
+Request URL: `https://x.com/i/api/graphql/1tBwZ0sa6y0oyDjrU1DbJQ/deleteDraftTweetsMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## scheduleTweetCreateMutation<br>
+Request URL: `https://x.com/i/api/graphql/WYmx_k89bRD1pZRzneOtHA/scheduleTweetCreateMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## scheduleTweetUpdateMutation<br>
+Request URL: `https://x.com/i/api/graphql/eTU2jPBV6-c4ipbKffIelg/scheduleTweetUpdateMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## deleteScheduledTweetMutation<br>
+Request URL: `https://x.com/i/api/graphql/8gqU_yW7IeFT8B5FM7kZaA/deleteScheduledTweetMutation`<br>
+Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
 ## FinanceTickerQuery<br>
 Request URL: `https://x.com/i/api/graphql/KcAqe88WGRsIkGykVmi0hQ/FinanceTickerQuery`<br>
 Request Method: `GET`<br>
@@ -24714,185 +25295,20 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## communityPinItemPinMutation<br>
-Request URL: `https://x.com/i/api/graphql/TRJ-_ORQgQb2DFA9Z5YeSg/communityPinItemPinMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## communityPinItemUnpinMutation<br>
-Request URL: `https://x.com/i/api/graphql/942OES60PKhALUGBhdi51Q/communityPinItemUnpinMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## conversationControlSubmenuQuery<br>
-Request URL: `https://x.com/i/api/graphql/lPuCb2Symyb3VyIwgRTyAw/conversationControlSubmenuQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## changeConversationControlPutMutation<br>
-Request URL: `https://x.com/i/api/graphql/JcC1R6di386zo9N1hzwT2g/changeConversationControlPutMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## changeConversationControlRegionsMutation<br>
-Request URL: `https://x.com/i/api/graphql/OCA4hZKzGqnR03K3pbwiwA/changeConversationControlRegionsMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## changeConversationControlDeleteMutation<br>
-Request URL: `https://x.com/i/api/graphql/TNey-5ne2xyvtZZzuFp1_Q/changeConversationControlDeleteMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## deleteTweetMutation<br>
-Request URL: `https://x.com/i/api/graphql/6DqoQrCrai4VWFRVzm9pDg/deleteTweetMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## hideReplyItemMutation<br>
-Request URL: `https://x.com/i/api/graphql/1f7RxTcjV-lv-Ukb99gNtw/hideReplyItemMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## hideReplyItemViewerQuery<br>
-Request URL: `https://x.com/i/api/graphql/wFPZHlGX_vgqUiaN2Tl9Bg/hideReplyItemViewerQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## highlightItemQuery<br>
-Request URL: `https://x.com/i/api/graphql/EA8JGE6546iRHAicb2Skeg/highlightItemQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## highlightItemHighlightMutation<br>
-Request URL: `https://x.com/i/api/graphql/q4z-89ITdS2Yh084Id5KPg/highlightItemHighlightMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## highlightItemUndoMutation<br>
-Request URL: `https://x.com/i/api/graphql/lx9JyiJERMsCyROrznuavg/highlightItemUndoMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## pinTweetMutation<br>
-Request URL: `https://x.com/i/api/graphql/ReAecBenw5QY3kp2p59bPQ/pinTweetMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## unpinTweetMutation<br>
-Request URL: `https://x.com/i/api/graphql/L5kEIFZ9TlPrs0S17s5vXA/unpinTweetMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## unhideReplyMutation<br>
-Request URL: `https://x.com/i/api/graphql/_Jv2LKeUpKTfOn4JN8qIAQ/unhideReplyMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## cancelFollowRequestMutation<br>
-Request URL: `https://x.com/i/api/graphql/46LY_rIBJx7QNZ6ziF9ROg/cancelFollowRequestMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
 ## usePremiumPaywallOnLoadMutation<br>
 Request URL: `https://x.com/i/api/graphql/F6gikc1Bwzry7oHMrdrYzg/usePremiumPaywallOnLoadMutation`<br>
 Request Method: `POST`<br>
+Login Required: `...`<br>
+### Param<br>
+#### variables<br>
+`None`<br>
+#### features<br>
+`None`<br>
+#### queryId<br>
+`None`<br>
+## liveEventCardVideoQuery<br>
+Request URL: `https://x.com/i/api/graphql/xGFLrM4hLCdHrjT_DW786Q/liveEventCardVideoQuery`<br>
+Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
 #### variables<br>
@@ -25089,7 +25505,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CommunityTweetSearchModuleQuery<br>
-Request URL: `https://x.com/i/api/graphql/cgRthTI1-ZbkK9QEuW_Miw/CommunityTweetSearchModuleQuery`<br>
+Request URL: `https://x.com/i/api/graphql/QJT4hIytcXoioZyhbQp8qA/CommunityTweetSearchModuleQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -25385,8 +25801,8 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## contentDisclosureModalUpdateMutation<br>
-Request URL: `https://x.com/i/api/graphql/1krd8b9SDstju5nwug0ZpA/contentDisclosureModalUpdateMutation`<br>
+## downvoteButtonCreateMutation<br>
+Request URL: `https://x.com/i/api/graphql/oolM4YvaGr4OPfmhHsHZ6g/downvoteButtonCreateMutation`<br>
 Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -25396,8 +25812,8 @@ Login Required: `...`<br>
 `None`<br>
 #### queryId<br>
 `None`<br>
-## contentDisclosureModalRemoveMutation<br>
-Request URL: `https://x.com/i/api/graphql/I9onr3Eop_ZumF0fOWc8EQ/contentDisclosureModalRemoveMutation`<br>
+## downvoteButtonDeleteMutation<br>
+Request URL: `https://x.com/i/api/graphql/PJk7J4-y_25wgj4-vph7pA/downvoteButtonDeleteMutation`<br>
 Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -25464,39 +25880,6 @@ Login Required: `...`<br>
 `None`<br>
 ## lookupGrokAccountsQuery<br>
 Request URL: `https://x.com/i/api/graphql/bZ0gg-mIook8NCWLOJFecQ/lookupGrokAccountsQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## broadcastViewerSessionMutation<br>
-Request URL: `https://x.com/i/api/graphql/wFTcxlvdzE_sGOARhfP_rg/broadcastViewerSessionMutation`<br>
-Request Method: `POST`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## userHoverCardBodyQuery<br>
-Request URL: `https://x.com/i/api/graphql/R5srT32GrkFE2BDjaV1iJw/userHoverCardBodyQuery`<br>
-Request Method: `GET`<br>
-Login Required: `...`<br>
-### Param<br>
-#### variables<br>
-`None`<br>
-#### features<br>
-`None`<br>
-#### queryId<br>
-`None`<br>
-## userHoverCardCachedQuery<br>
-Request URL: `https://x.com/i/api/graphql/-ALNSTHHb6hU8soZOpsNag/userHoverCardCachedQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -25573,7 +25956,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## managementListsPageTimelineQuery<br>
-Request URL: `https://x.com/i/api/graphql/TrYBsJvGMY7cwhtk1JcJpw/managementListsPageTimelineQuery`<br>
+Request URL: `https://x.com/i/api/graphql/dcdkPRGsuOUSnyhOJctM3g/managementListsPageTimelineQuery`<br>
 Request Method: `GET`<br>
 Login Required: `...`<br>
 ### Param<br>
