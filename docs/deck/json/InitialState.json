@@ -744,6 +744,9 @@
       "complat_x_money_checkout_arm": {
         "value": ""
       },
+      "complat_x_premium_dec2026_discount_arm": {
+        "value": ""
+      },
       "composer_add_geo_network_conversation_controls": {
         "value": "true"
       },
@@ -2409,6 +2412,9 @@
       },
       "responsive_web_jetfuel_frame": {
         "value": "true"
+      },
+      "responsive_web_jetfuel_supplementary_frame_enabled": {
+        "value": "false"
       },
       "responsive_web_lbm_v2_home_enabled": {
         "value": "false"
@@ -5871,6 +5877,9 @@
         "complat_x_money_checkout_arm": {
           "value": ""
         },
+        "complat_x_premium_dec2026_discount_arm": {
+          "value": "treatment_33off"
+        },
         "composer_add_geo_network_conversation_controls": {
           "value": "true"
         },
@@ -7536,6 +7545,9 @@
         },
         "responsive_web_jetfuel_frame": {
           "value": "true"
+        },
+        "responsive_web_jetfuel_supplementary_frame_enabled": {
+          "value": "false"
         },
         "responsive_web_lbm_v2_home_enabled": {
           "value": "false"
@@ -10002,6 +10014,9 @@
         "xchat_batch_updates_for_bottom_cursor_processing": {
           "value": "true"
         },
+        "xchat_ckce_signature_version_floor": {
+          "value": "false"
+        },
         "xchat_ckey_recovery_enabled": {
           "value": "true"
         },
@@ -10433,6 +10448,9 @@
         }
       },
       "impression_pointers": {
+        "complat_x_premium_dec2026_discount_arm": [
+          "complat_x_premium_dec2026_discount_v2_20918"
+        ],
         "complat_home_sidebar_migration_card_enabled": [
           "complat_migration_entrypoint_home_sidebar_20020"
         ],
@@ -10458,13 +10476,18 @@
           "key": "complat_x_app_holder_opening_20703",
           "bucket": "control",
           "version": "2"
+        },
+        "complat_x_premium_dec2026_discount_v2_20918": {
+          "key": "complat_x_premium_dec2026_discount_v2_20918",
+          "bucket": "treatment_33off",
+          "version": "1"
         }
       },
       "keysRead": {},
-      "settingsVersion": "8a96dce877a6eec4f0b5482c5c7d890e"
+      "settingsVersion": "70d265d469492b741b8fe8e9921da2b7"
     },
     "debug": {},
-    "featureSetToken": "a6274006f02b6c9cfa445e8879b766290f953fa2",
+    "featureSetToken": "7d4f5c56a90748efe6e0825b313551aabceab86d",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
