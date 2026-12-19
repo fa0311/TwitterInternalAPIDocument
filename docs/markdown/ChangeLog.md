@@ -10757,3 +10757,15 @@
 - xchat_ckce_signature_version_floor<br>
 #### remove<br>
 - None<br>
+## 2026/12/19<br>
+### API<br>
+#### add<br>
+- ContentYouSeeLicensedGamblingMutation<br>
+- ContentYouSeeLicensedGamblingQuery<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- settings_licensed_gambling_content_enabled<br>
+#### remove<br>
+- None<br>

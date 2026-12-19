@@ -10448,6 +10448,9 @@
         }
       },
       "impression_pointers": {
+        "payments_web_advanced": [
+          "payments_web_advanced_20837"
+        ],
         "complat_x_premium_dec2026_discount_arm": [
           "complat_x_premium_dec2026_discount_v2_20918"
         ],
@@ -10481,10 +10484,15 @@
           "key": "complat_x_premium_dec2026_discount_v2_20918",
           "bucket": "treatment_33off",
           "version": "1"
+        },
+        "payments_web_advanced_20837": {
+          "key": "payments_web_advanced_20837",
+          "bucket": "control",
+          "version": "4"
         }
       },
       "keysRead": {},
-      "settingsVersion": "70d265d469492b741b8fe8e9921da2b7"
+      "settingsVersion": "b27107ffaff5f6a11ce5dabb2a5fe898"
     },
     "debug": {},
     "featureSetToken": "7d4f5c56a90748efe6e0825b313551aabceab86d",

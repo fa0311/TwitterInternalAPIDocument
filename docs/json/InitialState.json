@@ -1198,7 +1198,7 @@
         "value": "3"
       },
       "live_broadcast_captions_notice_once_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "live_clipping_attribution_enabled": {
         "value": "true"
@@ -3244,7 +3244,7 @@
         "value": "true"
       },
       "rweb_client_transaction_id_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "rweb_composer_emoji_typeahead_enabled": {
         "value": "true"
@@ -3597,6 +3597,9 @@
         "value": "true"
       },
       "settings_for_you_recommendation_enabled": {
+        "value": "false"
+      },
+      "settings_licensed_gambling_content_enabled": {
         "value": "false"
       },
       "shortened_tracking_parameters_mapping": {
@@ -4872,6 +4875,9 @@
       "xchat_batch_updates_for_bottom_cursor_processing": {
         "value": "true"
       },
+      "xchat_ckce_signature_version_floor": {
+        "value": "false"
+      },
       "xchat_ckey_recovery_enabled": {
         "value": "true"
       },
@@ -5218,7 +5224,7 @@
         "value": "false"
       },
       "xchat_send_contents_encryption_version": {
-        "value": "0"
+        "value": "1"
       },
       "xchat_send_franking_data": {
         "value": "true"
@@ -8732,6 +8738,9 @@
         "settings_for_you_recommendation_enabled": {
           "value": "false"
         },
+        "settings_licensed_gambling_content_enabled": {
+          "value": "false"
+        },
         "shortened_tracking_parameters_mapping": {
           "value": [
             "01:twcamp^share|twsrc^android|twgr^sms",
@@ -10438,6 +10447,9 @@
         }
       },
       "impression_pointers": {
+        "payments_web_advanced": [
+          "payments_web_advanced_20837"
+        ],
         "complat_x_premium_dec2026_discount_arm": [
           "complat_x_premium_dec2026_discount_v2_20918"
         ],
@@ -10471,13 +10483,18 @@
           "key": "complat_x_premium_dec2026_discount_v2_20918",
           "bucket": "treatment_33off",
           "version": "1"
+        },
+        "payments_web_advanced_20837": {
+          "key": "payments_web_advanced_20837",
+          "bucket": "control",
+          "version": "4"
         }
       },
       "keysRead": {},
-      "settingsVersion": "46b7deae4483600670072f88cdccbb02"
+      "settingsVersion": "f242c159dbebd6786b3e0bbe500bf88f"
     },
     "debug": {},
-    "featureSetToken": "7d4f5c56a90748efe6e0825b313551aabceab86d",
+    "featureSetToken": "957e280d2efa232b6498f2badcf323046bacab5f",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
