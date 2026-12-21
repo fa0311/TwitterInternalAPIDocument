@@ -6587,7 +6587,7 @@
           "value": "true"
         },
         "payments_web_advanced": {
-          "value": "false"
+          "value": "true"
         },
         "people_search_interests_filter_enabled": {
           "value": "false"
@@ -10035,6 +10035,12 @@
         "xchat_creator_group_syncing_enabled": {
           "value": "true"
         },
+        "xchat_dm_media_upload_parallelism_good": {
+          "value": "3"
+        },
+        "xchat_dm_media_upload_parallelism_great": {
+          "value": "5"
+        },
         "xchat_dm_media_upload_workmanager_enabled": {
           "value": "false"
         },
@@ -10448,9 +10454,6 @@
         }
       },
       "impression_pointers": {
-        "payments_web_advanced": [
-          "payments_web_advanced_20837"
-        ],
         "complat_x_premium_dec2026_discount_arm": [
           "complat_x_premium_dec2026_discount_v2_20918"
         ],
@@ -10484,15 +10487,10 @@
           "key": "complat_x_premium_dec2026_discount_v2_20918",
           "bucket": "treatment_33off",
           "version": "1"
-        },
-        "payments_web_advanced_20837": {
-          "key": "payments_web_advanced_20837",
-          "bucket": "control",
-          "version": "4"
         }
       },
       "keysRead": {},
-      "settingsVersion": "b27107ffaff5f6a11ce5dabb2a5fe898"
+      "settingsVersion": "df9095c94d4d777ddad93405071fa7ea"
     },
     "debug": {},
     "featureSetToken": "7d4f5c56a90748efe6e0825b313551aabceab86d",
