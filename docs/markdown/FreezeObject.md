@@ -8152,6 +8152,10 @@ This document is entirely auto-generated and may contain errors.<br>
 | APPEND     | append  |
 | PREPEND    | prepend |
 
+```internal process
+# Error
+{"₊":"+","₋":"-","₌":"=","₍":"()","₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9",ₐ:"a",ₑ:"e",ₕ:"h",ᵢ:"i",ⱼ:"j",ₖ:"k",ₗ:"l",ₘ:"m",ₙ:"n",ₒ:"o",ₚ:"p",ᵣ:"r",ₛ:"s",ₜ:"t",ᵤ:"u",ᵥ:"v",ₓ:"x",ᵦ:"β",ᵧ:"γ",ᵨ:"ρ",ᵩ:"ϕ",ᵪ:"χ","⁺":"+","⁻":"-","⁼":"=","⁽":"(\",\"₎\":\")","⁰":"0","¹...
+```
 | constant         | value           |
 |:-----------------|:----------------|
 | LIVE_BROADCAST   | liveBroadcast   |
@@ -8914,10 +8918,6 @@ This document is entirely auto-generated and may contain errors.<br>
 | revealCustomerPersonalInfo | revealCustomerPersonalInfo |
 | supportChat                | supportChat                |
 
-```internal process
-# Error
-{"₊":"+","₋":"-","₌":"=","₍":"()","₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9",ₐ:"a",ₑ:"e",ₕ:"h",ᵢ:"i",ⱼ:"j",ₖ:"k",ₗ:"l",ₘ:"m",ₙ:"n",ₒ:"o",ₚ:"p",ᵣ:"r",ₛ:"s",ₜ:"t",ᵤ:"u",ᵥ:"v",ₓ:"x",ᵦ:"β",ᵧ:"γ",ᵨ:"ρ",ᵩ:"ϕ",ᵪ:"χ","⁺":"+","⁻":"-","⁼":"=","⁽":"(\",\"₎\":\")","⁰":"0","¹...
-```
 | constant   | value   |
 |:-----------|:--------|
 | x          | x       |
@@ -15532,8 +15532,8 @@ This document is entirely auto-generated and may contain errors.<br>
 
 | constant   | value               |
 |:-----------|:--------------------|
-| today      | h().relativeDays()  |
-| tomorrow   | h(0).relativeDays() |
+| today      | f().relativeDays()  |
+| tomorrow   | f(0).relativeDays() |
 
 | constant     | value        |
 |:-------------|:-------------|
@@ -26291,16 +26291,16 @@ This document is entirely auto-generated and may contain errors.<br>
 
 | constant   | value      |
 |:-----------|:-----------|
-| kind       | nA.Uc.None |
+| kind       | nE.Uc.None |
 
 | constant      | value   |
 |:--------------|:--------|
 | commerce-core | n       |
-| commerce-ui   | 7.3.0   |
+| commerce-ui   | 7.9.0   |
 
 ```internal process
 # Error
-{"versions":"Object.freeze()"{"commerce-core":"n","commerce-ui":"7.3.0"}}
+{"versions":"Object.freeze()"{"commerce-core":"n","commerce-ui":"7.9.0"}}
 ```
 | constant   |   value |
 |:-----------|--------:|
