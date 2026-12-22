@@ -759,6 +759,9 @@
       "composer_max_media_quote_overflow_count_enabled": {
         "value": "true"
       },
+      "composer_ncii_attestation_enabled": {
+        "value": "false"
+      },
       "content_disclosure_ai_generated_c2pa_detection_enabled": {
         "value": "true"
       },
@@ -1208,7 +1211,7 @@
         "value": "3"
       },
       "live_broadcast_captions_notice_once_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "live_clipping_attribution_enabled": {
         "value": "true"
@@ -1454,7 +1457,7 @@
         "value": "true"
       },
       "payments_web_advanced": {
-        "value": "false"
+        "value": "true"
       },
       "people_search_interests_filter_enabled": {
         "value": "false"
@@ -3254,7 +3257,7 @@
         "value": "true"
       },
       "rweb_client_transaction_id_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "rweb_composer_emoji_typeahead_enabled": {
         "value": "true"
@@ -3607,6 +3610,9 @@
         "value": "true"
       },
       "settings_for_you_recommendation_enabled": {
+        "value": "false"
+      },
+      "settings_licensed_gambling_content_enabled": {
         "value": "false"
       },
       "shortened_tracking_parameters_mapping": {
@@ -4882,6 +4888,9 @@
       "xchat_batch_updates_for_bottom_cursor_processing": {
         "value": "true"
       },
+      "xchat_ckce_signature_version_floor": {
+        "value": "false"
+      },
       "xchat_ckey_recovery_enabled": {
         "value": "true"
       },
@@ -4899,6 +4908,12 @@
       },
       "xchat_creator_group_syncing_enabled": {
         "value": "true"
+      },
+      "xchat_dm_media_upload_parallelism_good": {
+        "value": "3"
+      },
+      "xchat_dm_media_upload_parallelism_great": {
+        "value": "5"
       },
       "xchat_dm_media_upload_workmanager_enabled": {
         "value": "false"
@@ -5228,7 +5243,7 @@
         "value": "false"
       },
       "xchat_send_contents_encryption_version": {
-        "value": "0"
+        "value": "1"
       },
       "xchat_send_franking_data": {
         "value": "true"
@@ -5891,6 +5906,9 @@
         },
         "composer_max_media_quote_overflow_count_enabled": {
           "value": "true"
+        },
+        "composer_ncii_attestation_enabled": {
+          "value": "false"
         },
         "content_disclosure_ai_generated_c2pa_detection_enabled": {
           "value": "true"
@@ -8742,6 +8760,9 @@
         "settings_for_you_recommendation_enabled": {
           "value": "false"
         },
+        "settings_licensed_gambling_content_enabled": {
+          "value": "false"
+        },
         "shortened_tracking_parameters_mapping": {
           "value": [
             "01:twcamp^share|twsrc^android|twgr^sms",
@@ -10490,10 +10511,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "df9095c94d4d777ddad93405071fa7ea"
+      "settingsVersion": "f29076e6913c5c1cdd41d995d0bf246f"
     },
     "debug": {},
-    "featureSetToken": "7d4f5c56a90748efe6e0825b313551aabceab86d",
+    "featureSetToken": "5f2e4394fbeb5cbdee55c0cfe2fbbbac0180f89f",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
