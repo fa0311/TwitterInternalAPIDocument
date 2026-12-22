@@ -9767,3 +9767,19 @@
 - xchat_dm_media_upload_parallelism_great<br>
 #### remove<br>
 - None<br>
+## 2026/12/22<br>
+### API<br>
+#### add<br>
+- brandPartnerReviewApproveMutation<br>
+- brandPartnerReviewDenyMutation<br>
+- brandPartnerReviewApproveCreatorMutation<br>
+- ContentYouSeeLicensedGamblingMutation<br>
+- ContentYouSeeLicensedGamblingQuery<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- composer_ncii_attestation_enabled<br>
+- settings_licensed_gambling_content_enabled<br>
+#### remove<br>
+- None<br>
