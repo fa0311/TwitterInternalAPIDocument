@@ -46007,7 +46007,7 @@
   {
     "n": "262744",
     "exports": {
-      "queryId": "seOZkIS8AysCGfPo6yYPVA",
+      "queryId": "-4w2t0NQA1bRTDQm7ANSiQ",
       "operationName": "CreateNoteTweet",
       "operationType": "mutation",
       "metadata": {
@@ -46198,7 +46198,7 @@
   {
     "n": "369932",
     "exports": {
-      "queryId": "l4hk8uVGvR-a8kzQ4nOhPA",
+      "queryId": "XDnXQiTvqHPuGYj-cyt0dQ",
       "operationName": "CreateTweet",
       "operationType": "mutation",
       "metadata": {

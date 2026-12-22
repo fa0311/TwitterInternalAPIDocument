@@ -17362,7 +17362,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CreateNoteTweet<br>
-Request URL: `https://x.com/i/api/graphql/seOZkIS8AysCGfPo6yYPVA/CreateNoteTweet`<br>
+Request URL: `https://x.com/i/api/graphql/-4w2t0NQA1bRTDQm7ANSiQ/CreateNoteTweet`<br>
 Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>
@@ -17425,7 +17425,7 @@ Login Required: `...`<br>
 #### queryId<br>
 `None`<br>
 ## CreateTweet<br>
-Request URL: `https://x.com/i/api/graphql/l4hk8uVGvR-a8kzQ4nOhPA/CreateTweet`<br>
+Request URL: `https://x.com/i/api/graphql/XDnXQiTvqHPuGYj-cyt0dQ/CreateTweet`<br>
 Request Method: `POST`<br>
 Login Required: `...`<br>
 ### Param<br>

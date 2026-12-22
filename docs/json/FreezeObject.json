@@ -149,24 +149,24 @@
     "Topic": "Topic",
     "Trending": "Trending"
   },
-  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":n=\"audiospace\"}{var r;let l;return()(0,s.jsx){\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[l.primary,l.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,s.jsx){\"style\":[c.container,e.style],\"children\":\"()(0,s.jsx)\"{\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"d\",\"getColors\":\"i.Yt\",\"getDarkModeColors\":\"i.Cq\"}",
+  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":n=\"audiospace\"}{var r;let l;return()(0,s.jsx){\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[l.primary,l.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,s.jsx){\"style\":[d.container,e.style],\"children\":\"()(0,s.jsx)\"{\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"c\",\"getColors\":\"i.Yt\",\"getDarkModeColors\":\"i.Cq\"}",
   {
-    "superFollower": "d().fc065ee4"
+    "superFollower": "c().fc065ee4"
   },
   {
     "superFollower": {
       "graphic": "u.default",
-      "headline": "d().e453f536",
-      "subtext": "d().bd4cb7a0",
-      "actionLabel": "d().g7099a02",
+      "headline": "c().e453f536",
+      "subtext": "c().bd4cb7a0",
+      "actionLabel": "c().g7099a02",
       "actionLink": "https://help.x.com/using-twitter/subscriptions",
-      "secondaryActionLabel": "d().c2637ef6"
+      "secondaryActionLabel": "c().c2637ef6"
     }
   },
   {
-    "followsYou": "d().efb17190",
-    "superFollowsYou": "d().g57b5f6c",
-    "superFollower": "d().a77a27c0"
+    "followsYou": "c().efb17190",
+    "superFollowsYou": "c().g57b5f6c",
+    "superFollower": "c().a77a27c0"
   },
   {
     "followsYou": "gray700",
@@ -8345,7 +8345,8 @@
     "focus": "focus",
     "view": "view",
     "poll": "poll",
-    "chat": "chat"
+    "chat": "chat",
+    "chatBadge": "chatBadge"
   },
   {
     "dm": "dm",
@@ -9454,7 +9455,8 @@
     "focus": "focus",
     "view": "view",
     "poll": "poll",
-    "chat": "chat"
+    "chat": "chat",
+    "chatBadge": "chatBadge"
   },
   {
     "dm": "dm",

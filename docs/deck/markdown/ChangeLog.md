@@ -9755,3 +9755,15 @@
 - xchat_ckce_signature_version_floor<br>
 #### remove<br>
 - None<br>
+## 2026/12/21<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- xchat_dm_media_upload_parallelism_good<br>
+- xchat_dm_media_upload_parallelism_great<br>
+#### remove<br>
+- None<br>
