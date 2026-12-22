@@ -100,24 +100,24 @@
     "x": "x",
     "y": "y"
   },
-  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":n=\"audiospace\"}{var i;let o;return()(0,a.jsx){\"...()\":{\"...()(0,l.nQ)\":\"_\",\"colors\":[o.primary,o.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,a.jsx){\"style\":[d.container,e.style],\"children\":\"()(0,a.jsx)\"{\"...()\":{\"...()(0,l.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"c\",\"getColors\":\"l.Yt\",\"getDarkModeColors\":\"l.Cq\"}",
+  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":n=\"audiospace\"}{var i;let o;return()(0,l.jsx){\"...()\":{\"...()(0,a.nQ)\":\"_\",\"colors\":[o.primary,o.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,l.jsx){\"style\":[c.container,e.style],\"children\":\"()(0,l.jsx)\"{\"...()\":{\"...()(0,a.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"d\",\"getColors\":\"a.Yt\",\"getDarkModeColors\":\"a.Cq\"}",
   {
-    "superFollower": "c().fc065ee4"
+    "superFollower": "d().fc065ee4"
   },
   {
     "superFollower": {
       "graphic": "h.default",
-      "headline": "c().e453f536",
-      "subtext": "c().bd4cb7a0",
-      "actionLabel": "c().g7099a02",
+      "headline": "d().e453f536",
+      "subtext": "d().bd4cb7a0",
+      "actionLabel": "d().g7099a02",
       "actionLink": "https://help.x.com/using-twitter/subscriptions",
-      "secondaryActionLabel": "c().c2637ef6"
+      "secondaryActionLabel": "d().c2637ef6"
     }
   },
   {
-    "followsYou": "c().efb17190",
-    "superFollowsYou": "c().g57b5f6c",
-    "superFollower": "c().a77a27c0"
+    "followsYou": "d().efb17190",
+    "superFollowsYou": "d().g57b5f6c",
+    "superFollower": "d().a77a27c0"
   },
   {
     "followsYou": "gray700",
@@ -172,6 +172,104 @@
     "SwitchToAppLow9": "switch_to_app_low_9"
   },
   "{[M.LIVE_EVENT]:\"!0\",[M.MOMENT]:\"!0\",[M.SUMMARY]:\"!0\",[M.SUMMARY_LARGE_IMAGE]:\"!0\",[M.AUDIOSPACE]:\"!0\"}",
+  {
+    "accountWireDetails": "accountWireDetails",
+    "address": "address",
+    "autoclaim": "autoclaim",
+    "beneficiaries": "beneficiaries",
+    "beneficiaryDetails": "beneficiaryDetails",
+    "cancelAccountInvitation": "cancelAccountInvitation",
+    "cardOnboarding": "cardOnboarding",
+    "challenge": "challenge",
+    "changeCardAccount": "changeCardAccount",
+    "changeCardPin": "changeCardPin",
+    "checkbook": "checkbook",
+    "checkbookOrder": "checkbookOrder",
+    "checkbookOrderDetail": "checkbookOrderDetail",
+    "checkMeta": "checkMeta",
+    "checkPendingTransactions": "checkPendingTransactions",
+    "closeSecondaryAccount": "closeSecondaryAccount",
+    "connectAgent": "connectAgent",
+    "connection": "connection",
+    "connections": "connections",
+    "contactData": "contactData",
+    "contactDetails": "contactDetails",
+    "contacts": "contacts",
+    "createAccount": "createAccount",
+    "createBeneficiary": "createBeneficiary",
+    "createContact": "createContact",
+    "createCredential": "createCredential",
+    "createInternationalContact": "createInternationalContact",
+    "credential": "credential",
+    "credentials": "credentials",
+    "directDepositSetup": "directDepositSetup",
+    "forgotPin": "forgotPin",
+    "fullAccountRouting": "fullAccountRouting",
+    "internationalContacts": "internationalContacts",
+    "knownDevice": "knownDevice",
+    "knownDeviceModal": "knownDeviceModal",
+    "knownDevices": "knownDevices",
+    "linkExternalAccount": "linkExternalAccount",
+    "migrateCredential": "migrateCredential",
+    "onboarding": "onboarding",
+    "personal": "personal",
+    "questions": "questions",
+    "recoverAccess": "recoverAccess",
+    "removeAccountMember": "removeAccountMember",
+    "replaceCard": "replaceCard",
+    "respondAccountInvitation": "respondAccountInvitation",
+    "revealCustomerPersonalInfo": "revealCustomerPersonalInfo",
+    "selfieVerification": "selfie",
+    "supportChat": "supportChat",
+    "supportChatConversation": "supportChatConversation",
+    "transactionReceipt": "transactionReceipt",
+    "updateAccountNickname": "updateAccountNickname",
+    "updateAddress": "updateAddress",
+    "updateBeneficiary": "updateBeneficiary",
+    "updateCardNickname": "updateCardNickname",
+    "updateContact": "updateContact",
+    "updateCredential": "updateCredential",
+    "updateInternationalContact": "updateInternationalContact",
+    "updateMailingAddress": "updateMailingAddress",
+    "updatePin": "updatePin",
+    "upgradeToKycDocumentsVerified": "upgradeToKycDocumentsVerified",
+    "upgradeToKycVerified": "upgradeToKycVerified",
+    "verifyPaymentMethod": "verifyPaymentMethod",
+    "wireMeta": "wireMeta"
+  },
+  {
+    "tier2": "tier2",
+    "tier3": "tier3",
+    "selfie": "selfie"
+  },
+  {
+    "development": "development",
+    "staging": "staging",
+    "production": "production"
+  },
+  {
+    "auth": "auth",
+    "transaction": "transaction",
+    "preference": "preference",
+    "forgotPin": "forgotPin",
+    "recoverAccess": "recoverAccess",
+    "migrateCredential": "migrateCredential",
+    "createCredential": "createCredential",
+    "activateCard": "activateCard",
+    "changeCardPin": "changeCardPin",
+    "confirmUnrecognisedPayment": "confirmUnrecognisedPayment",
+    "viewCardDetails": "viewCardDetails",
+    "replaceCard": "replaceCard",
+    "addBankCard": "addBankCard",
+    "addBankAccount": "addBankAccount",
+    "closeAccount": "closeAccount",
+    "reonboard": "reonboard",
+    "directDepositSetup": "directDepositSetup",
+    "removeCredential": "removeCredential",
+    "cardLockToggle": "cardLockToggle",
+    "revealCustomerPersonalInfo": "revealCustomerPersonalInfo",
+    "supportChat": "supportChat"
+  },
   {
     "FollowingTimeline": "FollowingTimeline",
     "ForYouTimeline": "ForYouTimeline",
@@ -439,7 +537,7 @@
   {
     "ANIMATED_GIF": "a",
     "VIDEO": "s",
-    "VINE": "d"
+    "VINE": "c"
   },
   {
     "FacepileGroup": "FacepileGroup",
@@ -476,24 +574,24 @@
     "x": "x",
     "y": "y"
   },
-  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":i=\"audiospace\"}{var n;let o;return()(0,a.jsx){\"...()\":{\"...()(0,l.nQ)\":\"_\",\"colors\":[o.primary,o.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,a.jsx){\"style\":[d.container,e.style],\"children\":\"()(0,a.jsx)\"{\"...()\":{\"...()(0,l.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"c\",\"getColors\":\"l.Yt\",\"getDarkModeColors\":\"l.Cq\"}",
+  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":i=\"audiospace\"}{var n;let r;return()(0,a.jsx){\"...()\":{\"...()(0,l.nQ)\":\"_\",\"colors\":[r.primary,r.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,a.jsx){\"style\":[c.container,e.style],\"children\":\"()(0,a.jsx)\"{\"...()\":{\"...()(0,l.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"d\",\"getColors\":\"l.Yt\",\"getDarkModeColors\":\"l.Cq\"}",
   {
-    "superFollower": "c().fc065ee4"
+    "superFollower": "d().fc065ee4"
   },
   {
     "superFollower": {
-      "graphic": "h.default",
-      "headline": "c().e453f536",
-      "subtext": "c().bd4cb7a0",
-      "actionLabel": "c().g7099a02",
+      "graphic": "u.default",
+      "headline": "d().e453f536",
+      "subtext": "d().bd4cb7a0",
+      "actionLabel": "d().g7099a02",
       "actionLink": "https://help.x.com/using-twitter/subscriptions",
-      "secondaryActionLabel": "c().c2637ef6"
+      "secondaryActionLabel": "d().c2637ef6"
     }
   },
   {
-    "followsYou": "c().efb17190",
-    "superFollowsYou": "c().g57b5f6c",
-    "superFollower": "c().a77a27c0"
+    "followsYou": "d().efb17190",
+    "superFollowsYou": "d().g57b5f6c",
+    "superFollower": "d().a77a27c0"
   },
   {
     "followsYou": "gray700",
@@ -553,6 +651,104 @@
     "SwitchToAppLow3": "switch_to_app_low_3",
     "SwitchToAppLow5": "switch_to_app_low_5",
     "SwitchToAppLow9": "switch_to_app_low_9"
+  },
+  {
+    "accountWireDetails": "accountWireDetails",
+    "address": "address",
+    "autoclaim": "autoclaim",
+    "beneficiaries": "beneficiaries",
+    "beneficiaryDetails": "beneficiaryDetails",
+    "cancelAccountInvitation": "cancelAccountInvitation",
+    "cardOnboarding": "cardOnboarding",
+    "challenge": "challenge",
+    "changeCardAccount": "changeCardAccount",
+    "changeCardPin": "changeCardPin",
+    "checkbook": "checkbook",
+    "checkbookOrder": "checkbookOrder",
+    "checkbookOrderDetail": "checkbookOrderDetail",
+    "checkMeta": "checkMeta",
+    "checkPendingTransactions": "checkPendingTransactions",
+    "closeSecondaryAccount": "closeSecondaryAccount",
+    "connectAgent": "connectAgent",
+    "connection": "connection",
+    "connections": "connections",
+    "contactData": "contactData",
+    "contactDetails": "contactDetails",
+    "contacts": "contacts",
+    "createAccount": "createAccount",
+    "createBeneficiary": "createBeneficiary",
+    "createContact": "createContact",
+    "createCredential": "createCredential",
+    "createInternationalContact": "createInternationalContact",
+    "credential": "credential",
+    "credentials": "credentials",
+    "directDepositSetup": "directDepositSetup",
+    "forgotPin": "forgotPin",
+    "fullAccountRouting": "fullAccountRouting",
+    "internationalContacts": "internationalContacts",
+    "knownDevice": "knownDevice",
+    "knownDeviceModal": "knownDeviceModal",
+    "knownDevices": "knownDevices",
+    "linkExternalAccount": "linkExternalAccount",
+    "migrateCredential": "migrateCredential",
+    "onboarding": "onboarding",
+    "personal": "personal",
+    "questions": "questions",
+    "recoverAccess": "recoverAccess",
+    "removeAccountMember": "removeAccountMember",
+    "replaceCard": "replaceCard",
+    "respondAccountInvitation": "respondAccountInvitation",
+    "revealCustomerPersonalInfo": "revealCustomerPersonalInfo",
+    "selfieVerification": "selfie",
+    "supportChat": "supportChat",
+    "supportChatConversation": "supportChatConversation",
+    "transactionReceipt": "transactionReceipt",
+    "updateAccountNickname": "updateAccountNickname",
+    "updateAddress": "updateAddress",
+    "updateBeneficiary": "updateBeneficiary",
+    "updateCardNickname": "updateCardNickname",
+    "updateContact": "updateContact",
+    "updateCredential": "updateCredential",
+    "updateInternationalContact": "updateInternationalContact",
+    "updateMailingAddress": "updateMailingAddress",
+    "updatePin": "updatePin",
+    "upgradeToKycDocumentsVerified": "upgradeToKycDocumentsVerified",
+    "upgradeToKycVerified": "upgradeToKycVerified",
+    "verifyPaymentMethod": "verifyPaymentMethod",
+    "wireMeta": "wireMeta"
+  },
+  {
+    "tier2": "tier2",
+    "tier3": "tier3",
+    "selfie": "selfie"
+  },
+  {
+    "development": "development",
+    "staging": "staging",
+    "production": "production"
+  },
+  {
+    "auth": "auth",
+    "transaction": "transaction",
+    "preference": "preference",
+    "forgotPin": "forgotPin",
+    "recoverAccess": "recoverAccess",
+    "migrateCredential": "migrateCredential",
+    "createCredential": "createCredential",
+    "activateCard": "activateCard",
+    "changeCardPin": "changeCardPin",
+    "confirmUnrecognisedPayment": "confirmUnrecognisedPayment",
+    "viewCardDetails": "viewCardDetails",
+    "replaceCard": "replaceCard",
+    "addBankCard": "addBankCard",
+    "addBankAccount": "addBankAccount",
+    "closeAccount": "closeAccount",
+    "reonboard": "reonboard",
+    "directDepositSetup": "directDepositSetup",
+    "removeCredential": "removeCredential",
+    "cardLockToggle": "cardLockToggle",
+    "revealCustomerPersonalInfo": "revealCustomerPersonalInfo",
+    "supportChat": "supportChat"
   },
   {
     "Web": "0",
@@ -628,7 +824,6 @@
     "DMComposition": "dm_composition",
     "NoteComposition": "note_composition"
   },
-  "{\"₊\":\"+\",\"₋\":\"-\",\"₌\":\"=\",\"₍\":\"()\",\"₀\":\"0\",\"₁\":\"1\",\"₂\":\"2\",\"₃\":\"3\",\"₄\":\"4\",\"₅\":\"5\",\"₆\":\"6\",\"₇\":\"7\",\"₈\":\"8\",\"₉\":\"9\",ₐ:\"a\",ₑ:\"e\",ₕ:\"h\",ᵢ:\"i\",ⱼ:\"j\",ₖ:\"k\",ₗ:\"l\",ₘ:\"m\",ₙ:\"n\",ₒ:\"o\",ₚ:\"p\",ᵣ:\"r\",ₛ:\"s\",ₜ:\"t\",ᵤ:\"u\",ᵥ:\"v\",ₓ:\"x\",ᵦ:\"β\",ᵧ:\"γ\",ᵨ:\"ρ\",ᵩ:\"ϕ\",ᵪ:\"χ\",\"⁺\":\"+\",\"⁻\":\"-\",\"⁼\":\"=\",\"⁽\":\"(\\\",\\\"₎\\\":\\\")\",\"⁰\":\"0\",\"¹\":\"1\",\"²\":\"2\",\"³\":\"3\",\"⁴\":\"4\",\"⁵\":\"5\",\"⁶\":\"6\",\"⁷\":\"7\",\"⁸\":\"8\",\"⁹\":\"9\",ᴬ:\"A\",ᴮ:\"B\",ᴰ:\"D\",ᴱ:\"E\",ᴳ:\"G\",ᴴ:\"H\",ᴵ:\"I\",ᴶ:\"J\",ᴷ:\"K\",ᴸ:\"L\",ᴹ:\"M\",ᴺ:\"N\",ᴼ:\"O\",ᴾ:\"P\",ᴿ:\"R\",ᵀ:\"T\",ᵁ:\"U\",ⱽ:\"V\",ᵂ:\"W\",ᵃ:\"a\",ᵇ:\"b\",ᶜ:\"c\",ᵈ:\"d\",ᵉ:\"e\",ᶠ:\"f\",ᵍ:\"g\",ʰ:\"h\",ⁱ:\"i\",ʲ:\"j\",ᵏ:\"k\",ˡ:\"l\",ᵐ:\"m\",ⁿ:\"n\",ᵒ:\"o\",ᵖ:\"p\",ʳ:\"r\",ˢ:\"s\",ᵗ:\"t\",ᵘ:\"u\",ᵛ:\"v\",ʷ:\"w\",ˣ:\"x\",ʸ:\"y\",ᶻ:\"z\",ᵝ:\"β\",ᵞ:\"γ\",ᵟ:\"δ\",ᵠ:\"ϕ\",ᵡ:\"χ\",ᶿ:\"θ\"}",
   {
     "FacepileGroup": "FacepileGroup",
     "Bird": "Bird",
@@ -1550,7 +1745,7 @@
     "recent": "recency",
     "relevant": "relevance"
   },
-  "{[w.relevant]:\"f\",[w.recent]:\"m\",[w.likes]:\"p\"}",
+  "{[w.relevant]:\"m\",[w.recent]:\"f\",[w.likes]:\"p\"}",
   {
     "Default": "ui_defaultLabel",
     "TransparentCursor": "ui_transparentCursor"
@@ -3423,7 +3618,7 @@
     "CITIES": "3",
     "POSTAL_CODES": "4"
   },
-  "{[S.D4.CurrentCountryMatch]:\"0\",[S.D4.Match]:\"1\",[S.D4.NoMatch]:\"2\"}",
+  "{[v.D4.CurrentCountryMatch]:\"0\",[v.D4.Match]:\"1\",[v.D4.NoMatch]:\"2\"}",
   {
     "FollowingTimeline": "FollowingTimeline",
     "ForYouTimeline": "ForYouTimeline",
@@ -5792,7 +5987,8 @@
     "focus": "focus",
     "view": "view",
     "poll": "poll",
-    "chat": "chat"
+    "chat": "chat",
+    "chatBadge": "chatBadge"
   },
   {
     "dm": "dm",
@@ -6015,6 +6211,7 @@
     "ar": "(\"https://business.x.com/pt/campaign/quick-promote-coupon-terms.html\")(0,r.Xz)",
     "zh-cn": "(\"https://business.x.com/ar/campaign/quick-promote-coupon-terms.html\")(0,r.Xz)"
   },
+  "{\"₊\":\"+\",\"₋\":\"-\",\"₌\":\"=\",\"₍\":\"()\",\"₀\":\"0\",\"₁\":\"1\",\"₂\":\"2\",\"₃\":\"3\",\"₄\":\"4\",\"₅\":\"5\",\"₆\":\"6\",\"₇\":\"7\",\"₈\":\"8\",\"₉\":\"9\",ₐ:\"a\",ₑ:\"e\",ₕ:\"h\",ᵢ:\"i\",ⱼ:\"j\",ₖ:\"k\",ₗ:\"l\",ₘ:\"m\",ₙ:\"n\",ₒ:\"o\",ₚ:\"p\",ᵣ:\"r\",ₛ:\"s\",ₜ:\"t\",ᵤ:\"u\",ᵥ:\"v\",ₓ:\"x\",ᵦ:\"β\",ᵧ:\"γ\",ᵨ:\"ρ\",ᵩ:\"ϕ\",ᵪ:\"χ\",\"⁺\":\"+\",\"⁻\":\"-\",\"⁼\":\"=\",\"⁽\":\"(\\\",\\\"₎\\\":\\\")\",\"⁰\":\"0\",\"¹\":\"1\",\"²\":\"2\",\"³\":\"3\",\"⁴\":\"4\",\"⁵\":\"5\",\"⁶\":\"6\",\"⁷\":\"7\",\"⁸\":\"8\",\"⁹\":\"9\",ᴬ:\"A\",ᴮ:\"B\",ᴰ:\"D\",ᴱ:\"E\",ᴳ:\"G\",ᴴ:\"H\",ᴵ:\"I\",ᴶ:\"J\",ᴷ:\"K\",ᴸ:\"L\",ᴹ:\"M\",ᴺ:\"N\",ᴼ:\"O\",ᴾ:\"P\",ᴿ:\"R\",ᵀ:\"T\",ᵁ:\"U\",ⱽ:\"V\",ᵂ:\"W\",ᵃ:\"a\",ᵇ:\"b\",ᶜ:\"c\",ᵈ:\"d\",ᵉ:\"e\",ᶠ:\"f\",ᵍ:\"g\",ʰ:\"h\",ⁱ:\"i\",ʲ:\"j\",ᵏ:\"k\",ˡ:\"l\",ᵐ:\"m\",ⁿ:\"n\",ᵒ:\"o\",ᵖ:\"p\",ʳ:\"r\",ˢ:\"s\",ᵗ:\"t\",ᵘ:\"u\",ᵛ:\"v\",ʷ:\"w\",ˣ:\"x\",ʸ:\"y\",ᶻ:\"z\",ᵝ:\"β\",ᵞ:\"γ\",ᵟ:\"δ\",ᵠ:\"ϕ\",ᵡ:\"χ\",ᶿ:\"θ\"}",
   {
     "BROADCAST": "broadcast",
     "DM": "dm",
@@ -6027,7 +6224,7 @@
     "Pivot": "Pivot",
     "Reorder": "Reorder"
   },
-  "{\"all\":{\"icon\":\"sb\",\"label\":\"R().i8ea6d4e\"},\"community\":{\"icon\":\"sw\",\"label\":\"R().a176d0d8\"},\"by_invitation\":{\"icon\":\"sx\",\"label\":\"R().gc7e52ca\"},\"followers\":{\"icon\":\"sw\",\"label\":\"R().a83724ac\"},\"subscribers\":{\"icon\":\"sb\",\"label\":\"R().feb7560a\"},\"community_members\":{\"icon\":\"sC\",\"label\":\"R().h257006e\"},\"super_followers_exclusive\":{\"icon\":\"sb\",\"label\":\"R().ebe1d850\"},\"trusted_friends_tweet\":{\"icon\":\"sA\",\"label\":\"_\"},\"verified\":{\"icon\":\"sT\",\"label\":p?R().g3206d68:\"R().b121464a\"},\"premium\":{\"icon\":\"sT\",\"label\":\"R().e69ada9e\"},\"my_network\":{\"icon\":\"sv\",\"label\":\"R().f255ccf8\"}}",
+  "{\"all\":{\"icon\":\"sb\",\"label\":\"R().i8ea6d4e\"},\"community\":{\"icon\":\"sw\",\"label\":\"R().a176d0d8\"},\"by_invitation\":{\"icon\":\"sx\",\"label\":\"R().gc7e52ca\"},\"followers\":{\"icon\":\"sw\",\"label\":\"R().a83724ac\"},\"subscribers\":{\"icon\":\"sb\",\"label\":\"R().feb7560a\"},\"community_members\":{\"icon\":\"sA\",\"label\":\"R().h257006e\"},\"super_followers_exclusive\":{\"icon\":\"sb\",\"label\":\"R().ebe1d850\"},\"trusted_friends_tweet\":{\"icon\":\"sC\",\"label\":\"_\"},\"verified\":{\"icon\":\"sT\",\"label\":p?R().g3206d68:\"R().b121464a\"},\"premium\":{\"icon\":\"sT\",\"label\":\"R().e69ada9e\"},\"my_network\":{\"icon\":\"sv\",\"label\":\"R().f255ccf8\"}}",
   {
     "in": "in",
     "out": "out",
@@ -8874,10 +9071,10 @@
   },
   {
     "initial": {
-      "fetchStatus": "n.Ay.NONE"
+      "fetchStatus": "o.Ay.NONE"
     },
     "lastSearch": {
-      "fetchStatus": "n.Ay.NONE"
+      "fetchStatus": "o.Ay.NONE"
     },
     "lastSelectedPlace": "void 0"
   },
@@ -11484,7 +11681,7 @@
     "Topic": "Topic",
     "Trending": "Trending"
   },
-  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":l=\"audiospace\"}{var a;let n;return()(0,i.jsx){\"...()\":{\"...()(0,s.nQ)\":\"_\",\"colors\":[n.primary,n.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,i.jsx){\"style\":[c.container,e.style],\"children\":\"()(0,i.jsx)\"{\"...()\":{\"...()(0,s.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"d\",\"getColors\":\"s.Yt\",\"getDarkModeColors\":\"s.Cq\"}",
+  "{\"Default\":\"function()\"{\"children\":\"e\",\"style\":\"t\",\"type\":l=\"audiospace\"}{var a;let n;return()(0,s.jsx){\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[n.primary,n.secondary],\"locations\":[-.1505,1.0496]}}},\"Animated\":\"function()\"{let t;return()(0,s.jsx){\"style\":[c.container,e.style],\"children\":\"()(0,s.jsx)\"{\"...()\":{\"...()(0,i.nQ)\":\"_\",\"colors\":[t.primary,t.secondary,t.primary,t.secondary,t.primary],\"locations\":[.16,.24,.54,.62,.88]}}}},\"SVGLinearGradient\":\"d\",\"getColors\":\"i.Yt\",\"getDarkModeColors\":\"i.Cq\"}",
   {
     "Icon": "Icon",
     "IconSmall": "IconSmall",
@@ -20017,8 +20214,8 @@
     "subscribe": "subscribe"
   },
   {
-    "ANIMATED_GIF": "l",
-    "VIDEO": "s",
+    "ANIMATED_GIF": "s",
+    "VIDEO": "l",
     "VINE": "c"
   },
   {
@@ -20346,6 +20543,104 @@
     "Users": "users",
     "Topics": "topics",
     "Events": "events"
+  },
+  {
+    "accountWireDetails": "accountWireDetails",
+    "address": "address",
+    "autoclaim": "autoclaim",
+    "beneficiaries": "beneficiaries",
+    "beneficiaryDetails": "beneficiaryDetails",
+    "cancelAccountInvitation": "cancelAccountInvitation",
+    "cardOnboarding": "cardOnboarding",
+    "challenge": "challenge",
+    "changeCardAccount": "changeCardAccount",
+    "changeCardPin": "changeCardPin",
+    "checkbook": "checkbook",
+    "checkbookOrder": "checkbookOrder",
+    "checkbookOrderDetail": "checkbookOrderDetail",
+    "checkMeta": "checkMeta",
+    "checkPendingTransactions": "checkPendingTransactions",
+    "closeSecondaryAccount": "closeSecondaryAccount",
+    "connectAgent": "connectAgent",
+    "connection": "connection",
+    "connections": "connections",
+    "contactData": "contactData",
+    "contactDetails": "contactDetails",
+    "contacts": "contacts",
+    "createAccount": "createAccount",
+    "createBeneficiary": "createBeneficiary",
+    "createContact": "createContact",
+    "createCredential": "createCredential",
+    "createInternationalContact": "createInternationalContact",
+    "credential": "credential",
+    "credentials": "credentials",
+    "directDepositSetup": "directDepositSetup",
+    "forgotPin": "forgotPin",
+    "fullAccountRouting": "fullAccountRouting",
+    "internationalContacts": "internationalContacts",
+    "knownDevice": "knownDevice",
+    "knownDeviceModal": "knownDeviceModal",
+    "knownDevices": "knownDevices",
+    "linkExternalAccount": "linkExternalAccount",
+    "migrateCredential": "migrateCredential",
+    "onboarding": "onboarding",
+    "personal": "personal",
+    "questions": "questions",
+    "recoverAccess": "recoverAccess",
+    "removeAccountMember": "removeAccountMember",
+    "replaceCard": "replaceCard",
+    "respondAccountInvitation": "respondAccountInvitation",
+    "revealCustomerPersonalInfo": "revealCustomerPersonalInfo",
+    "selfieVerification": "selfie",
+    "supportChat": "supportChat",
+    "supportChatConversation": "supportChatConversation",
+    "transactionReceipt": "transactionReceipt",
+    "updateAccountNickname": "updateAccountNickname",
+    "updateAddress": "updateAddress",
+    "updateBeneficiary": "updateBeneficiary",
+    "updateCardNickname": "updateCardNickname",
+    "updateContact": "updateContact",
+    "updateCredential": "updateCredential",
+    "updateInternationalContact": "updateInternationalContact",
+    "updateMailingAddress": "updateMailingAddress",
+    "updatePin": "updatePin",
+    "upgradeToKycDocumentsVerified": "upgradeToKycDocumentsVerified",
+    "upgradeToKycVerified": "upgradeToKycVerified",
+    "verifyPaymentMethod": "verifyPaymentMethod",
+    "wireMeta": "wireMeta"
+  },
+  {
+    "tier2": "tier2",
+    "tier3": "tier3",
+    "selfie": "selfie"
+  },
+  {
+    "development": "development",
+    "staging": "staging",
+    "production": "production"
+  },
+  {
+    "auth": "auth",
+    "transaction": "transaction",
+    "preference": "preference",
+    "forgotPin": "forgotPin",
+    "recoverAccess": "recoverAccess",
+    "migrateCredential": "migrateCredential",
+    "createCredential": "createCredential",
+    "activateCard": "activateCard",
+    "changeCardPin": "changeCardPin",
+    "confirmUnrecognisedPayment": "confirmUnrecognisedPayment",
+    "viewCardDetails": "viewCardDetails",
+    "replaceCard": "replaceCard",
+    "addBankCard": "addBankCard",
+    "addBankAccount": "addBankAccount",
+    "closeAccount": "closeAccount",
+    "reonboard": "reonboard",
+    "directDepositSetup": "directDepositSetup",
+    "removeCredential": "removeCredential",
+    "cardLockToggle": "cardLockToggle",
+    "revealCustomerPersonalInfo": "revealCustomerPersonalInfo",
+    "supportChat": "supportChat"
   },
   {
     "REQUEST": "rweb/ocf/FETCH_REQUEST",
@@ -21943,7 +22238,8 @@
     "focus": "focus",
     "view": "view",
     "poll": "poll",
-    "chat": "chat"
+    "chat": "chat",
+    "chatBadge": "chatBadge"
   },
   {
     "dm": "dm",
@@ -22498,13 +22794,13 @@
     "kind": "loading"
   },
   {
-    "kind": "av.Uc.None"
+    "kind": "nE.Uc.None"
   },
   {
-    "commerce-core": "c",
-    "commerce-ui": "7.0.0"
+    "commerce-core": "n",
+    "commerce-ui": "7.9.0"
   },
-  "{\"versions\":\"Object.freeze()\"{\"commerce-core\":\"c\",\"commerce-ui\":\"7.0.0\"}}",
+  "{\"versions\":\"Object.freeze()\"{\"commerce-core\":\"n\",\"commerce-ui\":\"7.9.0\"}}",
   {
     "latency": "2e3"
   },
