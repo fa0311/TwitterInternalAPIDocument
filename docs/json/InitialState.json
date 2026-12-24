@@ -686,6 +686,18 @@
       "complat_enabled": {
         "value": "true"
       },
+      "complat_grok_bot_offer_campaign_benefit_ids": {
+        "value": []
+      },
+      "complat_grok_bot_offer_campaign_title": {
+        "value": ""
+      },
+      "complat_grok_bot_offer_campaign_ui_enabled": {
+        "value": "false"
+      },
+      "complat_grok_bot_offer_template_key": {
+        "value": "christmas_2026"
+      },
       "complat_grok_link_consent_skip_arm": {
         "value": "create_before_cart"
       },
@@ -697,6 +709,9 @@
       },
       "complat_management_enabled": {
         "value": "true"
+      },
+      "complat_offer_aware_opening_tier_enabled": {
+        "value": "false"
       },
       "complat_paywall_bundle_tiers_arm": {
         "value": ""
@@ -3590,6 +3605,15 @@
       "scribe_web_nav_sample_size": {
         "value": "100"
       },
+      "search_latest_tab_sort_default_relevant": {
+        "value": "false"
+      },
+      "search_latest_tab_sort_dropdown_enabled": {
+        "value": "false"
+      },
+      "search_latest_tab_sort_persist_selection": {
+        "value": "false"
+      },
       "search_timelines_graphql_enabled": {
         "value": "true"
       },
@@ -4098,9 +4122,6 @@
         "value": "false"
       },
       "subscriptions_upsells_home_nav_migration_enabled": {
-        "value": "false"
-      },
-      "subscriptions_upsells_home_sidebar_grok_bot_offer_black_friday": {
         "value": "false"
       },
       "subscriptions_upsells_home_sidebar_grok_promo": {
@@ -4699,6 +4720,12 @@
       },
       "voice_rooms_web_space_creation": {
         "value": "true"
+      },
+      "web_home_sidebar_grok_bot_card_arm": {
+        "value": "work"
+      },
+      "web_home_sidebar_grok_bot_card_enabled": {
+        "value": "false"
       },
       "web_video_caption_repositioning_enabled": {
         "value": "true"
@@ -5834,6 +5861,21 @@
         "complat_enabled": {
           "value": "true"
         },
+        "complat_grok_bot_offer_campaign_benefit_ids": {
+          "value": [
+            "ben_a6vrFoGPinlF",
+            "ben_NLpQOTH2nDn2"
+          ]
+        },
+        "complat_grok_bot_offer_campaign_title": {
+          "value": ""
+        },
+        "complat_grok_bot_offer_campaign_ui_enabled": {
+          "value": "true"
+        },
+        "complat_grok_bot_offer_template_key": {
+          "value": "christmas_2026"
+        },
         "complat_grok_link_consent_skip_arm": {
           "value": "create_before_cart"
         },
@@ -5845,6 +5887,9 @@
         },
         "complat_management_enabled": {
           "value": "true"
+        },
+        "complat_offer_aware_opening_tier_enabled": {
+          "value": "false"
         },
         "complat_paywall_bundle_tiers_arm": {
           "value": ""
@@ -8738,6 +8783,15 @@
         "scribe_web_nav_sample_size": {
           "value": "100"
         },
+        "search_latest_tab_sort_default_relevant": {
+          "value": "false"
+        },
+        "search_latest_tab_sort_dropdown_enabled": {
+          "value": "false"
+        },
+        "search_latest_tab_sort_persist_selection": {
+          "value": "false"
+        },
         "search_timelines_graphql_enabled": {
           "value": "true"
         },
@@ -9246,9 +9300,6 @@
           "value": "false"
         },
         "subscriptions_upsells_home_nav_migration_enabled": {
-          "value": "false"
-        },
-        "subscriptions_upsells_home_sidebar_grok_bot_offer_black_friday": {
           "value": "false"
         },
         "subscriptions_upsells_home_sidebar_grok_promo": {
@@ -9846,6 +9897,12 @@
         },
         "voice_rooms_web_space_creation": {
           "value": "true"
+        },
+        "web_home_sidebar_grok_bot_card_arm": {
+          "value": "work"
+        },
+        "web_home_sidebar_grok_bot_card_enabled": {
+          "value": "false"
         },
         "web_video_caption_repositioning_enabled": {
           "value": "true"
@@ -10501,10 +10558,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "e23305d5793e9a81dd6447261729803a"
+      "settingsVersion": "7f631cf01a7a11ef26b2c06e1fa96025"
     },
     "debug": {},
-    "featureSetToken": "5f2e4394fbeb5cbdee55c0cfe2fbbbac0180f89f",
+    "featureSetToken": "dd2ac6a8f145917b41157579e42201700a131b20",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}

@@ -10782,3 +10782,23 @@
 - xchat_dm_media_upload_parallelism_great<br>
 #### remove<br>
 - None<br>
+## 2026/12/23<br>
+### API<br>
+#### add<br>
+- brandPartnerPickerQuery<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- complat_grok_bot_offer_campaign_benefit_ids<br>
+- complat_grok_bot_offer_campaign_title<br>
+- complat_grok_bot_offer_campaign_ui_enabled<br>
+- complat_grok_bot_offer_template_key<br>
+- complat_offer_aware_opening_tier_enabled<br>
+- search_latest_tab_sort_default_relevant<br>
+- search_latest_tab_sort_dropdown_enabled<br>
+- search_latest_tab_sort_persist_selection<br>
+- web_home_sidebar_grok_bot_card_arm<br>
+- web_home_sidebar_grok_bot_card_enabled<br>
+#### remove<br>
+- subscriptions_upsells_home_sidebar_grok_bot_offer_black_friday<br>
