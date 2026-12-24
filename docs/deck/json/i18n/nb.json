@@ -1343,7 +1343,7 @@
   "c8e00c4d": "Førbørs {price}",
   "e8c358e9": "Førbørs {price} ({percent})",
   "de309ea3": "Kopierte {address}",
-  "ff65b10b": "{value} markedsverdi",
+  "ff65b10b": "{value} MC",
   "b52cee09": "{ticker} · {exchange}",
   "d5f263ef": "{timestamp} · {timeframe}",
   "abbba50b": "Handle via {platformName}",
