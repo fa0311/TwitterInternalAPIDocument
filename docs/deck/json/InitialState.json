@@ -705,6 +705,9 @@
       "complat_grok_bot_offer_campaign_ui_enabled": {
         "value": "false"
       },
+      "complat_grok_bot_offer_ocf_landing_enabled": {
+        "value": "false"
+      },
       "complat_grok_bot_offer_template_key": {
         "value": "christmas_2026"
       },
@@ -1443,9 +1446,6 @@
       },
       "payments_1password_history_fix_enabled": {
         "value": "true"
-      },
-      "payments_assets_currency_icon_variant": {
-        "value": ""
       },
       "payments_auth_token_enabled": {
         "value": "true"
@@ -4735,7 +4735,7 @@
         "value": "true"
       },
       "web_home_sidebar_grok_bot_card_arm": {
-        "value": "work"
+        "value": "chat"
       },
       "web_home_sidebar_grok_bot_card_enabled": {
         "value": "false"
@@ -5886,6 +5886,9 @@
         "complat_grok_bot_offer_campaign_ui_enabled": {
           "value": "true"
         },
+        "complat_grok_bot_offer_ocf_landing_enabled": {
+          "value": "true"
+        },
         "complat_grok_bot_offer_template_key": {
           "value": "christmas_2026"
         },
@@ -6624,9 +6627,6 @@
         },
         "payments_1password_history_fix_enabled": {
           "value": "true"
-        },
-        "payments_assets_currency_icon_variant": {
-          "value": ""
         },
         "payments_auth_token_enabled": {
           "value": "true"
@@ -10547,6 +10547,9 @@
         "tweet_limited_actions_config_dynamic_product_ad": [
           "ads_dpa_limited_actions_like_20779"
         ],
+        "web_home_sidebar_grok_bot_card_enabled": [
+          "x_web_grok_bot_card_12_2026_21028"
+        ],
         "complat_x_app_holder_opening_arm": [
           "complat_x_app_holder_opening_20703"
         ]
@@ -10571,13 +10574,18 @@
           "key": "complat_x_premium_dec2026_discount_v2_20918",
           "bucket": "treatment_33off",
           "version": "1"
+        },
+        "x_web_grok_bot_card_12_2026_21028": {
+          "key": "x_web_grok_bot_card_12_2026_21028",
+          "bucket": "control",
+          "version": "1"
         }
       },
       "keysRead": {},
-      "settingsVersion": "72cbba44ff41fa3594a7096eb4fc3bf5"
+      "settingsVersion": "0faf1cf862e5cab994eb0ed3465adad6"
     },
     "debug": {},
-    "featureSetToken": "ced9eb97f8ea3790263f24b611377f695dcd371f",
+    "featureSetToken": "fc9d2a9fafcfdff8c7224ecc96c907252e8e170b",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
