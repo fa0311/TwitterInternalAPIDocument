@@ -9804,3 +9804,14 @@
 - web_home_sidebar_grok_bot_card_enabled<br>
 #### remove<br>
 - subscriptions_upsells_home_sidebar_grok_bot_offer_black_friday<br>
+## 2026/12/24<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- complat_grok_bot_offer_ocf_landing_enabled<br>
+#### remove<br>
+- payments_assets_currency_icon_variant<br>

@@ -10531,6 +10531,9 @@
         "tweet_limited_actions_config_dynamic_product_ad": [
           "ads_dpa_limited_actions_like_20779"
         ],
+        "web_home_sidebar_grok_bot_card_enabled": [
+          "x_web_grok_bot_card_12_2026_21028"
+        ],
         "complat_x_app_holder_opening_arm": [
           "complat_x_app_holder_opening_20703"
         ]
@@ -10555,10 +10558,15 @@
           "key": "complat_x_premium_dec2026_discount_v2_20918",
           "bucket": "treatment_33off",
           "version": "1"
+        },
+        "x_web_grok_bot_card_12_2026_21028": {
+          "key": "x_web_grok_bot_card_12_2026_21028",
+          "bucket": "control",
+          "version": "1"
         }
       },
       "keysRead": {},
-      "settingsVersion": "7f631cf01a7a11ef26b2c06e1fa96025"
+      "settingsVersion": "4efbf13834a8f1d7c46733c2a4a0f161"
     },
     "debug": {},
     "featureSetToken": "dd2ac6a8f145917b41157579e42201700a131b20",
