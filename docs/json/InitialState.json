@@ -10533,9 +10533,6 @@
         ],
         "complat_x_app_holder_opening_arm": [
           "complat_x_app_holder_opening_20703"
-        ],
-        "composer_ncii_attestation_enabled": [
-          "ncii_intimate_media_attestation_us_21021"
         ]
       },
       "impressions": {
@@ -10558,15 +10555,10 @@
           "key": "complat_x_premium_dec2026_discount_v2_20918",
           "bucket": "treatment_33off",
           "version": "1"
-        },
-        "ncii_intimate_media_attestation_us_21021": {
-          "key": "ncii_intimate_media_attestation_us_21021",
-          "bucket": "treatment",
-          "version": "2"
         }
       },
       "keysRead": {},
-      "settingsVersion": "bcde6ba5f1fa76c158a0b8a73e0b9f9d"
+      "settingsVersion": "081199bc225cb532e6cbe4dc61fef82d"
     },
     "debug": {},
     "featureSetToken": "dd2ac6a8f145917b41157579e42201700a131b20",
