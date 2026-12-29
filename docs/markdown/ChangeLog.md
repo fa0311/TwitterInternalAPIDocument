@@ -10802,3 +10802,17 @@
 - web_home_sidebar_grok_bot_card_enabled<br>
 #### remove<br>
 - subscriptions_upsells_home_sidebar_grok_bot_offer_black_friday<br>
+## 2026/12/29<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- payments_assets_currency_icon_variant<br>
+- payments_posts_lpf_p2p_web_countdown_seconds<br>
+- web_commerce_checkout_outside_click_guard_enabled<br>
+- responsive_web_sports_leaders_search_enabled<br>
+#### remove<br>
+- None<br>
