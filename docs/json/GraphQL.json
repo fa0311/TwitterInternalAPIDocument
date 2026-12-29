@@ -57364,45 +57364,6 @@
   {
     "n": "",
     "exports": {
-      "queryId": "M67Z2AnC9wWtbigxEs6zjA",
-      "operationName": "usePaymentsSessionRefreshAuthTokenMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "yieDVG3GAbxkcuiWeIXt5Q",
-      "operationName": "usePaymentsSessionCreateAuthTokenMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
-      "queryId": "jrS6luzi2VuDNWvsG4ZSZA",
-      "operationName": "usePaymentsSessionMutation",
-      "operationType": "mutation",
-      "metadata": {
-        "featureSwitches": [],
-        "fieldToggles": [],
-        "featureSwitch": {}
-      }
-    }
-  },
-  {
-    "n": "",
-    "exports": {
       "queryId": "9TIRBdXgl0dKVtaZtaCXqg",
       "operationName": "smartTagAttachmentCardQuery",
       "operationType": "query",
@@ -60591,6 +60552,45 @@
       "queryId": "CsKtPty-LHCiud3-qVN_2w",
       "operationName": "useInProgressTierSwitchQuery",
       "operationType": "query",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "M67Z2AnC9wWtbigxEs6zjA",
+      "operationName": "usePaymentsSessionRefreshAuthTokenMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "yieDVG3GAbxkcuiWeIXt5Q",
+      "operationName": "usePaymentsSessionCreateAuthTokenMutation",
+      "operationType": "mutation",
+      "metadata": {
+        "featureSwitches": [],
+        "fieldToggles": [],
+        "featureSwitch": {}
+      }
+    }
+  },
+  {
+    "n": "",
+    "exports": {
+      "queryId": "jrS6luzi2VuDNWvsG4ZSZA",
+      "operationName": "usePaymentsSessionMutation",
+      "operationType": "mutation",
       "metadata": {
         "featureSwitches": [],
         "fieldToggles": [],
