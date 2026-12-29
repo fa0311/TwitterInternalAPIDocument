@@ -687,13 +687,16 @@
         "value": "true"
       },
       "complat_grok_bot_offer_campaign_benefit_ids": {
-        "value": []
+        "value": [
+          "ben_a6vrFoGPinlF",
+          "ben_NLpQOTH2nDn2"
+        ]
       },
       "complat_grok_bot_offer_campaign_title": {
         "value": ""
       },
       "complat_grok_bot_offer_campaign_ui_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "complat_grok_bot_offer_template_key": {
         "value": "christmas_2026"
@@ -765,7 +768,7 @@
         "value": "true"
       },
       "composer_ncii_attestation_enabled": {
-        "value": "false"
+        "value": "true"
       },
       "content_disclosure_ai_generated_c2pa_detection_enabled": {
         "value": "true"
@@ -1434,6 +1437,9 @@
       "payments_1password_history_fix_enabled": {
         "value": "true"
       },
+      "payments_assets_currency_icon_variant": {
+        "value": ""
+      },
       "payments_auth_token_enabled": {
         "value": "true"
       },
@@ -1448,6 +1454,9 @@
       },
       "payments_posts_lpf_p2p_enabled": {
         "value": "false"
+      },
+      "payments_posts_lpf_p2p_web_countdown_seconds": {
+        "value": "3"
       },
       "payments_scheduled_payments_enabled": {
         "value": "true"
@@ -4721,6 +4730,9 @@
       "voice_rooms_web_space_creation": {
         "value": "true"
       },
+      "web_commerce_checkout_outside_click_guard_enabled": {
+        "value": "true"
+      },
       "web_home_sidebar_grok_bot_card_arm": {
         "value": "work"
       },
@@ -6612,6 +6624,9 @@
         "payments_1password_history_fix_enabled": {
           "value": "true"
         },
+        "payments_assets_currency_icon_variant": {
+          "value": ""
+        },
         "payments_auth_token_enabled": {
           "value": "true"
         },
@@ -6626,6 +6641,9 @@
         },
         "payments_posts_lpf_p2p_enabled": {
           "value": "false"
+        },
+        "payments_posts_lpf_p2p_web_countdown_seconds": {
+          "value": "3"
         },
         "payments_scheduled_payments_enabled": {
           "value": "true"
@@ -8143,6 +8161,9 @@
           "value": "false"
         },
         "responsive_web_sports_chatting_rings_enabled": {
+          "value": "true"
+        },
+        "responsive_web_sports_leaders_search_enabled": {
           "value": "true"
         },
         "responsive_web_sports_live_profile_rings_enabled": {
@@ -9898,6 +9919,9 @@
         "voice_rooms_web_space_creation": {
           "value": "true"
         },
+        "web_commerce_checkout_outside_click_guard_enabled": {
+          "value": "true"
+        },
         "web_home_sidebar_grok_bot_card_arm": {
           "value": "work"
         },
@@ -10558,10 +10582,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "081199bc225cb532e6cbe4dc61fef82d"
+      "settingsVersion": "9e58a64d056bc74e27d089bb28c71f08"
     },
     "debug": {},
-    "featureSetToken": "dd2ac6a8f145917b41157579e42201700a131b20",
+    "featureSetToken": "8f667b80116c2e78624c24366ea18af16c28eef8",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
