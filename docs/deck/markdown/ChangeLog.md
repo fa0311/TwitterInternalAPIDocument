@@ -9815,3 +9815,14 @@
 - complat_grok_bot_offer_ocf_landing_enabled<br>
 #### remove<br>
 - payments_assets_currency_icon_variant<br>
+## 2026/12/29<br>
+### API<br>
+#### add<br>
+- None<br>
+#### remove<br>
+- None<br>
+### Feature Switch<br>
+#### add<br>
+- responsive_web_sports_leaders_search_enabled<br>
+#### remove<br>
+- None<br>

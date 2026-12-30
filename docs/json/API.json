@@ -8627,24 +8627,6 @@
       "method": "GET",
       "features": {}
     },
-    "usePaymentsSessionRefreshAuthTokenMutation": {
-      "url": "https://x.com/i/api/graphql/M67Z2AnC9wWtbigxEs6zjA/usePaymentsSessionRefreshAuthTokenMutation",
-      "queryId": "M67Z2AnC9wWtbigxEs6zjA",
-      "method": "POST",
-      "features": {}
-    },
-    "usePaymentsSessionCreateAuthTokenMutation": {
-      "url": "https://x.com/i/api/graphql/yieDVG3GAbxkcuiWeIXt5Q/usePaymentsSessionCreateAuthTokenMutation",
-      "queryId": "yieDVG3GAbxkcuiWeIXt5Q",
-      "method": "POST",
-      "features": {}
-    },
-    "usePaymentsSessionMutation": {
-      "url": "https://x.com/i/api/graphql/jrS6luzi2VuDNWvsG4ZSZA/usePaymentsSessionMutation",
-      "queryId": "jrS6luzi2VuDNWvsG4ZSZA",
-      "method": "POST",
-      "features": {}
-    },
     "smartTagAttachmentCardQuery": {
       "url": "https://x.com/i/api/graphql/9TIRBdXgl0dKVtaZtaCXqg/smartTagAttachmentCardQuery",
       "queryId": "9TIRBdXgl0dKVtaZtaCXqg",
@@ -10119,6 +10101,24 @@
       "url": "https://x.com/i/api/graphql/CsKtPty-LHCiud3-qVN_2w/useInProgressTierSwitchQuery",
       "queryId": "CsKtPty-LHCiud3-qVN_2w",
       "method": "GET",
+      "features": {}
+    },
+    "usePaymentsSessionRefreshAuthTokenMutation": {
+      "url": "https://x.com/i/api/graphql/M67Z2AnC9wWtbigxEs6zjA/usePaymentsSessionRefreshAuthTokenMutation",
+      "queryId": "M67Z2AnC9wWtbigxEs6zjA",
+      "method": "POST",
+      "features": {}
+    },
+    "usePaymentsSessionCreateAuthTokenMutation": {
+      "url": "https://x.com/i/api/graphql/yieDVG3GAbxkcuiWeIXt5Q/usePaymentsSessionCreateAuthTokenMutation",
+      "queryId": "yieDVG3GAbxkcuiWeIXt5Q",
+      "method": "POST",
+      "features": {}
+    },
+    "usePaymentsSessionMutation": {
+      "url": "https://x.com/i/api/graphql/jrS6luzi2VuDNWvsG4ZSZA/usePaymentsSessionMutation",
+      "queryId": "jrS6luzi2VuDNWvsG4ZSZA",
+      "method": "POST",
       "features": {}
     },
     "combinedListsPageTimelineQuery": {

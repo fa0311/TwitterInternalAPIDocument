@@ -8161,6 +8161,9 @@
         "responsive_web_sports_chatting_rings_enabled": {
           "value": "true"
         },
+        "responsive_web_sports_leaders_search_enabled": {
+          "value": "true"
+        },
         "responsive_web_sports_live_profile_rings_enabled": {
           "value": "true"
         },
@@ -10574,7 +10577,7 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "a5f6f7190763d87832d0a3fe2566127a"
+      "settingsVersion": "42bc942c8a06a61d4c5441d63d1e1522"
     },
     "debug": {},
     "featureSetToken": "fc9d2a9fafcfdff8c7224ecc96c907252e8e170b",
