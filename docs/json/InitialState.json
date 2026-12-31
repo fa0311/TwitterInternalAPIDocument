@@ -8038,7 +8038,7 @@
           "value": "false"
         },
         "responsive_web_qp_boost_content_check_enabled": {
-          "value": "true"
+          "value": "false"
         },
         "responsive_web_qp_boost_content_check_min_delay_seconds": {
           "value": "11"
@@ -10591,7 +10591,7 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "9500ed06876739be923486ff43ed2fc7"
+      "settingsVersion": "eefd1dfb9ebcb2e75533063a1fa3fefd"
     },
     "debug": {},
     "featureSetToken": "285d4829ea02e215f0ab598d1cbfdfad89711675",
