@@ -2976,6 +2976,9 @@
       "responsive_web_sports_chatting_rings_enabled": {
         "value": "true"
       },
+      "responsive_web_sports_leaders_search_enabled": {
+        "value": "true"
+      },
       "responsive_web_sports_live_profile_rings_enabled": {
         "value": "true"
       },
@@ -5084,6 +5087,9 @@
       },
       "xchat_grok_bots_transcript_page_size": {
         "value": "50"
+      },
+      "xchat_grok_bots_web_prompt_badge_enabled": {
+        "value": "true"
       },
       "xchat_group_admin_settings_enabled": {
         "value": "true"
@@ -8032,7 +8038,7 @@
           "value": "false"
         },
         "responsive_web_qp_boost_content_check_enabled": {
-          "value": "true"
+          "value": "false"
         },
         "responsive_web_qp_boost_content_check_min_delay_seconds": {
           "value": "11"
@@ -10274,6 +10280,9 @@
         "xchat_grok_bots_transcript_page_size": {
           "value": "50"
         },
+        "xchat_grok_bots_web_prompt_badge_enabled": {
+          "value": "true"
+        },
         "xchat_group_admin_settings_enabled": {
           "value": "true"
         },
@@ -10582,10 +10591,10 @@
         }
       },
       "keysRead": {},
-      "settingsVersion": "9e58a64d056bc74e27d089bb28c71f08"
+      "settingsVersion": "eefd1dfb9ebcb2e75533063a1fa3fefd"
     },
     "debug": {},
-    "featureSetToken": "8f667b80116c2e78624c24366ea18af16c28eef8",
+    "featureSetToken": "285d4829ea02e215f0ab598d1cbfdfad89711675",
     "isLoaded": "true",
     "isLoading": "false",
     "customOverrides": {}
